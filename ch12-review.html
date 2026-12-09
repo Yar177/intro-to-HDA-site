@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 12 review — Introduction to Healthcare Data Analytics</title>
+<meta name="description" content="Chapter 12 review for Simple Linear Regression for Numerical Outcomes: flashcards for 24 key terms, 5 practice problems with answers, and a…">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Hoshiar J Sher, EdD">
+<link rel="canonical" href="https://yar177.github.io/intro-to-HDA-site/ch12-review.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Introduction to Healthcare Data Analytics">
+<meta property="og:title" content="Chapter 12 review — Introduction to Healthcare Data Analytics">
+<meta property="og:description" content="Chapter 12 review for Simple Linear Regression for Numerical Outcomes: flashcards for 24 key terms, 5 practice problems with answers, and a…">
+<meta property="og:url" content="https://yar177.github.io/intro-to-HDA-site/ch12-review.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/lightbox.css">
+<link rel="stylesheet" href="pagefind/pagefind-ui.css">
+<script src="pagefind/pagefind-ui.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1F4E79">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Chapter 12 review","description":"Chapter 12 review for Simple Linear Regression for Numerical Outcomes: flashcards for 24 key terms, 5 practice problems with answers, and a…","url":"https://yar177.github.io/intro-to-HDA-site/ch12-review.html","isPartOf":{"@type":"Book","name":"Introduction to Healthcare Data Analytics","doi":"10.5281/zenodo.23327956"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MCZME7BHKK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MCZME7BHKK',{anonymize_ip:true});</script>
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('sidebarCollapsed')==='1'){document.documentElement.classList.add('sidebar-collapsed');}if(localStorage.getItem('tocCollapsed')==='1'){document.documentElement.classList.add('toc-collapsed');}}catch(e){}})();</script>
+</head>
+<body data-pagefind-ignore="all">
+<header class="site-header">
+  <a class="brand" href="index.html">Introduction to Healthcare Data Analytics</a>
+  <nav class="header-nav"><a class="hlink" href="index.html">Home</a><a class="hlink" href="datasets.html">Datasets</a><a class="hlink hlink-mode" href="ch12.html" title="Return to reading the book"><svg class="hlink-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>Read</a><button class="search-toggle" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="pagefind-search" title="Search">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+</button><div class="search-wrap"><div id="pagefind-search" role="search"></div></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+<svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+</button></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="siteSidebar" aria-label="Chapter reviews"><div class="sidebar-head"><span class="sidebar-head-text">Chapter reviews</span><button class="rail-toggle sidebar-toggle" id="sidebarToggle" type="button" aria-label="Collapse contents panel" aria-expanded="true" aria-controls="siteSidebar" title="Collapse contents panel"><span aria-hidden="true">&#8249;</span></button></div><div class="nav-list"><a class="nav-item" href="study.html" title="Study tools" aria-label="Study tools"><span class="nav-num">★</span><span class="nav-title">Study tools</span></a><a class="nav-item" href="final-guide.html" title="Final exam study guide" aria-label="Final exam study guide"><span class="nav-num">✓</span><span class="nav-title">Final exam study guide</span></a><a class="nav-item" href="ch01-review.html" title="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters" aria-label="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters"><span class="nav-num">1</span><span class="nav-title">What Healthcare Data Analytics Is and Why It Matters</span></a><a class="nav-item" href="ch02-review.html" title="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources" aria-label="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources"><span class="nav-num">2</span><span class="nav-title">Understanding Healthcare Systems, Stakeholders, and Data Sources</span></a><a class="nav-item" href="ch03-review.html" title="Chapter 3 review: Excel as the Analyst&#39;s Workbench" aria-label="Chapter 3 review: Excel as the Analyst&#39;s Workbench"><span class="nav-num">3</span><span class="nav-title">Excel as the Analyst&#39;s Workbench</span></a><a class="nav-item" href="ch04-review.html" title="Chapter 4 review: Working with Data: Structure, Measures, and Study Design" aria-label="Chapter 4 review: Working with Data: Structure, Measures, and Study Design"><span class="nav-num">4</span><span class="nav-title">Working with Data: Structure, Measures, and Study Design</span></a><a class="nav-item" href="ch05-review.html" title="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics" aria-label="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics"><span class="nav-num">5</span><span class="nav-title">Healthcare Coding, Terminology, Governance, Privacy, and Ethics</span></a><a class="nav-item" href="ch06-review.html" title="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts" aria-label="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts"><span class="nav-num">6</span><span class="nav-title">Excel Foundations: Formulas, Functions, References, and Charts</span></a><a class="nav-item" href="ch07-review.html" title="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow" aria-label="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow"><span class="nav-num">7</span><span class="nav-title">Importing Data and Building a Reusable Excel Workflow</span></a><a class="nav-item" href="ch08-review.html" title="Chapter 8 review: Cleaning, Transforming, and Validating Data" aria-label="Chapter 8 review: Cleaning, Transforming, and Validating Data"><span class="nav-num">8</span><span class="nav-title">Cleaning, Transforming, and Validating Data</span></a><a class="nav-item" href="ch09-review.html" title="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping" aria-label="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping"><span class="nav-num">9</span><span class="nav-title">Summarizing Data: Descriptive Statistics and Grouping</span></a><a class="nav-item" href="ch10-review.html" title="Chapter 10 review: Distributions, Variation, and Statistical Inference" aria-label="Chapter 10 review: Distributions, Variation, and Statistical Inference"><span class="nav-num">10</span><span class="nav-title">Distributions, Variation, and Statistical Inference</span></a><a class="nav-item" href="ch11-review.html" title="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring" aria-label="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring"><span class="nav-num">11</span><span class="nav-title">Data Visualization, Dashboards, Benchmarking, and Performance Monitoring</span></a><a class="nav-item active" href="ch12-review.html" title="Chapter 12 review: Simple Linear Regression for Numerical Outcomes" aria-label="Chapter 12 review: Simple Linear Regression for Numerical Outcomes" aria-current="page"><span class="nav-num">12</span><span class="nav-title">Simple Linear Regression for Numerical Outcomes</span></a><a class="nav-item" href="ch13-review.html" title="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant" aria-label="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant"><span class="nav-num">13</span><span class="nav-title">Multiple Linear Regression and Holding Factors Constant</span></a><a class="nav-item" href="ch14-review.html" title="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification" aria-label="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification"><span class="nav-num">14</span><span class="nav-title">Logistic Regression for Binary Outcomes and Risk Stratification</span></a><a class="nav-item" href="ch15-review.html" title="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication" aria-label="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication"><span class="nav-num">15</span><span class="nav-title">Applied Healthcare Analytics, Decision Support, and Capstone Communication</span></a></div><div class="sidebar-head"><span class="sidebar-head-text">Book</span></div><div class="nav-list"><a class="nav-item" href="ch12.html" title="Read the chapters" aria-label="Read the chapters"><span class="nav-num">↩</span><span class="nav-title">Read the chapters</span></a></div></nav>
+  <main class="content">
+    <p class="chapter-kicker">Chapter 12 · Review</p>
+    
+    <article class="prose study-page">
+      <h1>Chapter 12 review</h1>
+<p class="study-subtitle"><a href="ch12.html">Simple Linear Regression for Numerical Outcomes</a></p>
+<p class="study-lede">Use this page after you read the chapter. Answer from memory first, then check. <a href="study.html#method">How to study with these pages</a></p>
+<div class="study-dash" id="studyDash" hidden>
+  <div class="sd-stats"><div class="sd-stat" data-stat="core"><span class="sd-num">&ndash;</span><span class="sd-label">Core terms known</span></div><div class="sd-stat" data-stat="practice"><span class="sd-num">&ndash;</span><span class="sd-label">Problems checked</span></div><div class="sd-stat" data-stat="quiz"><span class="sd-num">&ndash;</span><span class="sd-label">Best quiz score</span></div><div class="sd-stat" data-stat="objectives"><span class="sd-num">&ndash;</span><span class="sd-label">Objectives marked Got it</span></div></div>
+  <div class="sd-actions">
+    <button type="button" class="gr-btn gr-btn-primary" id="startCards">Start flashcards</button>
+    <details class="study-more"><summary class="gr-btn gr-btn-ghost">More</summary>
+      <div class="study-more-menu">
+        <button type="button" id="studyPrint">Print study sheet</button>
+        <label class="study-check"><input type="checkbox" id="studyPrintAll"> Print all 24 terms, not only the 10 Core terms</label>
+        <button type="button" id="studyReset">Reset progress for this chapter</button>
+      </div>
+    </details>
+  </div>
+  <p class="sd-note">Progress is stored only in this browser.</p>
+</div>
+<div class="study-tabs" role="tablist" aria-label="Review activities" hidden><button type="button" role="tab" id="tab-flashcards" aria-controls="flashcards" aria-selected="false" tabindex="-1">Flashcards</button><button type="button" role="tab" id="tab-practice" aria-controls="practice" aria-selected="false" tabindex="-1">Practice problems</button><button type="button" role="tab" id="tab-quiz" aria-controls="quiz" aria-selected="false" tabindex="-1">Quiz</button><button type="button" role="tab" id="tab-objectives" aria-controls="objectives" aria-selected="false" tabindex="-1">Objectives</button><button type="button" role="tab" id="tab-big-ideas" aria-controls="big-ideas" aria-selected="false" tabindex="-1">Big ideas</button><button type="button" role="tab" id="tab-term-list" aria-controls="term-list" aria-selected="false" tabindex="-1">Term list</button></div>
+<section id="flashcards" class="study-panel" role="tabpanel" aria-labelledby="tab-flashcards">
+<h2>Key-term flashcards</h2>
+<p class="study-hint">State the definition in your own words before you flip each card, then mark whether you knew it. Start with the 10 Core terms, the ones the chapter's objectives and recap rely on most, and then move to all 24.</p>
+<div class="fc-app" id="flashcards-app" data-chapter="ch12"></div>
+<noscript><p class="study-hint">The flashcards need JavaScript. The term list below works without it.</p></noscript>
+<script type="application/json" id="studyData">{"chapter":"ch12","chapterUrl":"ch12.html","cards":[{"id":"correlation-coefficient-r","term":"Correlation coefficient (r)","def":"A measure of the strength and direction of the straight-line\nrelationship between two numerical variables, also called Pearson’s r,\non a scale from −1 to 1, where 0 means no straight-line relationship.","mdef":"A measure of the strength and direction of the straight-line\nrelationship between two numerical variables, also called Pearson’s r,\non a scale from −1 to 1, where 0 means no straight-line relationship.","core":false,"sec":{"id":"opening-scenario","label":"Opening scenario"}},{"id":"model","term":"Model","def":"A rule, usually an equation with parameters estimated from data, that\nuses inputs to estimate an outcome.","mdef":"A rule, usually an equation with parameters estimated from data, that\nuses inputs to estimate an outcome.","core":false,"sec":{"id":"what-a-model-is","label":"What a model is"}},{"id":"parameter","term":"Parameter","def":"A number in a model, such as a slope or an intercept, whose value is\nestimated from data.","mdef":"A number in a model, such as a slope or an intercept, whose value is\nestimated from data.","core":false,"sec":{"id":"what-a-model-is","label":"What a model is"}},{"id":"fitting-a-model","term":"Fitting (a model)","def":"Estimating a model’s parameters from data so that its outputs match the\nobserved outcomes as closely as possible.","mdef":"Estimating a model’s parameters from data so that its outputs match the\nobserved outcomes as closely as possible.","core":true,"sec":{"id":"what-a-model-is","label":"What a model is"}},{"id":"response-variable","term":"Response variable","def":"The measure a regression line describes or predicts, plotted on the\nvertical axis; also called the dependent variable or outcome.","mdef":"The measure a regression line describes or predicts, plotted on the\nvertical axis; also called the dependent variable or outcome.","core":false,"sec":{"id":"look-before-you-fit-the-scatterplot","label":"Look before you fit: the scatterplot"}},{"id":"explanatory-variable","term":"Explanatory variable","def":"The measure used to describe or predict the response in a regression,\nplotted on the horizontal axis; also called the independent variable or\npredictor.","mdef":"The measure used to describe or predict the response in a regression,\nplotted on the horizontal axis; also called the independent variable or\npredictor.","core":true,"sec":{"id":"look-before-you-fit-the-scatterplot","label":"Look before you fit: the scatterplot"}},{"id":"dependent-variable","term":"Dependent variable","def":"Another name for the response variable: the measure a regression line\ndescribes or predicts, plotted on the vertical axis.","mdef":"Another name for the response variable: the measure a regression line\ndescribes or predicts, plotted on the vertical axis.","core":false,"sec":{"id":"look-before-you-fit-the-scatterplot","label":"Look before you fit: the scatterplot"}},{"id":"independent-variable","term":"Independent variable","def":"Another name for the explanatory variable: the measure used to describe\nor predict the response, plotted on the horizontal axis.","mdef":"Another name for the explanatory variable: the measure used to describe\nor predict the response, plotted on the horizontal axis.","core":false,"sec":{"id":"look-before-you-fit-the-scatterplot","label":"Look before you fit: the scatterplot"}},{"id":"simple-linear-regression","term":"Simple linear regression","def":"A model that describes a numerical response variable with a straight\nline in one explanatory variable.","mdef":"A model that describes a numerical response variable with a straight\nline in one explanatory variable.","core":false,"sec":{"id":"the-line-intercept-and-slope","label":"The line: intercept and slope"}},{"id":"intercept","term":"Intercept","def":"The predicted value of the response when the explanatory variable equals\nzero.","mdef":"The predicted value of the response when the explanatory variable equals\nzero.","core":true,"sec":{"id":"the-line-intercept-and-slope","label":"The line: intercept and slope"}},{"id":"slope","term":"Slope","def":"The change in the predicted response for each one-unit increase in the\nexplanatory variable.","mdef":"The change in the predicted response for each one-unit increase in the\nexplanatory variable.","core":true,"sec":{"id":"the-line-intercept-and-slope","label":"The line: intercept and slope"}},{"id":"residual","term":"Residual","def":"The difference between an observed value of the response and the value\nthe line predicts for it.","mdef":"The difference between an observed value of the response and the value\nthe line predicts for it.","core":true,"sec":{"id":"residuals-and-least-squares","label":"Residuals and least squares"}},{"id":"least-squares-line","term":"Least-squares line","def":"The line that makes the sum of the squared residuals as small as\npossible.","mdef":"The line that makes the sum of the squared residuals as small as\npossible.","core":true,"sec":{"id":"residuals-and-least-squares","label":"Residuals and least squares"}},{"id":"predicted-value","term":"Predicted value","def":"The value of the response that a fitted line gives for a chosen value of\nthe explanatory variable.","mdef":"The value of the response that a fitted line gives for a chosen value of\nthe explanatory variable.","core":false,"sec":{"id":"prediction-and-extrapolation","label":"Prediction and extrapolation"}},{"id":"extrapolation","term":"Extrapolation","def":"The use of a fitted line to predict for values of the explanatory\nvariable outside the range of the data used to fit it.","mdef":"The use of a fitted line to predict for values of the explanatory\nvariable outside the range of the data used to fit it.","core":true,"sec":{"id":"prediction-and-extrapolation","label":"Prediction and extrapolation"}},{"id":"residual-plot","term":"Residual plot","def":"A scatterplot of residuals against predicted values, with a reference\nline at zero, used to judge whether a line describes the data\nadequately.","mdef":"A scatterplot of residuals against predicted values, with a reference\nline at zero, used to judge whether a line describes the data\nadequately.","core":true,"sec":{"id":"checking-the-fit-residual-plots","label":"Checking the fit: residual plots"}},{"id":"non-constant-spread","term":"Non-constant spread","def":"A residual pattern in which the residuals scatter farther from zero in\none part of the plot than in another.","mdef":"A residual pattern in which the residuals scatter farther from zero in\none part of the plot than in another.","core":false,"sec":{"id":"checking-the-fit-residual-plots","label":"Checking the fit: residual plots"}},{"id":"r-squared","term":"R-squared","def":"The share of the variation in the response that a fitted line accounts\nfor, from 0 to 1; in simple linear regression, the square of the\ncorrelation coefficient.","mdef":"The share of the variation in the response that a fitted line accounts\nfor, from 0 to 1; in simple linear regression, the square of the\ncorrelation coefficient.","core":true,"sec":{"id":"r-squared-how-much-the-line-explains","label":"R-squared: how much the line explains"}},{"id":"coefficient-of-determination","term":"Coefficient of determination","def":"The formal name for R-squared, the share of the variation in the\nresponse that a fitted line accounts for.","mdef":"The formal name for R-squared, the share of the variation in the\nresponse that a fitted line accounts for.","core":false,"sec":{"id":"r-squared-how-much-the-line-explains","label":"R-squared: how much the line explains"}},{"id":"outlier-in-regression","term":"Outlier (in regression)","def":"A point with a large residual, far above or below the fitted line.","mdef":"A point with a large residual, far above or below the fitted line.","core":false,"sec":{"id":"outliers-leverage-and-influential-points","label":"Outliers, leverage, and influential points"}},{"id":"leverage","term":"Leverage","def":"The potential of a point to tilt a fitted line, high when its value of\nthe explanatory variable is far from the others.","mdef":"The potential of a point to tilt a fitted line, high when its value of\nthe explanatory variable is far from the others.","core":false,"sec":{"id":"outliers-leverage-and-influential-points","label":"Outliers, leverage, and influential points"}},{"id":"influential-point","term":"Influential point","def":"A point whose removal noticeably changes the slope or the intercept of a\nfitted line.","mdef":"A point whose removal noticeably changes the slope or the intercept of a\nfitted line.","core":true,"sec":{"id":"outliers-leverage-and-influential-points","label":"Outliers, leverage, and influential points"}},{"id":"confounding-variable","term":"Confounding variable","def":"A third factor, related to both the explanatory variable and the\nresponse, that can create or distort an association between them.","mdef":"A third factor, related to both the explanatory variable and the\nresponse, that can create or distort an association between them.","core":false,"sec":{"id":"association-not-causation","label":"Association, not causation"}},{"id":"ecological-fallacy","term":"Ecological fallacy","def":"The error of reading an association observed between groups, such as\ncounties, as if it held for the individuals within them.","mdef":"The error of reading an association observed between groups, such as\ncounties, as if it held for the individuals within them.","core":false,"sec":{"id":"practice-a-county-diabetes-and-obesity","label":"Practice A: county diabetes and obesity"}}]}</script>
+</section>
+<section id="practice" class="study-panel" role="tabpanel" aria-labelledby="tab-practice">
+<h2>Practice problems</h2>
+<p class="study-hint">These are the chapter's Try It and Practice tasks. Work each one in Excel or on paper before you open the answer, then mark whether your result matched. The datasets are on the <a href="datasets.html">Datasets</a> page.</p>
+<div class="pp-list"><article class="pp-item" data-id="p-try-it-residuals-by-hand-tryit-1">
+<header class="pp-head"><h3>1. Try It: residuals by hand</h3><a class="pp-src" href="ch12.html#try-it-1">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Calculate two residuals by hand from the line predicted charges =
+$6,344.31 + $2,131.62 × days, using stays from Table 1.</p>
+<ol type="1">
+<li>For IPD007584, a 12-day stay charged $30,974.13, calculate the
+predicted charge and the residual.</li>
+<li>For IPD005645, a 5.7-day stay charged $124,953.57, do the same.</li>
+<li>State in one sentence which stay the line describes well, and name
+one feature of the second stay, visible in the table, that the line does
+not take into account.</li>
+</ol>
+
+</div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> For IPD007584, the
+predicted charge is $6,344.31 + $2,131.62 × 12 = $31,923.75, and the
+residual is $30,974.13 − $31,923.75 = −$949.62; the stay was charged
+about $950 less than predicted. For IPD005645, the predicted charge is
+$6,344.31 + $2,131.62 × 5.7 = $18,494.54, and the residual is
+$124,953.57 − $18,494.54 = +$106,459.03. The line describes the 12-day
+stay well, missing it by about 3 percent of its charges, and misses the
+cardiology stay by more than $106,000. The table shows one feature the
+line does not take into account: the stay included ICU care. (With
+unrounded coefficients, Excel gives residuals of −$949.66 and
++$106,459.01.)</p></div></details>
+</article>
+<article class="pp-item" data-id="p-practice-a">
+<header class="pp-head"><h3>2. Practice A: county diabetes and obesity</h3><a class="pp-src" href="ch12.html#practice-a-county-diabetes-and-obesity">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Fit a line of the diagnosed diabetes rate on the obesity rate across
+counties, read its slope, and check its residual plot. The file holds
+one row for each of 3,143 counties and county equivalents, with rates
+stated as percentages of adults.</p><details class="pp-steps"><summary>Show the full task</summary><div class="caution">
+<p>County rates describe counties, not people. A slope fitted to county
+rates shows how diabetes rates differ between counties with different
+obesity rates; it does not show how one person’s diabetes risk changes
+with that person’s weight. Reading a group-level association as an
+individual one is the <strong>ecological fallacy</strong>, a term that
+comes from a classic study showing that correlations between group rates
+can differ sharply from the correlations among the individuals in those
+groups (Robinson, 1950).</p>
+</div>
+<ol type="1">
+<li>Open <a class="ds-ref" href="datasets/PH1_places_county_wide.csv" download title="Download PH1_places_county_wide.csv"><code>datasets/PH1_places_county_wide.csv</code></a>, then choose
+<strong>File &gt; Save As</strong> and save a copy named
+<code>ch12_counties.xlsx</code>.</li>
+<li>Click any cell inside the data, choose <strong>Insert &gt;
+Table</strong>, confirm <strong>My table has headers</strong>, and click
+<strong>OK</strong>. On the <strong>Table Design</strong> tab, set the
+<strong>Table Name</strong> to <code>Places</code>, the name Chapter 11
+used for the same file.</li>
+<li>Click the column letter <code>G</code> (<code>obesity_pct</code>)
+and drag to <code>H</code> (<code>diagnosed_diabetes_pct</code>). Choose
+<strong>Insert &gt; Charts &gt; Scatter</strong>.</li>
+<li>Title the chart <code>County diagnosed diabetes and obesity</code>,
+and add the axis titles <code>Adults with obesity (%)</code> and
+<code>Adults with diagnosed diabetes (%)</code>.</li>
+<li>Read the four features: direction, form, strength, and unusual
+points.</li>
+<li>Add a <strong>Linear</strong> trendline with <strong>Display
+Equation on chart</strong> and <strong>Display R-squared value on
+chart</strong>, as in Part C. The label reads about
+<code>y = 0.4523x - 0.4058</code> and <code>R² = 0.6145</code>.</li>
+<li>Add a worksheet named <code>Model</code>. In <code>A3</code> type
+<code>Counties</code>; in <code>B3</code> enter
+<code>=COUNT(Places[obesity_pct])</code>. It shows
+<code>3143</code>.</li>
+<li>In <code>A4</code> type <code>Slope</code>; in <code>B4</code> enter
+<code>=SLOPE(Places[diagnosed_diabetes_pct], Places[obesity_pct])</code>.
+It shows about <code>0.4523</code>.</li>
+<li>In <code>A5</code> type <code>Intercept</code>; in <code>B5</code>
+enter
+<code>=INTERCEPT(Places[diagnosed_diabetes_pct], Places[obesity_pct])</code>.
+It shows about <code>-0.4058</code>.</li>
+<li>In <code>A6</code> type <code>R-squared</code>; in <code>B6</code>
+enter
+<code>=RSQ(Places[diagnosed_diabetes_pct], Places[obesity_pct])</code>.
+It shows about <code>0.614</code>.</li>
+<li>Return to the data sheet. Click <code>T1</code>, type
+<code>predicted_diabetes</code>, and press Enter. In <code>T2</code>
+enter <code>=Model!$B$5+Model!$B$4*[@[obesity_pct]]</code>.
+<code>T2</code> shows about <code>14.79</code>, the predicted rate for
+Cleburne County, Alabama, whose obesity rate is 33.6 percent.</li>
+<li>Click <code>U1</code>, type <code>residual</code>, and press Enter.
+In <code>U2</code> enter
+<code>=[@[diagnosed_diabetes_pct]]-[@[predicted_diabetes]]</code>.
+<code>U2</code> shows about <code>2.41</code>.</li>
+<li>On the <code>Model</code> sheet, in <code>A7</code> type
+<code>Average residual</code>; in <code>B7</code> enter
+<code>=AVERAGE(Places[residual])</code>, and format it as
+<strong>Number</strong>. It shows <code>0.00</code>.</li>
+<li>On the data sheet, select columns <code>T</code> and <code>U</code>,
+choose <strong>Insert &gt; Charts &gt; Scatter</strong>, and title the
+chart <code>Residuals against predicted diabetes rate</code>. Name the
+pattern it shows, using the four patterns in Figure 13.</li>
+<li>On the <code>Model</code> sheet, in <code>A8</code> type
+<code>Predicted, 30% obesity</code>; in <code>B8</code> enter
+<code>=FORECAST.LINEAR(30, Places[diagnosed_diabetes_pct], Places[obesity_pct])</code>.
+It shows about <code>13.16</code>.</li>
+<li>In <code>A9</code> type <code>Predicted, 40% obesity</code>; in
+<code>B9</code> enter the same formula with <code>40</code> in place of
+<code>30</code>. It shows about <code>17.69</code>.</li>
+<li>Write two sentences: one that interprets the slope for a 10-point
+difference in obesity rates, and one that states what the R-squared
+means. Compare your chart with Figure 22 and save.</li>
+</ol>
+<figure id="fig:ch12-county">
+<img src="figures/generated/ch_12_county.png"
+alt="Figure 22: County diagnosed diabetes rates against obesity rates for 3,143 counties, with the least-squares line: predicted diabetes % = −0.41 + 0.45 × obesity %, R² = 0.61. Source: datasets/PH1_places_county_wide.csv, synthetic county estimates modeled on CDC PLACES, release year 2025." />
+<figcaption aria-hidden="true">Figure 22: County diagnosed diabetes
+rates against obesity rates for 3,143 counties, with the least-squares
+line: predicted diabetes % = −0.41 + 0.45 × obesity %, R² = 0.61.
+Source: <a class="ds-ref" href="datasets/PH1_places_county_wide.csv" download title="Download PH1_places_county_wide.csv"><code>datasets/PH1_places_county_wide.csv</code></a>, synthetic
+county estimates modeled on CDC PLACES, release year 2025.</figcaption>
+</figure></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> The scatterplot shows a
+positive direction, a straight form, and moderately strong clustering,
+with short horizontal rows of points at the 4 and 24 percent limits on
+the diabetes rate. The slope, about <code>0.45</code>, means that a
+county with an obesity rate 10 percentage points higher has a predicted
+diagnosed diabetes rate about 4.5 points higher. The R-squared of
+<code>0.61</code> means obesity rates account for about 61 percent of
+the variation in diabetes rates across these counties.</p>
+<p>The residual plot shows a band of roughly even width with no curve or
+fan; the SD of the residuals is about 2.2 to 2.3 points in each third of
+the predicted values. The intercept, <code>-0.41</code>, would be a
+negative diabetes rate at zero obesity, which is impossible and also
+outside the observed obesity rates of 15 to 52 percent: an
+extrapolation. These are synthetic county rates, and the association
+describes counties, not individuals.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-practice-b">
+<header class="pp-head"><h3>3. Practice B: blood pressure and age in the registry</h3><a class="pp-src" href="ch12.html#practice-b-blood-pressure-and-age-in-the-registry">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Fit a line of systolic blood pressure on age for the patients in the
+registry, with less guidance. This exercise names the functions and
+gives you values to check against, but leaves the formulas for you to
+build.</p><details class="pp-steps"><summary>Show the full task</summary><p>Goal: a scatterplot with a fitted line, and a <code>Model</code>
+sheet that reports the count, slope, intercept, R-squared, correlation,
+and two predictions for the line of <code>bp_systolic_last</code> on
+<code>age</code>. The <code>bp_systolic_last</code> column holds each
+patient’s most recent systolic blood pressure (BP), in millimeters of
+mercury (mmHg).</p>
+<ol type="1">
+<li>Open <a class="ds-ref" href="datasets/DS7_registry_clean.csv" download title="Download DS7_registry_clean.csv"><code>datasets/DS7_registry_clean.csv</code></a>, save a copy named
+<code>ch12_registry.xlsx</code>, and convert the data to a Table named
+<code>Registry</code>.</li>
+<li>Draw a scatterplot of systolic blood pressure against age, with a
+linear trendline that displays its equation and R-squared.
+<ul>
+<li>The two columns are not next to each other: <code>age</code> is
+column <code>G</code> and <code>bp_systolic_last</code> is column
+<code>V</code>. Select them as in step 5 of the walkthrough, with age
+first, and confirm with <strong>Select Data</strong> that the X values
+refer to <code>age</code>, as in step 6.</li>
+</ul></li>
+<li>On a <code>Model</code> sheet, calculate the count, slope,
+intercept, R-squared, and correlation with <code>COUNT</code>,
+<code>SLOPE</code>, <code>INTERCEPT</code>, <code>RSQ</code>, and
+<code>CORREL</code>.
+<ul>
+<li>Remember the argument order: the response column,
+<code>Registry[bp_systolic_last]</code>, comes first.</li>
+</ul></li>
+<li>Use <code>FORECAST.LINEAR</code> to predict systolic blood pressure
+at ages 40 and 70.</li>
+<li>Write two sentences: one that interprets the slope per decade of
+age, and one that explains what the R-squared does and does not say
+about age and blood pressure.
+<ul>
+<li><strong>Check your work:</strong> the count is <code>10,000</code>,
+the slope about <code>0.2046</code> mmHg per year (about
+<code>2.0</code> per decade), the intercept about <code>113.91</code>,
+R-squared about <code>0.060</code>, and the correlation about
+<code>0.245</code>. The predictions are about <code>122.10</code> mmHg
+at age 40 and <code>128.24</code> at age 70. Your chart should resemble
+Figure 23.</li>
+<li>The intercept is the predicted pressure at age 0, but the registry
+holds only adults aged 18 to 90, so it is an extrapolation and has no
+clinical meaning. The low R-squared means age accounts for about 6
+percent of the variation in blood pressure; the remaining 94 percent is
+not explained by this line. The positive direction of the slope agrees
+with national survey data showing that high blood pressure becomes more
+common with age, although those data do not establish the size of the
+slope (Fryar et al., 2017).</li>
+</ul></li>
+</ol>
+<figure id="fig:ch12-bp-age">
+<img src="figures/generated/ch_12_bp_age.png"
+alt="Figure 23: Most recent systolic blood pressure against age for 10,000 registry patients, with the least-squares line: predicted systolic BP = 113.9 + 0.20 × age, R² = 0.06. Ages are whole years, spread slightly sideways so the points do not overlap. Source: datasets/DS7_registry_clean.csv, registry as of December 31, 2025." />
+<figcaption aria-hidden="true">Figure 23: Most recent systolic blood
+pressure against age for 10,000 registry patients, with the
+least-squares line: predicted systolic BP = 113.9 + 0.20 × age, R² =
+0.06. Ages are whole years, spread slightly sideways so the points do
+not overlap. Source: <a class="ds-ref" href="datasets/DS7_registry_clean.csv" download title="Download DS7_registry_clean.csv"><code>datasets/DS7_registry_clean.csv</code></a>,
+registry as of December 31, 2025.</figcaption>
+</figure></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> Each additional year of
+age is associated with a predicted systolic pressure about 0.20 mmHg
+higher, or about 2 mmHg per decade. Age accounts for about 6 percent of
+the variation in blood pressure. The remaining 94 percent is not
+explained by this line; it may reflect other patient characteristics,
+measurement variation, or chance. A low R-squared does not mean the
+slope is absent or unimportant.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-practice-c">
+<header class="pp-head"><h3>4. Practice C: compare three relationships in the wellness screening file</h3><a class="pp-src" href="ch12.html#practice-c-compare-three-relationships-in-the-wellness-screening-file">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Open <a class="ds-ref" href="datasets/DS9_wellness_screening.csv" download title="Download DS9_wellness_screening.csv"><code>datasets/DS9_wellness_screening.csv</code></a>, the file of
+100 adults introduced with Figure 6, and compare the following three
+pairs of columns. None of these pairs appears in that figure, so you
+discover each relationship yourself. In each pair, the first column is
+the response variable and the second is the explanatory variable.</p><details class="pp-steps"><summary>Show the full task</summary><ul>
+<li><strong>Pair 1:</strong> body weight in kilograms
+(<code>weight_kg</code>, column <code>P</code>) and waist circumference
+in centimeters (<code>waist_cm</code>, column <code>E</code>).</li>
+<li><strong>Pair 2:</strong> high-density lipoprotein (HDL) cholesterol
+in milligrams per deciliter, mg/dL (<code>hdl_cholesterol</code>, column
+<code>R</code>), and waist circumference in centimeters
+(<code>waist_cm</code>, column <code>E</code>).</li>
+<li><strong>Pair 3:</strong> vitamin D level in nanograms per
+milliliter, ng/mL (<code>vitamin_d</code>, column <code>T</code>), and
+height in centimeters (<code>height_cm</code>, column
+<code>O</code>).</li>
+</ul>
+<p>For each pair:</p>
+<ol type="1">
+<li>Create a scatterplot with the explanatory variable on the horizontal
+axis.</li>
+<li>Add a linear trendline that displays its equation and
+R-squared.</li>
+<li>Calculate <code>r</code> with <code>CORREL</code>.</li>
+<li>Write one or two sentences that explain the relationship:
+<ul>
+<li>its direction (positive, negative, or no meaningful straight-line
+relationship),</li>
+<li>its strength, using <code>r</code>,</li>
+<li>what the slope means in the units of the data,</li>
+<li>how much of the variation the line accounts for, using
+R-squared.</li>
+</ul></li>
+</ol>
+<p>Then, for all three pairs together:</p>
+<ol start="5" type="1">
+<li>Write two sentences that compare the pairs: which relationship is
+strongest, which is negative, and which shows no meaningful
+straight-line relationship.</li>
+</ol>
+<div class="tryit" id="try-it-2">
+<p>The following model is illustrative, not drawn from the book’s
+datasets. An analyst fits a simple linear regression across 40
+outpatient clinics, with each clinic’s average patient-experience score
+(0 to 100) as the response and its average wait time in minutes as the
+explanatory variable. The clinics’ average waits range from 10 to 55
+minutes. The line is predicted score = 92.0 − 0.45 × wait minutes, with
+an R-squared of 0.38.</p>
+<ol type="1">
+<li>Interpret the slope in one sentence, with units.</li>
+<li>Calculate the predicted score for a clinic with a 20-minute wait and
+for one with a 40-minute wait, and state the difference.</li>
+<li>Say whether the intercept, 92.0, describes any of the 40 clinics,
+and why.</li>
+<li>A manager asks for the predicted score of a clinic with a 90-minute
+wait. State what you would tell the manager.</li>
+<li>Explain what an R-squared of 0.38 indicates, and identify one
+limitation of its interpretation.</li>
+</ol>
+
+</div>
+<div class="goingdeeper">
+<p><strong>Modeling the logarithm of a skewed response.</strong> When a
+response is right-skewed, as inpatient charges are, analysts often fit
+the line to the natural logarithm of the response instead of the
+response itself (Gelman et al., 2020). The natural logarithm is a scale
+on which equal steps represent equal percentage changes rather than
+equal dollar amounts, so a stay charged $20,000 and one charged $40,000
+sit the same distance apart as stays charged $40,000 and $80,000. In
+Excel, a calculated column with <code>=LN([@[total_charges_usd]])</code>
+holds the logarithm, and <code>SLOPE</code> and <code>INTERCEPT</code>
+fit the line as before. For the Riverbend stays, the slope on the log
+scale is <code>0.1015</code>. Converted with
+<code>=EXP(0.1015)-1</code>, it says that each additional day is
+associated with charges about 10.7 percent higher, a percentage change
+rather than a fixed dollar amount. The R-squared on the log scale,
+0.217, measures fit to the logarithm of charges, a different response,
+so it cannot be compared with the 0.218 for dollars. The residual plot
+is the better guide: the SD of the residuals is nearly the same in each
+third of the predicted values, so the fan in Figure 14 largely
+disappears. The trade-off is interpretation: results on the logarithmic
+scale must be converted back to dollars before they are reported.</p>
+<p><strong>The Analysis ToolPak’s Regression tool.</strong> The
+<strong>Data &gt; Data Analysis &gt; Regression</strong> command, from
+the add-in introduced in Chapter 3, fits the same line and writes a full
+output table (Microsoft, n.d.-f). The ToolPak is available only in
+desktop Excel for Windows and Mac, not in Excel for the web; on the web,
+<code>SLOPE</code>, <code>INTERCEPT</code>, and <code>RSQ</code> give
+the same line, and <code>LINEST</code>, which Chapter 13 introduces,
+returns the full set of coefficients and their standard errors. Its
+<strong>Coefficients</strong> column repeats the intercept and slope
+from Part D, <strong>R Square</strong> repeats <code>B6</code>, and the
+<strong>Residuals</strong> option writes the residual column from Part
+E. The table also reports a standard error, a p-value, and a 95 percent
+confidence interval for each coefficient, which apply Chapter 10’s ideas
+to the slope. Those columns assume residuals of even spread, so with a
+fan like Figure 14, read them with caution. Chapter 13 reads them when
+it adds more explanatory variables.</p>
+</div>
+<div class="realworld">
+<p>The following is an illustrative scenario, not a specific
+organization. A hospital’s finance committee reviews the charges line
+and a manager proposes a target: discharge every patient one day earlier
+and save about $2,132 per stay. The proposal treats the slope as the
+effect of an intervention. The slope compares stays of different lengths
+across many patients; it does not measure what one patient’s charges
+would be if that patient left a day sooner. Long stays tend to belong to
+sicker patients who also receive more intensive services, so part of the
+$2,132 may reflect severity rather than the added days. Charges are also
+not costs, so even an accurate reduction in charges would not translate
+dollar for dollar into savings. Discharging a patient before the patient
+is clinically ready could also carry its own risks, including a return
+to the hospital. The analyst reframes the result for the committee:
+“Across our stays, each additional day is associated with about $2,132
+more in charges. That figure does not show what shortening a stay would
+save. Chapter 13’s methods, which hold severity and ICU care constant,
+are the next step toward that question.”</p>
+</div>
+<div class="recap">
+<ul>
+<li>A scatterplot comes first: read its direction, form, strength, and
+unusual points, because a line and its summary numbers describe only the
+straight-line part of a relationship.</li>
+<li>Simple linear regression fits predicted response = intercept + slope
+× explanatory variable by least squares, the line that makes the sum of
+the squared residuals as small as possible; <code>SLOPE</code>,
+<code>INTERCEPT</code>, <code>RSQ</code>, and the chart trendline all
+return it.</li>
+<li>The slope is the change in the predicted response for each one-unit
+increase in the explanatory variable, read in the data’s units; the
+intercept is meaningful only when zero lies within the data.</li>
+<li>A residual is actual minus predicted; a residual plot should show a
+patternless band, and a curve, a fan, or a distant point signals that a
+straight line does not adequately represent the pattern.</li>
+<li>R-squared is the share of variation the line accounts for and equals
+<code>r</code> squared; it measures fit, not correctness or cause.
+Predictions beyond the data’s range are extrapolations, a few
+influential points can move the slope, and a slope describes an
+association, not the effect of changing the explanatory variable.</li>
+</ul>
+</div>
+<div class="exercises">
+<ol type="1">
+<li>For each of the six scatterplots in Figure 24, state the direction,
+form, and strength, and say whether a straight line would describe the
+points adequately. Name the plot with a point that would change the
+slope most if it were removed, and the plot whose residual plot would
+show a fan.</li>
+</ol>
+<figure id="fig:ch12-reading-practice">
+<img src="figures/generated/ch_12_reading_practice.png"
+alt="Figure 24: Six simulated scatterplots, labeled A to F, for exercise 1. Source: concept schematic with simulated data." />
+<figcaption aria-hidden="true">Figure 24: Six simulated scatterplots,
+labeled A to F, for exercise 1. Source: concept schematic with simulated
+data.</figcaption>
+</figure>
+<ol start="2" type="1">
+<li>Open <a class="ds-ref" href="datasets/DS9_wellness_screening.csv" download title="Download DS9_wellness_screening.csv"><code>datasets/DS9_wellness_screening.csv</code></a> and draw four
+scatterplots: grip strength (<code>grip_strength_kg</code>, column
+<code>Q</code>) against age (<code>age</code>, column <code>B</code>);
+HDL cholesterol (<code>hdl_cholesterol</code>, column <code>R</code>)
+against weekly exercise (<code>exercise_hours_week</code>, column
+<code>H</code>); screen time (<code>screen_time_hours</code>, column
+<code>S</code>) against sleep (<code>sleep_hours</code>, column
+<code>M</code>); and weight (<code>weight_kg</code>, column
+<code>P</code>) against height (<code>height_cm</code>, column
+<code>O</code>). Add a linear trendline to each that displays its
+equation and R-squared, calculate <code>r</code> for each pair with
+<code>CORREL</code>, and describe each relationship by its direction,
+form, and strength. For which pair does a straight line misdescribe the
+points, and how can you tell from the scatterplot?</li>
+<li>Using the line for HDL cholesterol on waist circumference from
+Practice C, predicted HDL = 113.61 − 0.594 × waist in centimeters, state
+the change in predicted HDL cholesterol for a waist 10 centimeters
+larger, and explain why the intercept should not be read as the HDL
+cholesterol of a person with a waist of 0 centimeters. If waist were
+recorded in inches (1 inch = 2.54 centimeters), what would the slope be,
+and would R-squared change?</li>
+<li>An 8-day stay was charged $30,000. Using the walkthrough’s line,
+calculate the predicted charge and the residual, and state whether the
+line over-predicted or under-predicted this stay.</li>
+<li>Draw the residual plot for the county line in Practice A, and
+compare it with the residual plot for the charges line in Figure 14. For
+which of the two lines could you report a single typical prediction
+error, such as <code>=STDEV.S</code> of the residuals, without
+qualification? Explain why, using the pattern each residual plot
+shows.</li>
+<li>A report on clinic data gives a fitted line with a negative slope
+and an R-squared of 0.09, and a colleague concludes that the two
+measures are unrelated. Calculate <code>r</code>, including its sign,
+and write a two-sentence reply.</li>
+<li>A county health official reads the Practice A line and writes: “If
+our county lowers its obesity rate by 10 percentage points, its diabetes
+rate will fall by 4.5 points, and a county with 60 percent obesity
+should expect a diabetes rate of about 27 percent.” Identify three
+problems with this statement, drawing on extrapolation, association
+versus cause, and the ecological fallacy, and rewrite it as an accurate
+statement.</li>
+</ol>
+</div>
+<div class="answerkey">
+<p><strong>Try It (residuals by hand).</strong> For IPD007584, the
+predicted charge is $6,344.31 + $2,131.62 × 12 = $31,923.75, and the
+residual is $30,974.13 − $31,923.75 = −$949.62; the stay was charged
+about $950 less than predicted. For IPD005645, the predicted charge is
+$6,344.31 + $2,131.62 × 5.7 = $18,494.54, and the residual is
+$124,953.57 − $18,494.54 = +$106,459.03. The line describes the 12-day
+stay well, missing it by about 3 percent of its charges, and misses the
+cardiology stay by more than $106,000. The table shows one feature the
+line does not take into account: the stay included ICU care. (With
+unrounded coefficients, Excel gives residuals of −$949.66 and
++$106,459.01.)</p>
+<p><strong>Try It (wait-time model).</strong> (1) For each additional
+minute of average wait, a clinic’s predicted patient-experience score is
+0.45 points lower. (2) At 20 minutes the prediction is 92.0 − 0.45 × 20
+= 83.0; at 40 minutes it is 92.0 − 0.45 × 40 = 74.0; the difference,
+−9.0 points, equals 20 minutes times the slope. (3) No: no clinic has a
+zero-minute wait, and the observed waits start at 10 minutes, so the
+intercept only anchors the line. (4) The line’s prediction, 92.0 − 0.45
+× 90 = 51.5, is an extrapolation far beyond the longest observed wait of
+55 minutes, and the data cannot show whether the straight line holds
+there; the analyst should decline to report it as a prediction. (5)
+Average wait accounts for 38 percent of the variation in clinic scores,
+and the other 62 percent is not explained by this line; the R-squared
+does not show that shorter waits would raise scores, and because the
+data describe clinics, it says nothing directly about individual
+patients.</p>
+<p><strong>Practice A interpretation.</strong> The scatterplot shows a
+positive direction, a straight form, and moderately strong clustering,
+with short horizontal rows of points at the 4 and 24 percent limits on
+the diabetes rate. The slope, about <code>0.45</code>, means that a
+county with an obesity rate 10 percentage points higher has a predicted
+diagnosed diabetes rate about 4.5 points higher. The R-squared of
+<code>0.61</code> means obesity rates account for about 61 percent of
+the variation in diabetes rates across these counties.</p>
+<p>The residual plot shows a band of roughly even width with no curve or
+fan; the SD of the residuals is about 2.2 to 2.3 points in each third of
+the predicted values. The intercept, <code>-0.41</code>, would be a
+negative diabetes rate at zero obesity, which is impossible and also
+outside the observed obesity rates of 15 to 52 percent: an
+extrapolation. These are synthetic county rates, and the association
+describes counties, not individuals.</p>
+<p><strong>Practice B interpretation.</strong> Each additional year of
+age is associated with a predicted systolic pressure about 0.20 mmHg
+higher, or about 2 mmHg per decade. Age accounts for about 6 percent of
+the variation in blood pressure. The remaining 94 percent is not
+explained by this line; it may reflect other patient characteristics,
+measurement variation, or chance. A low R-squared does not mean the
+slope is absent or unimportant.</p>
+<p><strong>Practice C interpretation.</strong> Check values: weight on
+waist, slope <code>1.649</code>, intercept <code>-76.00</code>,
+R-squared <code>0.706</code>, <code>r</code> <code>0.840</code>; HDL
+cholesterol on waist, slope <code>-0.594</code>, intercept
+<code>113.61</code>, R-squared <code>0.262</code>, <code>r</code>
+<code>-0.512</code>; vitamin D on height, slope <code>-0.032</code>,
+intercept <code>36.22</code>, R-squared <code>0.001</code>,
+<code>r</code> <code>-0.024</code>. Example sentences, which yours need
+not match word for word:</p>
+<ul>
+<li><strong>Weight and waist:</strong> “Across 100 adults, body weight
+is higher by about 1.65 kilograms for each additional centimeter of
+waist circumference; <code>r</code> is 0.84, a strong positive
+relationship, and the line accounts for about 71 percent of the
+variation in weight.”</li>
+<li><strong>HDL cholesterol and waist:</strong> “Across 100 adults, HDL
+cholesterol is lower by about 0.59 mg/dL for each additional centimeter
+of waist circumference; <code>r</code> is −0.51, a moderate negative
+relationship, and the line accounts for about 26 percent of the
+variation in HDL cholesterol.”</li>
+<li><strong>Vitamin D and height:</strong> “Across 100 adults, vitamin D
+level shows no meaningful straight-line relationship with height;
+<code>r</code> is −0.02, and the line accounts for less than 1 percent
+of the variation.”</li>
+</ul>
+<p>Comparison: weight and waist is the strongest relationship; HDL
+cholesterol and waist is the negative one, of moderate strength; and
+height has no meaningful straight-line relationship with vitamin D, so
+its slope of −0.03 ng/mL per centimeter should not be interpreted. In
+the first two scatterplots, one participant (WS035) sits far to the
+right of the others, a high-leverage point worth noting. All three are
+associations in synthetic data, not causes.</p>
+<p><strong>Exercises.</strong> Answers to the end-of-chapter exercises
+are provided to instructors in the instructor answer guide.</p>
+</div>
+<div class="furtherreading">
+<ul>
+<li>Agency for Healthcare Research and Quality. (2026).
+<em>Cost-to-charge ratio files.</em> Healthcare Cost and Utilization
+Project. <a href="https://hcup-us.ahrq.gov/db/ccr/costtocharge.jsp"
+class="uri">https://hcup-us.ahrq.gov/db/ccr/costtocharge.jsp</a></li>
+<li>Anscombe, F. J. (1973). Graphs in statistical analysis. <em>The
+American Statistician, 27</em>(1), 17–21. <a
+href="https://doi.org/10.1080/00031305.1973.10478966"
+class="uri">https://doi.org/10.1080/00031305.1973.10478966</a></li>
+<li>Bewick, V., Cheek, L., &amp; Ball, J. (2003). Statistics review 7:
+Correlation and regression. <em>Critical Care, 7</em>(6), 451–459. <a
+href="https://doi.org/10.1186/cc2401"
+class="uri">https://doi.org/10.1186/cc2401</a></li>
+<li>Box, G. E. P. (1976). Science and statistics. <em>Journal of the
+American Statistical Association, 71</em>(356), 791–799. <a
+href="https://doi.org/10.1080/01621459.1976.10480949"
+class="uri">https://doi.org/10.1080/01621459.1976.10480949</a></li>
+<li>Box, G. E. P., &amp; Draper, N. R. (1987). <em>Empirical
+model-building and response surfaces.</em> Wiley.</li>
+<li>Centers for Disease Control and Prevention. (2025). <em>PLACES:
+Methodology.</em> <a
+href="https://www.cdc.gov/places/methodology/index.html"
+class="uri">https://www.cdc.gov/places/methodology/index.html</a></li>
+<li>Diez, D. M., Çetinkaya-Rundel, M., &amp; Barr, C. D. (2019).
+<em>OpenIntro statistics</em> (4th ed.). OpenIntro. <a
+href="https://www.openintro.org/book/os/"
+class="uri">https://www.openintro.org/book/os/</a></li>
+<li>Fryar, C. D., Ostchega, Y., Hales, C. M., Zhang, G., &amp;
+Kruszon-Moran, D. (2017). <em>Hypertension prevalence and control among
+adults: United States, 2015–2016</em> (NCHS Data Brief No. 289).
+National Center for Health Statistics. <a
+href="https://www.cdc.gov/nchs/products/databriefs/db289.htm"
+class="uri">https://www.cdc.gov/nchs/products/databriefs/db289.htm</a></li>
+<li>Gelman, A., Hill, J., &amp; Vehtari, A. (2020). <em>Regression and
+other stories.</em> Cambridge University Press. <a
+href="https://doi.org/10.1017/9781139161879"
+class="uri">https://doi.org/10.1017/9781139161879</a></li>
+<li>James, G., Witten, D., Hastie, T., &amp; Tibshirani, R. (2021).
+<em>An introduction to statistical learning: With applications in R</em>
+(2nd ed.). Springer. <a href="https://doi.org/10.1007/978-1-0716-1418-1"
+class="uri">https://doi.org/10.1007/978-1-0716-1418-1</a></li>
+<li>Microsoft. (n.d.-a). <em>Add a trend or moving average line to a
+chart.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/office/excelexp/add-a-trend-or-moving-average-line-to-a-chart"
+class="uri">https://support.microsoft.com/en-us/office/excelexp/add-a-trend-or-moving-average-line-to-a-chart</a></li>
+<li>Microsoft. (n.d.-b). <em>FORECAST and FORECAST.LINEAR
+functions.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/office/forecast-and-forecast-linear-functions-50ca49c9-7b40-4892-94e4-7ad38bbeda99"
+class="uri">https://support.microsoft.com/en-us/office/forecast-and-forecast-linear-functions-50ca49c9-7b40-4892-94e4-7ad38bbeda99</a></li>
+<li>Microsoft. (n.d.-c). <em>INTERCEPT function.</em> Microsoft Support.
+<a
+href="https://support.microsoft.com/en-us/office/intercept-function-2a9b74e2-9d47-4772-b663-3bca70bf63ef"
+class="uri">https://support.microsoft.com/en-us/office/intercept-function-2a9b74e2-9d47-4772-b663-3bca70bf63ef</a></li>
+<li>Microsoft. (n.d.-d). <em>RSQ function.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/office/rsq-function-d7161715-250d-4a01-b80d-a8364f2be08f"
+class="uri">https://support.microsoft.com/en-us/office/rsq-function-d7161715-250d-4a01-b80d-a8364f2be08f</a></li>
+<li>Microsoft. (n.d.-e). <em>SLOPE function.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/office/slope-function-11fb8f97-3117-4813-98aa-61d7e01276b9"
+class="uri">https://support.microsoft.com/en-us/office/slope-function-11fb8f97-3117-4813-98aa-61d7e01276b9</a></li>
+<li>Microsoft. (n.d.-f). <em>Use the Analysis ToolPak to perform complex
+data analysis.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/office/use-the-analysis-toolpak-to-perform-complex-data-analysis-6c67ccf0-f4a9-487c-8dec-bdb5a2cefab6"
+class="uri">https://support.microsoft.com/en-us/office/use-the-analysis-toolpak-to-perform-complex-data-analysis-6c67ccf0-f4a9-487c-8dec-bdb5a2cefab6</a></li>
+<li>National Institute of Standards and Technology. (2012).
+<em>NIST/SEMATECH e-handbook of statistical methods.</em> <a
+href="https://doi.org/10.18434/M32189"
+class="uri">https://doi.org/10.18434/M32189</a></li>
+<li>Robinson, W. S. (1950). Ecological correlations and the behavior of
+individuals. <em>American Sociological Review, 15</em>(3), 351–357. <a
+href="https://doi.org/10.2307/2087176"
+class="uri">https://doi.org/10.2307/2087176</a></li>
+<li>Schneider, A., Hommel, G., &amp; Blettner, M. (2010). Linear
+regression analysis: Part 14 of a series on evaluation of scientific
+publications. <em>Deutsches Ärzteblatt International, 107</em>(44),
+776–782. <a href="https://doi.org/10.3238/arztebl.2010.0776"
+class="uri">https://doi.org/10.3238/arztebl.2010.0776</a></li>
+<li>Vu, J., &amp; Harrington, D. (2020). <em>Introductory statistics for
+the life and biomedical sciences.</em> OpenIntro. <a
+href="https://www.openintro.org/book/biostat/"
+class="uri">https://www.openintro.org/book/biostat/</a></li>
+</ul>
+</div>
+<div class="glossarybox">
+<dl>
+<dt>Coefficient of determination</dt>
+<dd>
+The formal name for R-squared, the share of the variation in the
+response that a fitted line accounts for.
+</dd>
+<dt>Confounding variable</dt>
+<dd>
+A third factor, related to both the explanatory variable and the
+response, that can create or distort an association between them.
+</dd>
+<dt>Correlation coefficient (r)</dt>
+<dd>
+A measure of the strength and direction of the straight-line
+relationship between two numerical variables, also called Pearson’s r,
+on a scale from −1 to 1, where 0 means no straight-line relationship.
+</dd>
+<dt>Dependent variable</dt>
+<dd>
+Another name for the response variable: the measure a regression line
+describes or predicts, plotted on the vertical axis.
+</dd>
+<dt>Ecological fallacy</dt>
+<dd>
+The error of reading an association observed between groups, such as
+counties, as if it held for the individuals within them.
+</dd>
+<dt>Explanatory variable</dt>
+<dd>
+The measure used to describe or predict the response in a regression,
+plotted on the horizontal axis; also called the independent variable or
+predictor.
+</dd>
+<dt>Extrapolation</dt>
+<dd>
+The use of a fitted line to predict for values of the explanatory
+variable outside the range of the data used to fit it.
+</dd>
+<dt>Fitting (a model)</dt>
+<dd>
+Estimating a model’s parameters from data so that its outputs match the
+observed outcomes as closely as possible.
+</dd>
+<dt>Independent variable</dt>
+<dd>
+Another name for the explanatory variable: the measure used to describe
+or predict the response, plotted on the horizontal axis.
+</dd>
+<dt>Influential point</dt>
+<dd>
+A point whose removal noticeably changes the slope or the intercept of a
+fitted line.
+</dd>
+<dt>Intercept</dt>
+<dd>
+The predicted value of the response when the explanatory variable equals
+zero.
+</dd>
+<dt>Least-squares line</dt>
+<dd>
+The line that makes the sum of the squared residuals as small as
+possible.
+</dd>
+<dt>Leverage</dt>
+<dd>
+The potential of a point to tilt a fitted line, high when its value of
+the explanatory variable is far from the others.
+</dd>
+<dt>Model</dt>
+<dd>
+A rule, usually an equation with parameters estimated from data, that
+uses inputs to estimate an outcome.
+</dd>
+<dt>Non-constant spread</dt>
+<dd>
+A residual pattern in which the residuals scatter farther from zero in
+one part of the plot than in another.
+</dd>
+<dt>Outlier (in regression)</dt>
+<dd>
+A point with a large residual, far above or below the fitted line.
+</dd>
+<dt>Parameter</dt>
+<dd>
+A number in a model, such as a slope or an intercept, whose value is
+estimated from data.
+</dd>
+<dt>Predicted value</dt>
+<dd>
+The value of the response that a fitted line gives for a chosen value of
+the explanatory variable.
+</dd>
+<dt>R-squared</dt>
+<dd>
+The share of the variation in the response that a fitted line accounts
+for, from 0 to 1; in simple linear regression, the square of the
+correlation coefficient.
+</dd>
+<dt>Residual</dt>
+<dd>
+The difference between an observed value of the response and the value
+the line predicts for it.
+</dd>
+<dt>Residual plot</dt>
+<dd>
+A scatterplot of residuals against predicted values, with a reference
+line at zero, used to judge whether a line describes the data
+adequately.
+</dd>
+<dt>Response variable</dt>
+<dd>
+The measure a regression line describes or predicts, plotted on the
+vertical axis; also called the dependent variable or outcome.
+</dd>
+<dt>Simple linear regression</dt>
+<dd>
+A model that describes a numerical response variable with a straight
+line in one explanatory variable.
+</dd>
+<dt>Slope</dt>
+<dd>
+The change in the predicted response for each one-unit increase in the
+explanatory variable.
+</dd>
+</dl>
+</div></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> Check values: weight on
+waist, slope <code>1.649</code>, intercept <code>-76.00</code>,
+R-squared <code>0.706</code>, <code>r</code> <code>0.840</code>; HDL
+cholesterol on waist, slope <code>-0.594</code>, intercept
+<code>113.61</code>, R-squared <code>0.262</code>, <code>r</code>
+<code>-0.512</code>; vitamin D on height, slope <code>-0.032</code>,
+intercept <code>36.22</code>, R-squared <code>0.001</code>,
+<code>r</code> <code>-0.024</code>. Example sentences, which yours need
+not match word for word:</p>
+<ul>
+<li><strong>Weight and waist:</strong> “Across 100 adults, body weight
+is higher by about 1.65 kilograms for each additional centimeter of
+waist circumference; <code>r</code> is 0.84, a strong positive
+relationship, and the line accounts for about 71 percent of the
+variation in weight.”</li>
+<li><strong>HDL cholesterol and waist:</strong> “Across 100 adults, HDL
+cholesterol is lower by about 0.59 mg/dL for each additional centimeter
+of waist circumference; <code>r</code> is −0.51, a moderate negative
+relationship, and the line accounts for about 26 percent of the
+variation in HDL cholesterol.”</li>
+<li><strong>Vitamin D and height:</strong> “Across 100 adults, vitamin D
+level shows no meaningful straight-line relationship with height;
+<code>r</code> is −0.02, and the line accounts for less than 1 percent
+of the variation.”</li>
+</ul>
+<p>Comparison: weight and waist is the strongest relationship; HDL
+cholesterol and waist is the negative one, of moderate strength; and
+height has no meaningful straight-line relationship with vitamin D, so
+its slope of −0.03 ng/mL per centimeter should not be interpreted. In
+the first two scatterplots, one participant (WS035) sits far to the
+right of the others, a high-leverage point worth noting. All three are
+associations in synthetic data, not causes.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-try-it-wait-time-model-tryit-2">
+<header class="pp-head"><h3>5. Try It: wait-time model</h3><a class="pp-src" href="ch12.html#try-it-2">Open in the chapter</a></header>
+<div class="pp-task">
+<p>The following model is illustrative, not drawn from the book’s
+datasets. An analyst fits a simple linear regression across 40
+outpatient clinics, with each clinic’s average patient-experience score
+(0 to 100) as the response and its average wait time in minutes as the
+explanatory variable. The clinics’ average waits range from 10 to 55
+minutes. The line is predicted score = 92.0 − 0.45 × wait minutes, with
+an R-squared of 0.38.</p>
+<ol type="1">
+<li>Interpret the slope in one sentence, with units.</li>
+<li>Calculate the predicted score for a clinic with a 20-minute wait and
+for one with a 40-minute wait, and state the difference.</li>
+<li>Say whether the intercept, 92.0, describes any of the 40 clinics,
+and why.</li>
+<li>A manager asks for the predicted score of a clinic with a 90-minute
+wait. State what you would tell the manager.</li>
+<li>Explain what an R-squared of 0.38 indicates, and identify one
+limitation of its interpretation.</li>
+</ol>
+
+</div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> (1) For each additional
+minute of average wait, a clinic’s predicted patient-experience score is
+0.45 points lower. (2) At 20 minutes the prediction is 92.0 − 0.45 × 20
+= 83.0; at 40 minutes it is 92.0 − 0.45 × 40 = 74.0; the difference,
+−9.0 points, equals 20 minutes times the slope. (3) No: no clinic has a
+zero-minute wait, and the observed waits start at 10 minutes, so the
+intercept only anchors the line. (4) The line’s prediction, 92.0 − 0.45
+× 90 = 51.5, is an extrapolation far beyond the longest observed wait of
+55 minutes, and the data cannot show whether the straight line holds
+there; the analyst should decline to report it as a prediction. (5)
+Average wait accounts for 38 percent of the variation in clinic scores,
+and the other 62 percent is not explained by this line; the R-squared
+does not show that shorter waits would raise scores, and because the
+data describe clinics, it says nothing directly about individual
+patients.</p></div></details>
+</article></div>
+</section>
+<section id="quiz" class="study-panel" role="tabpanel" aria-labelledby="tab-quiz">
+<h2>Practice quiz</h2>
+<p class="study-hint">10 questions that apply the chapter to new data. Choose an answer and check it to see why each option is right or wrong. Your best score is kept in this browser; the quiz is for practice and is not graded.</p>
+<div class="qz-app" id="quizApp"></div>
+<ol class="qz-static" id="quizStatic"><li class="qz-static-item"><p>In <code>DS9_wellness_screening.csv</code>, you plot HDL cholesterol (mg/dL) on the vertical axis against BMI on the horizontal axis for the 100 adults. The points fall from left to right along a roughly straight path, scattered fairly widely around it, with no point far from the rest. <code>CORREL</code> returns -0.54. Which description of the scatterplot follows the chapter&#39;s four features?</p>
+<ol type="A"><li>Negative, roughly straight, moderate in strength, with no unusual points</li><li>Positive, because the magnitude of r is above 0.5</li><li>Negative and strong, since any r beyond -0.5 means the points lie close to the line</li><li>Curved, because the points do not all lie on one line</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Falling points give a negative direction, the path is straight, and an r of -0.54 with a fairly wide scatter indicates a moderate relationship.</li><li><strong>B.</strong> The sign of r, not its size, gives the direction. A negative r and points that fall from left to right describe a negative relationship.</li><li><strong>C.</strong> An r of -0.54 is moderate. The description of a fairly wide scatter around the path also rules out a strong relationship.</li><li><strong>D.</strong> Scatter around a straight path is a matter of strength, not form. A curved form would bend, and these points follow a straight path.</li></ul><p><a href="ch12.html#look-before-you-fit-the-scatterplot">Review in the chapter: Look before you fit: the scatterplot</a></p></div></details></li>
+<li class="qz-static-item"><p>You convert <code>PH1_places_county_wide.csv</code> to a Table named <code>Places</code> and want the slope of a line that predicts each county&#39;s high blood pressure rate (<code>high_blood_pressure_pct</code>) from its obesity rate (<code>obesity_pct</code>). Which formula returns that slope?</p>
+<ol type="A"><li><code>=SLOPE(Places[high_blood_pressure_pct], Places[obesity_pct])</code></li><li><code>=SLOPE(Places[obesity_pct], Places[high_blood_pressure_pct])</code></li><li><code>=RSQ(Places[high_blood_pressure_pct], Places[obesity_pct])</code></li><li><code>=INTERCEPT(Places[high_blood_pressure_pct], Places[obesity_pct])</code></li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. <code>SLOPE</code> takes the response column first and the explanatory column second. This returns about 0.449.</li><li><strong>B.</strong> This reverses the arguments and returns the slope of obesity rate on blood pressure rate, a different line. Excel gives no error message.</li><li><strong>C.</strong> <code>RSQ</code> returns R-squared, about 0.525 here, which measures fit. It is not the slope.</li><li><strong>D.</strong> <code>INTERCEPT</code> returns the predicted value at an obesity rate of zero, about 17.18, not the change per percentage point.</li></ul><p><a href="ch12.html#residuals-and-least-squares">Review in the chapter: Residuals and least squares</a></p></div></details></li>
+<li class="qz-static-item"><p>For the 3,143 counties, <code>SLOPE</code> returns 0.4491 and <code>INTERCEPT</code> returns 17.18 for the line of high blood pressure rate on obesity rate, both measured as percentages of adults. Which equation states the line in the units of the data?</p>
+<ol type="A"><li>Predicted high blood pressure % = 0.4491 + 17.18 × obesity %</li><li>Predicted high blood pressure % = 17.18 + 0.4491 × obesity %</li><li>Predicted obesity % = 17.18 + 0.4491 × high blood pressure %</li><li>Predicted high blood pressure % = 17.18 × 0.4491 × obesity %</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> This swaps the two numbers. The intercept is the starting value and the slope multiplies the explanatory variable.</li><li><strong>B.</strong> Correct. The intercept is added to the slope times the obesity rate, and both sides are in percentage points of adults.</li><li><strong>C.</strong> This reverses the roles. The functions were given the blood pressure rate as the response, so it is the predicted value.</li><li><strong>D.</strong> A straight line adds the intercept to the slope term. Multiplying the two numbers does not describe the least-squares line.</li></ul><p><a href="ch12.html#the-line-intercept-and-slope">Review in the chapter: The line: intercept and slope</a></p></div></details></li>
+<li class="qz-static-item"><p>Across the 3,143 counties, the line of routine checkup rate on uninsured rate, both in percentages of adults, is predicted checkup % = 75.80 - 0.412 × uninsured %. Which sentence interprets the slope correctly?</p>
+<ol type="A"><li>Lowering any one county&#39;s uninsured rate by 1 point would raise that county&#39;s checkup rate by 0.412 points.</li><li>Each uninsured adult in a county reduces checkups by 0.412 visits.</li><li>Counties with a 1-point higher uninsured rate have, on average, a predicted checkup rate 0.412 points lower.</li><li>About 41.2 percent of the variation in checkup rates is explained by the uninsured rate.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: C.</strong></p><ul><li><strong>A.</strong> This reads the slope as the effect of an intervention. The line compares counties; it does not show what would happen if one county changed.</li><li><strong>B.</strong> Both measures are county rates in percentage points, so the slope is not a count of visits per person.</li><li><strong>C.</strong> Correct. The sentence gives the direction, the units of both measures, and the comparison between counties without claiming a cause.</li><li><strong>D.</strong> That describes R-squared, not the slope. For this line, R-squared is about 0.243.</li></ul><p><a href="ch12.html#reading-the-slope-and-the-intercept">Review in the chapter: Reading the slope and the intercept</a></p></div></details></li>
+<li class="qz-static-item"><p>In <code>DS4_inpatient_clean.csv</code>, the line of risk score on age at admission for 8,500 stays is predicted risk score = 29.34 + 0.192 × age in years. Patients range in age from 18 to 90. How should you read the intercept, 29.34?</p>
+<ol type="A"><li>As the average risk score of the youngest patients in the file</li><li>As a value that anchors the line but has no practical meaning here</li><li>As the predicted risk score of a newborn admitted to the hospital</li><li>As the share of risk score that does not depend on age</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> The intercept is the prediction at age 0, not at the youngest observed age of 18. At age 18, the line predicts about 32.8.</li><li><strong>B.</strong> Correct. Age 0 lies outside the observed range of 18 to 90, so the intercept is an extrapolation and describes no patient in the data.</li><li><strong>C.</strong> The file holds only adults. Reading the intercept as a newborn&#39;s score extends the line far beyond the data.</li><li><strong>D.</strong> The intercept is a predicted value on the risk-score scale, not a share. The share of variation the line accounts for is R-squared.</li></ul><p><a href="ch12.html#reading-the-slope-and-the-intercept">Review in the chapter: Reading the slope and the intercept</a></p></div></details></li>
+<li class="qz-static-item"><p>Using the county line predicted high blood pressure % = 17.18 + 0.449 × obesity %, consider Burt County, Nebraska, with an obesity rate of 37.9 percent and a high blood pressure rate of 35.3 percent. What are its predicted rate and residual?</p>
+<ol type="A"><li>Predicted 34.2 percent; residual +1.1 points</li><li>Predicted 34.2 percent; residual -1.1 points</li><li>Predicted 17.0 percent; residual +18.3 points</li><li>Predicted 35.3 percent; residual 0 points</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. 17.18 + 0.449 × 37.9 = 34.2, and the residual is actual minus predicted: 35.3 - 34.2 = +1.1. The county sits slightly above the line.</li><li><strong>B.</strong> This subtracts actual from predicted. A residual is actual minus predicted, so a county above the line has a positive residual.</li><li><strong>C.</strong> This multiplies 37.9 by 0.449 but leaves out the intercept. The predicted value adds 17.18 to that product.</li><li><strong>D.</strong> The actual rate is not the prediction. The line gives the same prediction to every county with this obesity rate.</li></ul><p><a href="ch12.html#residuals-and-least-squares">Review in the chapter: Residuals and least squares</a></p></div></details></li>
+<li class="qz-static-item"><p>For the county line of high blood pressure rate on obesity rate, you split the 3,143 counties into thirds by predicted value. The SD of the residuals is 2.68, 2.76, and 2.62 points in the lowest, middle, and highest thirds, and the residual plot shows no bend. What does this indicate?</p>
+<ol type="A"><li>A fan, because the three SDs are not identical</li><li>A curved form, so a straight line misdescribes the counties</li><li>A roughly even band, so a straight line is adequate</li><li>A poor fit, because the residuals are not all zero</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: C.</strong></p><ul><li><strong>A.</strong> A fan shows spread that grows clearly to one side, as with the charges line (9,614 to 19,004 dollars). These SDs barely differ and do not rise steadily.</li><li><strong>B.</strong> A curve appears as residuals above zero in one region and below in another. The stem reports no bend.</li><li><strong>C.</strong> Correct. Even spread with no bend matches the patternless band, so one typical prediction error can be reported for the whole range.</li><li><strong>D.</strong> Residuals are almost never all zero. The question is whether they form a patternless band, and these do.</li></ul><p><a href="ch12.html#checking-the-fit-residual-plots">Review in the chapter: Checking the fit: residual plots</a></p></div></details></li>
+<li class="qz-static-item"><p>Across the 3,143 counties, <code>CORREL</code> returns -0.493 for routine checkup rate and uninsured rate. What is R-squared for the line of checkup rate on uninsured rate, and what does it mean?</p>
+<ol type="A"><li>-0.243; the line accounts for a negative share of variation</li><li>0.493; the line accounts for 49.3 percent of the variation</li><li>0.243; the uninsured rate causes 24.3 percent of the variation in checkup rates</li><li>0.243; the line accounts for 24.3 percent of the variation in checkup rates</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: D.</strong></p><ul><li><strong>A.</strong> Squaring r removes the sign, so R-squared is never negative. Read the direction from the slope instead.</li><li><strong>B.</strong> This reports r without squaring it. R-squared equals r squared in simple linear regression.</li><li><strong>C.</strong> The value is right, but R-squared measures how closely the points follow the line. It says nothing about cause.</li><li><strong>D.</strong> Correct. (-0.493)² = 0.243, the share of variation in checkup rates the line accounts for. The negative direction comes from the slope.</li></ul><p><a href="ch12.html#r-squared-how-much-the-line-explains">Review in the chapter: R-squared: how much the line explains</a></p></div></details></li>
+<li class="qz-static-item"><p>A planner uses the county line predicted high blood pressure % = 17.18 + 0.449 × obesity %, fitted to counties with obesity rates from 15 to 52 percent, and writes: &quot;A county with 60 percent obesity will have a high blood pressure rate of 44.1 percent, and cutting its obesity rate by 10 points will lower that rate by 4.5 points.&quot; Which problems does this statement contain? Select all that apply.</p>
+<ol type="A"><li>The 60 percent prediction is an extrapolation beyond the observed range.</li><li>The slope describes differences between counties, not the effect of cutting obesity.</li><li>The arithmetic is wrong, because 17.18 + 0.449 × 60 is not 44.1.</li><li>The line describes county rates, not the risk of any one resident.</li><li>R-squared of 0.525 is too low for the line to describe any relationship.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A and B and D.</strong></p><ul><li><strong>A.</strong> Correct. The arithmetic gives 44.1 percent, but no county in the data has an obesity rate above 52 percent.</li><li><strong>B.</strong> Correct. A slope from observational data is an association; confounding factors such as age or income may affect both rates.</li><li><strong>C.</strong> 17.18 + 0.449 × 60 = 44.1, so the arithmetic is right. The problem is that the data do not support it.</li><li><strong>D.</strong> Correct. Reading a county-level association as a statement about individuals is the ecological fallacy, a concern whenever a line is fitted to group rates.</li><li><strong>E.</strong> An R-squared of 0.525 indicates a fairly strong straight-line relationship. The limits here concern range and cause, not fit.</li></ul><p><a href="ch12.html#prediction-and-extrapolation">Review in the chapter: Prediction and extrapolation</a></p></div></details></li>
+<li class="qz-static-item"><p>In a scatterplot of clinic data, one clinic has an explanatory value far to the right of all the others and sits well below the pattern. Refitting without it changes the slope substantially. The clinic&#39;s record is valid. What should you do?</p>
+<ol type="A"><li>Delete the clinic, because a closer-fitting line is a better line</li><li>Report the line with and without the clinic so readers can judge</li><li>Ignore it, because an outlier has little effect on a least-squares line</li><li>Rely on R-squared to decide, since it detects influential points</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> Deleting a valid case to improve the fit misrepresents the data. Investigate it and document the decision.</li><li><strong>B.</strong> Correct. The clinic is an influential point. Investigate it, and when one case moves the slope noticeably, report both lines.</li><li><strong>C.</strong> A point with an unusual x-value that lies off the pattern can tilt the line substantially, as the refit here shows.</li><li><strong>D.</strong> R-squared summarizes fit across all points; it does not flag which point moves the slope. The scatterplot and a refit do.</li></ul><p><a href="ch12.html#outliers-leverage-and-influential-points">Review in the chapter: Outliers, leverage, and influential points</a></p></div></details></li></ol>
+<script type="application/json" id="quizData">{"items":[{"id":"ch12-q01","type":"mc","objective":1,"stem":"In \u003ccode>DS9_wellness_screening.csv\u003c/code>, you plot HDL cholesterol (mg/dL) on the vertical axis against BMI on the horizontal axis for the 100 adults. The points fall from left to right along a roughly straight path, scattered fairly widely around it, with no point far from the rest. \u003ccode>CORREL\u003c/code> returns -0.54. Which description of the scatterplot follows the chapter&#39;s four features?","options":[{"html":"Negative, roughly straight, moderate in strength, with no unusual points","correct":true,"feedback":"Correct. Falling points give a negative direction, the path is straight, and an r of -0.54 with a fairly wide scatter indicates a moderate relationship."},{"html":"Positive, because the magnitude of r is above 0.5","correct":false,"feedback":"The sign of r, not its size, gives the direction. A negative r and points that fall from left to right describe a negative relationship."},{"html":"Negative and strong, since any r beyond -0.5 means the points lie close to the line","correct":false,"feedback":"An r of -0.54 is moderate. The description of a fairly wide scatter around the path also rules out a strong relationship."},{"html":"Curved, because the points do not all lie on one line","correct":false,"feedback":"Scatter around a straight path is a matter of strength, not form. A curved form would bend, and these points follow a straight path."}],"sec":{"id":"look-before-you-fit-the-scatterplot","label":"Look before you fit: the scatterplot"}},{"id":"ch12-q02","type":"mc","objective":2,"stem":"You convert \u003ccode>PH1_places_county_wide.csv\u003c/code> to a Table named \u003ccode>Places\u003c/code> and want the slope of a line that predicts each county&#39;s high blood pressure rate (\u003ccode>high_blood_pressure_pct\u003c/code>) from its obesity rate (\u003ccode>obesity_pct\u003c/code>). Which formula returns that slope?","options":[{"html":"\u003ccode>=SLOPE(Places[high_blood_pressure_pct], Places[obesity_pct])\u003c/code>","correct":true,"feedback":"Correct. \u003ccode>SLOPE\u003c/code> takes the response column first and the explanatory column second. This returns about 0.449."},{"html":"\u003ccode>=SLOPE(Places[obesity_pct], Places[high_blood_pressure_pct])\u003c/code>","correct":false,"feedback":"This reverses the arguments and returns the slope of obesity rate on blood pressure rate, a different line. Excel gives no error message."},{"html":"\u003ccode>=RSQ(Places[high_blood_pressure_pct], Places[obesity_pct])\u003c/code>","correct":false,"feedback":"\u003ccode>RSQ\u003c/code> returns R-squared, about 0.525 here, which measures fit. It is not the slope."},{"html":"\u003ccode>=INTERCEPT(Places[high_blood_pressure_pct], Places[obesity_pct])\u003c/code>","correct":false,"feedback":"\u003ccode>INTERCEPT\u003c/code> returns the predicted value at an obesity rate of zero, about 17.18, not the change per percentage point."}],"sec":{"id":"residuals-and-least-squares","label":"Residuals and least squares"}},{"id":"ch12-q03","type":"mc","objective":2,"stem":"For the 3,143 counties, \u003ccode>SLOPE\u003c/code> returns 0.4491 and \u003ccode>INTERCEPT\u003c/code> returns 17.18 for the line of high blood pressure rate on obesity rate, both measured as percentages of adults. Which equation states the line in the units of the data?","options":[{"html":"Predicted high blood pressure % = 0.4491 + 17.18 × obesity %","correct":false,"feedback":"This swaps the two numbers. The intercept is the starting value and the slope multiplies the explanatory variable."},{"html":"Predicted high blood pressure % = 17.18 + 0.4491 × obesity %","correct":true,"feedback":"Correct. The intercept is added to the slope times the obesity rate, and both sides are in percentage points of adults."},{"html":"Predicted obesity % = 17.18 + 0.4491 × high blood pressure %","correct":false,"feedback":"This reverses the roles. The functions were given the blood pressure rate as the response, so it is the predicted value."},{"html":"Predicted high blood pressure % = 17.18 × 0.4491 × obesity %","correct":false,"feedback":"A straight line adds the intercept to the slope term. Multiplying the two numbers does not describe the least-squares line."}],"sec":{"id":"the-line-intercept-and-slope","label":"The line: intercept and slope"}},{"id":"ch12-q04","type":"mc","objective":3,"stem":"Across the 3,143 counties, the line of routine checkup rate on uninsured rate, both in percentages of adults, is predicted checkup % = 75.80 - 0.412 × uninsured %. Which sentence interprets the slope correctly?","options":[{"html":"Lowering any one county&#39;s uninsured rate by 1 point would raise that county&#39;s checkup rate by 0.412 points.","correct":false,"feedback":"This reads the slope as the effect of an intervention. The line compares counties; it does not show what would happen if one county changed."},{"html":"Each uninsured adult in a county reduces checkups by 0.412 visits.","correct":false,"feedback":"Both measures are county rates in percentage points, so the slope is not a count of visits per person."},{"html":"Counties with a 1-point higher uninsured rate have, on average, a predicted checkup rate 0.412 points lower.","correct":true,"feedback":"Correct. The sentence gives the direction, the units of both measures, and the comparison between counties without claiming a cause."},{"html":"About 41.2 percent of the variation in checkup rates is explained by the uninsured rate.","correct":false,"feedback":"That describes R-squared, not the slope. For this line, R-squared is about 0.243."}],"sec":{"id":"reading-the-slope-and-the-intercept","label":"Reading the slope and the intercept"}},{"id":"ch12-q05","type":"mc","objective":3,"stem":"In \u003ccode>DS4_inpatient_clean.csv\u003c/code>, the line of risk score on age at admission for 8,500 stays is predicted risk score = 29.34 + 0.192 × age in years. Patients range in age from 18 to 90. How should you read the intercept, 29.34?","options":[{"html":"As the average risk score of the youngest patients in the file","correct":false,"feedback":"The intercept is the prediction at age 0, not at the youngest observed age of 18. At age 18, the line predicts about 32.8."},{"html":"As a value that anchors the line but has no practical meaning here","correct":true,"feedback":"Correct. Age 0 lies outside the observed range of 18 to 90, so the intercept is an extrapolation and describes no patient in the data."},{"html":"As the predicted risk score of a newborn admitted to the hospital","correct":false,"feedback":"The file holds only adults. Reading the intercept as a newborn&#39;s score extends the line far beyond the data."},{"html":"As the share of risk score that does not depend on age","correct":false,"feedback":"The intercept is a predicted value on the risk-score scale, not a share. The share of variation the line accounts for is R-squared."}],"sec":{"id":"reading-the-slope-and-the-intercept","label":"Reading the slope and the intercept"}},{"id":"ch12-q06","type":"mc","objective":4,"stem":"Using the county line predicted high blood pressure % = 17.18 + 0.449 × obesity %, consider Burt County, Nebraska, with an obesity rate of 37.9 percent and a high blood pressure rate of 35.3 percent. What are its predicted rate and residual?","options":[{"html":"Predicted 34.2 percent; residual +1.1 points","correct":true,"feedback":"Correct. 17.18 + 0.449 × 37.9 = 34.2, and the residual is actual minus predicted: 35.3 - 34.2 = +1.1. The county sits slightly above the line."},{"html":"Predicted 34.2 percent; residual -1.1 points","correct":false,"feedback":"This subtracts actual from predicted. A residual is actual minus predicted, so a county above the line has a positive residual."},{"html":"Predicted 17.0 percent; residual +18.3 points","correct":false,"feedback":"This multiplies 37.9 by 0.449 but leaves out the intercept. The predicted value adds 17.18 to that product."},{"html":"Predicted 35.3 percent; residual 0 points","correct":false,"feedback":"The actual rate is not the prediction. The line gives the same prediction to every county with this obesity rate."}],"sec":{"id":"residuals-and-least-squares","label":"Residuals and least squares"}},{"id":"ch12-q07","type":"mc","objective":4,"stem":"For the county line of high blood pressure rate on obesity rate, you split the 3,143 counties into thirds by predicted value. The SD of the residuals is 2.68, 2.76, and 2.62 points in the lowest, middle, and highest thirds, and the residual plot shows no bend. What does this indicate?","options":[{"html":"A fan, because the three SDs are not identical","correct":false,"feedback":"A fan shows spread that grows clearly to one side, as with the charges line (9,614 to 19,004 dollars). These SDs barely differ and do not rise steadily."},{"html":"A curved form, so a straight line misdescribes the counties","correct":false,"feedback":"A curve appears as residuals above zero in one region and below in another. The stem reports no bend."},{"html":"A roughly even band, so a straight line is adequate","correct":true,"feedback":"Correct. Even spread with no bend matches the patternless band, so one typical prediction error can be reported for the whole range."},{"html":"A poor fit, because the residuals are not all zero","correct":false,"feedback":"Residuals are almost never all zero. The question is whether they form a patternless band, and these do."}],"sec":{"id":"checking-the-fit-residual-plots","label":"Checking the fit: residual plots"}},{"id":"ch12-q08","type":"mc","objective":5,"stem":"Across the 3,143 counties, \u003ccode>CORREL\u003c/code> returns -0.493 for routine checkup rate and uninsured rate. What is R-squared for the line of checkup rate on uninsured rate, and what does it mean?","options":[{"html":"-0.243; the line accounts for a negative share of variation","correct":false,"feedback":"Squaring r removes the sign, so R-squared is never negative. Read the direction from the slope instead."},{"html":"0.493; the line accounts for 49.3 percent of the variation","correct":false,"feedback":"This reports r without squaring it. R-squared equals r squared in simple linear regression."},{"html":"0.243; the uninsured rate causes 24.3 percent of the variation in checkup rates","correct":false,"feedback":"The value is right, but R-squared measures how closely the points follow the line. It says nothing about cause."},{"html":"0.243; the line accounts for 24.3 percent of the variation in checkup rates","correct":true,"feedback":"Correct. (-0.493)² = 0.243, the share of variation in checkup rates the line accounts for. The negative direction comes from the slope."}],"sec":{"id":"r-squared-how-much-the-line-explains","label":"R-squared: how much the line explains"}},{"id":"ch12-q09","type":"ms","objective":6,"stem":"A planner uses the county line predicted high blood pressure % = 17.18 + 0.449 × obesity %, fitted to counties with obesity rates from 15 to 52 percent, and writes: &quot;A county with 60 percent obesity will have a high blood pressure rate of 44.1 percent, and cutting its obesity rate by 10 points will lower that rate by 4.5 points.&quot; Which problems does this statement contain? Select all that apply.","options":[{"html":"The 60 percent prediction is an extrapolation beyond the observed range.","correct":true,"feedback":"Correct. The arithmetic gives 44.1 percent, but no county in the data has an obesity rate above 52 percent."},{"html":"The slope describes differences between counties, not the effect of cutting obesity.","correct":true,"feedback":"Correct. A slope from observational data is an association; confounding factors such as age or income may affect both rates."},{"html":"The arithmetic is wrong, because 17.18 + 0.449 × 60 is not 44.1.","correct":false,"feedback":"17.18 + 0.449 × 60 = 44.1, so the arithmetic is right. The problem is that the data do not support it."},{"html":"The line describes county rates, not the risk of any one resident.","correct":true,"feedback":"Correct. Reading a county-level association as a statement about individuals is the ecological fallacy, a concern whenever a line is fitted to group rates."},{"html":"R-squared of 0.525 is too low for the line to describe any relationship.","correct":false,"feedback":"An R-squared of 0.525 indicates a fairly strong straight-line relationship. The limits here concern range and cause, not fit."}],"sec":{"id":"prediction-and-extrapolation","label":"Prediction and extrapolation"}},{"id":"ch12-q10","type":"mc","objective":6,"stem":"In a scatterplot of clinic data, one clinic has an explanatory value far to the right of all the others and sits well below the pattern. Refitting without it changes the slope substantially. The clinic&#39;s record is valid. What should you do?","options":[{"html":"Delete the clinic, because a closer-fitting line is a better line","correct":false,"feedback":"Deleting a valid case to improve the fit misrepresents the data. Investigate it and document the decision."},{"html":"Report the line with and without the clinic so readers can judge","correct":true,"feedback":"Correct. The clinic is an influential point. Investigate it, and when one case moves the slope noticeably, report both lines."},{"html":"Ignore it, because an outlier has little effect on a least-squares line","correct":false,"feedback":"A point with an unusual x-value that lies off the pattern can tilt the line substantially, as the refit here shows."},{"html":"Rely on R-squared to decide, since it detects influential points","correct":false,"feedback":"R-squared summarizes fit across all points; it does not flag which point moves the slope. The scatterplot and a refit do."}],"sec":{"id":"outliers-leverage-and-influential-points","label":"Outliers, leverage, and influential points"}}],"objectives":["Describe the direction, form, strength, and unusual points of a relationship from a scatterplot before fitting a line.","Fit a least-squares line in Excel with a chart trendline and with the SLOPE, INTERCEPT, and RSQ functions, and write its equation in the units of the data.","Interpret the slope and the intercept in plain language, including when the intercept has no practical meaning.","Calculate predicted values and residuals, and use a residual plot to judge whether a straight line describes the data adequately.","Interpret R-squared as the share of variation the line accounts for, and relate it to the correlation coefficient from Chapter 10.","Recognize the limits of a regression line: extrapolation, influential points, and the difference between association and cause."],"chapterUrl":"ch12.html"}</script>
+</section>
+<section id="objectives" class="study-panel printable" role="tabpanel" aria-labelledby="tab-objectives">
+<h2>Can you do this?</h2>
+<p class="study-hint">For each objective, decide whether you could do it now without the chapter open. For any you mark Not yet, follow its link back to the chapter.</p>
+<ol class="study-objectives" id="studyObjectives"><li data-id="o1-1wks82l"><span class="obj-text">Describe the direction, form, strength, and unusual points of a
+relationship from a scatterplot before fitting a line.<a class="obj-link" href="ch12.html#look-before-you-fit-the-scatterplot">Review in the chapter: Look before you fit: the scatterplot</a></span></li><li data-id="o2-88jp3v"><span class="obj-text">Fit a least-squares line in Excel with a chart trendline and with
+the <code>SLOPE</code>, <code>INTERCEPT</code>, and <code>RSQ</code>
+functions, and write its equation in the units of the data.<a class="obj-link" href="ch12.html#the-line-intercept-and-slope">Review in the chapter: The line: intercept and slope</a></span></li><li data-id="o3-rc8iyi"><span class="obj-text">Interpret the slope and the intercept in plain language, including
+when the intercept has no practical meaning.<a class="obj-link" href="ch12.html#the-line-intercept-and-slope">Review in the chapter: The line: intercept and slope</a></span></li><li data-id="o4-z85w5b"><span class="obj-text">Calculate predicted values and residuals, and use a residual plot to
+judge whether a straight line describes the data adequately.<a class="obj-link" href="ch12.html#checking-the-fit-residual-plots">Review in the chapter: Checking the fit: residual plots</a></span></li><li data-id="o5-16e8ic8"><span class="obj-text">Interpret R-squared as the share of variation the line accounts for,
+and relate it to the correlation coefficient from Chapter 10.<a class="obj-link" href="ch12.html#r-squared-how-much-the-line-explains">Review in the chapter: R-squared: how much the line explains</a></span></li><li data-id="o6-1vf764p"><span class="obj-text">Recognize the limits of a regression line: extrapolation,
+influential points, and the difference between association and
+cause.<a class="obj-link" href="ch12.html#outliers-leverage-and-influential-points">Review in the chapter: Outliers, leverage, and influential points</a></span></li></ol>
+<p class="study-summary" id="objSummary" aria-live="polite"></p>
+</section>
+<section id="big-ideas" class="study-panel printable" role="tabpanel" aria-labelledby="tab-big-ideas">
+<h2>Big ideas</h2>
+<p class="study-hint">Before you read each point, try to state the chapter's main ideas from memory.</p>
+<ul class="study-recap"><li>A scatterplot comes first: read its direction, form, strength, and
+unusual points, because a line and its summary numbers describe only the
+straight-line part of a relationship.</li><li>Simple linear regression fits predicted response = intercept + slope
+× explanatory variable by least squares, the line that makes the sum of
+the squared residuals as small as possible; <code>SLOPE</code>,
+<code>INTERCEPT</code>, <code>RSQ</code>, and the chart trendline all
+return it.</li><li>The slope is the change in the predicted response for each one-unit
+increase in the explanatory variable, read in the data’s units; the
+intercept is meaningful only when zero lies within the data.</li><li>A residual is actual minus predicted; a residual plot should show a
+patternless band, and a curve, a fan, or a distant point signals that a
+straight line does not adequately represent the pattern.</li><li>R-squared is the share of variation the line accounts for and equals
+<code>r</code> squared; it measures fit, not correctness or cause.
+Predictions beyond the data’s range are extrapolations, a few
+influential points can move the slope, and a slope describes an
+association, not the effect of changing the explanatory variable.</li></ul>
+</section>
+<section id="term-list" class="study-panel printable study-terms-section" role="tabpanel" aria-labelledby="tab-term-list">
+<h2><span class="t-all">All key terms</span><span class="t-core">Core key terms</span></h2>
+<p class="study-hint">Terms marked Core are the ones to learn first. Each link opens the section of the chapter that teaches the term.</p>
+<div class="table-wrap"><table class="study-terms"><thead><tr><th scope="col">Term</th><th scope="col">Definition</th><th scope="col">Taught in</th></tr></thead><tbody><tr><td class="st-term"><strong>Correlation coefficient (r)</strong></td><td>A measure of the strength and direction of the straight-line
+relationship between two numerical variables, also called Pearson’s r,
+on a scale from −1 to 1, where 0 means no straight-line relationship.</td><td class="st-src"><a href="ch12.html#opening-scenario">Opening scenario</a></td></tr><tr><td class="st-term"><strong>Model</strong></td><td>A rule, usually an equation with parameters estimated from data, that
+uses inputs to estimate an outcome.</td><td class="st-src"><a href="ch12.html#what-a-model-is">What a model is</a></td></tr><tr><td class="st-term"><strong>Parameter</strong></td><td>A number in a model, such as a slope or an intercept, whose value is
+estimated from data.</td><td class="st-src"><a href="ch12.html#what-a-model-is">What a model is</a></td></tr><tr class="is-core"><td class="st-term"><strong>Fitting (a model)</strong> <span class="core-badge">Core</span></td><td>Estimating a model’s parameters from data so that its outputs match the
+observed outcomes as closely as possible.</td><td class="st-src"><a href="ch12.html#what-a-model-is">What a model is</a></td></tr><tr><td class="st-term"><strong>Response variable</strong></td><td>The measure a regression line describes or predicts, plotted on the
+vertical axis; also called the dependent variable or outcome.</td><td class="st-src"><a href="ch12.html#look-before-you-fit-the-scatterplot">Look before you fit: the scatterplot</a></td></tr><tr class="is-core"><td class="st-term"><strong>Explanatory variable</strong> <span class="core-badge">Core</span></td><td>The measure used to describe or predict the response in a regression,
+plotted on the horizontal axis; also called the independent variable or
+predictor.</td><td class="st-src"><a href="ch12.html#look-before-you-fit-the-scatterplot">Look before you fit: the scatterplot</a></td></tr><tr><td class="st-term"><strong>Dependent variable</strong></td><td>Another name for the response variable: the measure a regression line
+describes or predicts, plotted on the vertical axis.</td><td class="st-src"><a href="ch12.html#look-before-you-fit-the-scatterplot">Look before you fit: the scatterplot</a></td></tr><tr><td class="st-term"><strong>Independent variable</strong></td><td>Another name for the explanatory variable: the measure used to describe
+or predict the response, plotted on the horizontal axis.</td><td class="st-src"><a href="ch12.html#look-before-you-fit-the-scatterplot">Look before you fit: the scatterplot</a></td></tr><tr><td class="st-term"><strong>Simple linear regression</strong></td><td>A model that describes a numerical response variable with a straight
+line in one explanatory variable.</td><td class="st-src"><a href="ch12.html#the-line-intercept-and-slope">The line: intercept and slope</a></td></tr><tr class="is-core"><td class="st-term"><strong>Intercept</strong> <span class="core-badge">Core</span></td><td>The predicted value of the response when the explanatory variable equals
+zero.</td><td class="st-src"><a href="ch12.html#the-line-intercept-and-slope">The line: intercept and slope</a></td></tr><tr class="is-core"><td class="st-term"><strong>Slope</strong> <span class="core-badge">Core</span></td><td>The change in the predicted response for each one-unit increase in the
+explanatory variable.</td><td class="st-src"><a href="ch12.html#the-line-intercept-and-slope">The line: intercept and slope</a></td></tr><tr class="is-core"><td class="st-term"><strong>Residual</strong> <span class="core-badge">Core</span></td><td>The difference between an observed value of the response and the value
+the line predicts for it.</td><td class="st-src"><a href="ch12.html#residuals-and-least-squares">Residuals and least squares</a></td></tr><tr class="is-core"><td class="st-term"><strong>Least-squares line</strong> <span class="core-badge">Core</span></td><td>The line that makes the sum of the squared residuals as small as
+possible.</td><td class="st-src"><a href="ch12.html#residuals-and-least-squares">Residuals and least squares</a></td></tr><tr><td class="st-term"><strong>Predicted value</strong></td><td>The value of the response that a fitted line gives for a chosen value of
+the explanatory variable.</td><td class="st-src"><a href="ch12.html#prediction-and-extrapolation">Prediction and extrapolation</a></td></tr><tr class="is-core"><td class="st-term"><strong>Extrapolation</strong> <span class="core-badge">Core</span></td><td>The use of a fitted line to predict for values of the explanatory
+variable outside the range of the data used to fit it.</td><td class="st-src"><a href="ch12.html#prediction-and-extrapolation">Prediction and extrapolation</a></td></tr><tr class="is-core"><td class="st-term"><strong>Residual plot</strong> <span class="core-badge">Core</span></td><td>A scatterplot of residuals against predicted values, with a reference
+line at zero, used to judge whether a line describes the data
+adequately.</td><td class="st-src"><a href="ch12.html#checking-the-fit-residual-plots">Checking the fit: residual plots</a></td></tr><tr><td class="st-term"><strong>Non-constant spread</strong></td><td>A residual pattern in which the residuals scatter farther from zero in
+one part of the plot than in another.</td><td class="st-src"><a href="ch12.html#checking-the-fit-residual-plots">Checking the fit: residual plots</a></td></tr><tr class="is-core"><td class="st-term"><strong>R-squared</strong> <span class="core-badge">Core</span></td><td>The share of the variation in the response that a fitted line accounts
+for, from 0 to 1; in simple linear regression, the square of the
+correlation coefficient.</td><td class="st-src"><a href="ch12.html#r-squared-how-much-the-line-explains">R-squared: how much the line explains</a></td></tr><tr><td class="st-term"><strong>Coefficient of determination</strong></td><td>The formal name for R-squared, the share of the variation in the
+response that a fitted line accounts for.</td><td class="st-src"><a href="ch12.html#r-squared-how-much-the-line-explains">R-squared: how much the line explains</a></td></tr><tr><td class="st-term"><strong>Outlier (in regression)</strong></td><td>A point with a large residual, far above or below the fitted line.</td><td class="st-src"><a href="ch12.html#outliers-leverage-and-influential-points">Outliers, leverage, and influential points</a></td></tr><tr><td class="st-term"><strong>Leverage</strong></td><td>The potential of a point to tilt a fitted line, high when its value of
+the explanatory variable is far from the others.</td><td class="st-src"><a href="ch12.html#outliers-leverage-and-influential-points">Outliers, leverage, and influential points</a></td></tr><tr class="is-core"><td class="st-term"><strong>Influential point</strong> <span class="core-badge">Core</span></td><td>A point whose removal noticeably changes the slope or the intercept of a
+fitted line.</td><td class="st-src"><a href="ch12.html#outliers-leverage-and-influential-points">Outliers, leverage, and influential points</a></td></tr><tr><td class="st-term"><strong>Confounding variable</strong></td><td>A third factor, related to both the explanatory variable and the
+response, that can create or distort an association between them.</td><td class="st-src"><a href="ch12.html#association-not-causation">Association, not causation</a></td></tr><tr><td class="st-term"><strong>Ecological fallacy</strong></td><td>The error of reading an association observed between groups, such as
+counties, as if it held for the individuals within them.</td><td class="st-src"><a href="ch12.html#practice-a-county-diabetes-and-obesity">Practice A: county diabetes and obesity</a></td></tr></tbody></table></div>
+</section>
+    </article>
+    <div class="page-nav review-nav"><a class="pn prev" href="ch11-review.html"><span class="pn-dir">Previous review</span><span class="pn-title">Chapter 11 review</span></a><a class="pn pn-mid" href="ch12.html"><span class="pn-dir">Back to the chapter</span><span class="pn-title">Chapter 12: Simple Linear Regression for Numerical Outcomes</span></a><a class="pn next" href="ch13-review.html"><span class="pn-dir">Next review</span><span class="pn-title">Chapter 13 review</span></a></div>
+  </main>
+  
+</div>
+<footer class="site-footer">
+  <div class="footer-links"><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">License</a><a href="https://github.com/Yar177/intro-to-HDA-site" rel="noopener" target="_blank">Source</a><a href="index.html#reuse">Cite &amp; reuse</a><a href="changelog.html">Changelog</a><a href="errata.html">Errata</a><a href="author.html">About the author</a><a href="glossary.html">Glossary</a><a href="study.html">Study tools</a><a href="data-dictionaries.html">Data dictionaries</a><a href="instructor.html">Instructor resources</a></div>
+  <div class="footer-badges"><a class="license-badge" href="https://creativecommons.org/licenses/by/4.0/" rel="license">Text: CC BY 4.0</a><span class="license-badge">Code: MIT</span><a class="license-badge doi-badge" href="https://doi.org/10.5281/zenodo.23327956" rel="noopener" target="_blank">DOI: 10.5281/zenodo.23327956</a></div>
+  <p>Introduction to Healthcare Data Analytics</p>
+    <p class="muted">First Edition</p>
+  <p class="muted">Copyright &copy; 2026 Dr. Hoshiar J Sher. Text licensed CC BY 4.0; code MIT.</p>
+</footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement;var n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script>
+<script src="assets/lightbox.js" defer></script>
+<script src="assets/sidebars.js" defer></script>
+<script src="assets/study.js" defer></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var el = document.getElementById('pagefind-search');
+  if (el && window.PagefindUI) { new PagefindUI({ element: el, showSubResults: true, showImages: false, excerptLength: 15 }); }
+  // Search toggle: bar hidden by default, expands on icon click.
+  var toggle = document.getElementById('searchToggle');
+  var wrap = toggle ? toggle.parentElement.querySelector('.search-wrap') : null;
+  var input = el ? el.querySelector('input.pagefind-ui__search-input') : null;
+  if (!toggle || !wrap || !input) return;
+  var nav = toggle.parentElement;
+  function setOpen(open) {
+    wrap.classList.toggle('open', open);
+    nav.classList.toggle('search-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close search' : 'Open search');
+    if (open) { input.focus(); }
+    else {
+      input.value = '';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.blur();
+    }
+  }
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setOpen(!wrap.classList.contains('open'));
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (wrap.classList.contains('open') && !input.value &&
+        !wrap.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.cite-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var t = btn.getAttribute('data-bibtex') || '';
+      var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy BibTeX'; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(done, done); }
+      else { done(); }
+    });
+  });
+  var bar = document.getElementById('readingProgressBar');
+  if (bar) {
+    var onScroll = function () {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    };
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+});
+</script>
+</body>
+</html>

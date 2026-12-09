@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 11 review — Introduction to Healthcare Data Analytics</title>
+<meta name="description" content="Chapter 11 review for Data Visualization, Dashboards, Benchmarking, and Performance Monitoring: flashcards for 23 key terms, 3 practice problems with answers,…">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Hoshiar J Sher, EdD">
+<link rel="canonical" href="https://yar177.github.io/intro-to-HDA-site/ch11-review.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Introduction to Healthcare Data Analytics">
+<meta property="og:title" content="Chapter 11 review — Introduction to Healthcare Data Analytics">
+<meta property="og:description" content="Chapter 11 review for Data Visualization, Dashboards, Benchmarking, and Performance Monitoring: flashcards for 23 key terms, 3 practice problems with answers,…">
+<meta property="og:url" content="https://yar177.github.io/intro-to-HDA-site/ch11-review.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/lightbox.css">
+<link rel="stylesheet" href="pagefind/pagefind-ui.css">
+<script src="pagefind/pagefind-ui.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1F4E79">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Chapter 11 review","description":"Chapter 11 review for Data Visualization, Dashboards, Benchmarking, and Performance Monitoring: flashcards for 23 key terms, 3 practice problems with answers,…","url":"https://yar177.github.io/intro-to-HDA-site/ch11-review.html","isPartOf":{"@type":"Book","name":"Introduction to Healthcare Data Analytics","doi":"10.5281/zenodo.23327956"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MCZME7BHKK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MCZME7BHKK',{anonymize_ip:true});</script>
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('sidebarCollapsed')==='1'){document.documentElement.classList.add('sidebar-collapsed');}if(localStorage.getItem('tocCollapsed')==='1'){document.documentElement.classList.add('toc-collapsed');}}catch(e){}})();</script>
+</head>
+<body data-pagefind-ignore="all">
+<header class="site-header">
+  <a class="brand" href="index.html">Introduction to Healthcare Data Analytics</a>
+  <nav class="header-nav"><a class="hlink" href="index.html">Home</a><a class="hlink" href="datasets.html">Datasets</a><a class="hlink hlink-mode" href="ch11.html" title="Return to reading the book"><svg class="hlink-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>Read</a><button class="search-toggle" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="pagefind-search" title="Search">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+</button><div class="search-wrap"><div id="pagefind-search" role="search"></div></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+<svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+</button></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="siteSidebar" aria-label="Chapter reviews"><div class="sidebar-head"><span class="sidebar-head-text">Chapter reviews</span><button class="rail-toggle sidebar-toggle" id="sidebarToggle" type="button" aria-label="Collapse contents panel" aria-expanded="true" aria-controls="siteSidebar" title="Collapse contents panel"><span aria-hidden="true">&#8249;</span></button></div><div class="nav-list"><a class="nav-item" href="study.html" title="Study tools" aria-label="Study tools"><span class="nav-num">★</span><span class="nav-title">Study tools</span></a><a class="nav-item" href="final-guide.html" title="Final exam study guide" aria-label="Final exam study guide"><span class="nav-num">✓</span><span class="nav-title">Final exam study guide</span></a><a class="nav-item" href="ch01-review.html" title="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters" aria-label="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters"><span class="nav-num">1</span><span class="nav-title">What Healthcare Data Analytics Is and Why It Matters</span></a><a class="nav-item" href="ch02-review.html" title="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources" aria-label="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources"><span class="nav-num">2</span><span class="nav-title">Understanding Healthcare Systems, Stakeholders, and Data Sources</span></a><a class="nav-item" href="ch03-review.html" title="Chapter 3 review: Excel as the Analyst&#39;s Workbench" aria-label="Chapter 3 review: Excel as the Analyst&#39;s Workbench"><span class="nav-num">3</span><span class="nav-title">Excel as the Analyst&#39;s Workbench</span></a><a class="nav-item" href="ch04-review.html" title="Chapter 4 review: Working with Data: Structure, Measures, and Study Design" aria-label="Chapter 4 review: Working with Data: Structure, Measures, and Study Design"><span class="nav-num">4</span><span class="nav-title">Working with Data: Structure, Measures, and Study Design</span></a><a class="nav-item" href="ch05-review.html" title="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics" aria-label="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics"><span class="nav-num">5</span><span class="nav-title">Healthcare Coding, Terminology, Governance, Privacy, and Ethics</span></a><a class="nav-item" href="ch06-review.html" title="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts" aria-label="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts"><span class="nav-num">6</span><span class="nav-title">Excel Foundations: Formulas, Functions, References, and Charts</span></a><a class="nav-item" href="ch07-review.html" title="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow" aria-label="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow"><span class="nav-num">7</span><span class="nav-title">Importing Data and Building a Reusable Excel Workflow</span></a><a class="nav-item" href="ch08-review.html" title="Chapter 8 review: Cleaning, Transforming, and Validating Data" aria-label="Chapter 8 review: Cleaning, Transforming, and Validating Data"><span class="nav-num">8</span><span class="nav-title">Cleaning, Transforming, and Validating Data</span></a><a class="nav-item" href="ch09-review.html" title="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping" aria-label="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping"><span class="nav-num">9</span><span class="nav-title">Summarizing Data: Descriptive Statistics and Grouping</span></a><a class="nav-item" href="ch10-review.html" title="Chapter 10 review: Distributions, Variation, and Statistical Inference" aria-label="Chapter 10 review: Distributions, Variation, and Statistical Inference"><span class="nav-num">10</span><span class="nav-title">Distributions, Variation, and Statistical Inference</span></a><a class="nav-item active" href="ch11-review.html" title="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring" aria-label="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring" aria-current="page"><span class="nav-num">11</span><span class="nav-title">Data Visualization, Dashboards, Benchmarking, and Performance Monitoring</span></a><a class="nav-item" href="ch12-review.html" title="Chapter 12 review: Simple Linear Regression for Numerical Outcomes" aria-label="Chapter 12 review: Simple Linear Regression for Numerical Outcomes"><span class="nav-num">12</span><span class="nav-title">Simple Linear Regression for Numerical Outcomes</span></a><a class="nav-item" href="ch13-review.html" title="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant" aria-label="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant"><span class="nav-num">13</span><span class="nav-title">Multiple Linear Regression and Holding Factors Constant</span></a><a class="nav-item" href="ch14-review.html" title="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification" aria-label="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification"><span class="nav-num">14</span><span class="nav-title">Logistic Regression for Binary Outcomes and Risk Stratification</span></a><a class="nav-item" href="ch15-review.html" title="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication" aria-label="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication"><span class="nav-num">15</span><span class="nav-title">Applied Healthcare Analytics, Decision Support, and Capstone Communication</span></a></div><div class="sidebar-head"><span class="sidebar-head-text">Book</span></div><div class="nav-list"><a class="nav-item" href="ch11.html" title="Read the chapters" aria-label="Read the chapters"><span class="nav-num">↩</span><span class="nav-title">Read the chapters</span></a></div></nav>
+  <main class="content">
+    <p class="chapter-kicker">Chapter 11 · Review</p>
+    
+    <article class="prose study-page">
+      <h1>Chapter 11 review</h1>
+<p class="study-subtitle"><a href="ch11.html">Data Visualization, Dashboards, Benchmarking, and Performance Monitoring</a></p>
+<p class="study-lede">Use this page after you read the chapter. Answer from memory first, then check. <a href="study.html#method">How to study with these pages</a></p>
+<div class="study-dash" id="studyDash" hidden>
+  <div class="sd-stats"><div class="sd-stat" data-stat="core"><span class="sd-num">&ndash;</span><span class="sd-label">Core terms known</span></div><div class="sd-stat" data-stat="practice"><span class="sd-num">&ndash;</span><span class="sd-label">Problems checked</span></div><div class="sd-stat" data-stat="quiz"><span class="sd-num">&ndash;</span><span class="sd-label">Best quiz score</span></div><div class="sd-stat" data-stat="objectives"><span class="sd-num">&ndash;</span><span class="sd-label">Objectives marked Got it</span></div></div>
+  <div class="sd-actions">
+    <button type="button" class="gr-btn gr-btn-primary" id="startCards">Start flashcards</button>
+    <details class="study-more"><summary class="gr-btn gr-btn-ghost">More</summary>
+      <div class="study-more-menu">
+        <button type="button" id="studyPrint">Print study sheet</button>
+        <label class="study-check"><input type="checkbox" id="studyPrintAll"> Print all 23 terms, not only the 9 Core terms</label>
+        <button type="button" id="studyReset">Reset progress for this chapter</button>
+      </div>
+    </details>
+  </div>
+  <p class="sd-note">Progress is stored only in this browser.</p>
+</div>
+<div class="study-tabs" role="tablist" aria-label="Review activities" hidden><button type="button" role="tab" id="tab-flashcards" aria-controls="flashcards" aria-selected="false" tabindex="-1">Flashcards</button><button type="button" role="tab" id="tab-practice" aria-controls="practice" aria-selected="false" tabindex="-1">Practice problems</button><button type="button" role="tab" id="tab-quiz" aria-controls="quiz" aria-selected="false" tabindex="-1">Quiz</button><button type="button" role="tab" id="tab-objectives" aria-controls="objectives" aria-selected="false" tabindex="-1">Objectives</button><button type="button" role="tab" id="tab-big-ideas" aria-controls="big-ideas" aria-selected="false" tabindex="-1">Big ideas</button><button type="button" role="tab" id="tab-term-list" aria-controls="term-list" aria-selected="false" tabindex="-1">Term list</button></div>
+<section id="flashcards" class="study-panel" role="tabpanel" aria-labelledby="tab-flashcards">
+<h2>Key-term flashcards</h2>
+<p class="study-hint">State the definition in your own words before you flip each card, then mark whether you knew it. Start with the 9 Core terms, the ones the chapter's objectives and recap rely on most, and then move to all 23.</p>
+<div class="fc-app" id="flashcards-app" data-chapter="ch11"></div>
+<noscript><p class="study-hint">The flashcards need JavaScript. The term list below works without it.</p></noscript>
+<script type="application/json" id="studyData">{"chapter":"ch11","chapterUrl":"ch11.html","cards":[{"id":"data-visualization","term":"Data visualization","def":"The practice of encoding data as visual marks, such as lengths,\npositions, and colors, so a reader can identify patterns that may be\nless apparent in a table.","mdef":"The practice of encoding data as visual marks, such as lengths,\npositions, and colors, so a reader can identify patterns that may be\nless apparent in a table.","core":false,"sec":{"id":"choose-the-chart-from-the-question-and-the-data","label":"Choose the chart from the question and the data"}},{"id":"donut-chart","term":"Donut chart","def":"A pie chart with its center removed, often to display the total; like a\npie, it encodes shares as angles.","mdef":"A pie chart with its center removed, often to display the total; like a\npie, it encodes shares as angles.","core":false,"sec":{"id":"choose-the-chart-from-the-question-and-the-data","label":"Choose the chart from the question and the data"}},{"id":"100-stacked-bar-chart","term":"100% stacked bar chart","def":"A bar chart in which each bar is divided into segments that sum to 100\npercent, showing how a whole splits into parts across groups.","mdef":"A bar chart in which each bar is divided into segments that sum to 100\npercent, showing how a whole splits into parts across groups.","core":false,"sec":{"id":"choose-the-chart-from-the-question-and-the-data","label":"Choose the chart from the question and the data"}},{"id":"treemap","term":"Treemap","def":"A chart that draws each category as a rectangle with area proportional\nto its value, often nested to show hierarchy.","mdef":"A chart that draws each category as a rectangle with area proportional\nto its value, often nested to show hierarchy.","core":false,"sec":{"id":"choose-the-chart-from-the-question-and-the-data","label":"Choose the chart from the question and the data"}},{"id":"sunburst-chart","term":"Sunburst chart","def":"A chart of nested categories drawn as rings, with the top level in the\ninner ring and each segment split outward into its parts.","mdef":"A chart of nested categories drawn as rings, with the top level in the\ninner ring and each segment split outward into its parts.","core":false,"sec":{"id":"choose-the-chart-from-the-question-and-the-data","label":"Choose the chart from the question and the data"}},{"id":"data-ink","term":"Data-ink","def":"The ink in a chart that encodes data, as distinct from decoration.","mdef":"The ink in a chart that encodes data, as distinct from decoration.","core":false,"sec":{"id":"design-the-chart-for-accuracy-and-clarity","label":"Design the chart for accuracy and clarity"}},{"id":"chartjunk","term":"Chartjunk","def":"Decoration in a chart, such as heavy gridlines, shadows, and 3-D\neffects, that does not encode data and competes with it.","mdef":"Decoration in a chart, such as heavy gridlines, shadows, and 3-D\neffects, that does not encode data and competes with it.","core":false,"sec":{"id":"design-the-chart-for-accuracy-and-clarity","label":"Design the chart for accuracy and clarity"}},{"id":"run","term":"Run","def":"A sequence of one or more consecutive points on the same side of the\nmedian on a run chart.","mdef":"A sequence of one or more consecutive points on the same side of the\nmedian on a \u003cspan class=\"fc-mask\">____\u003c/span> chart.","core":true,"sec":{"id":"run-charts-reading-a-measure-over-time","label":"Run charts: reading a measure over time"}},{"id":"run-chart","term":"Run chart","def":"A chart of a measure in time order with the median as its center line\nand no calculated limits.","mdef":"A chart of a measure in time order with the median as its center line\nand no calculated limits.","core":true,"sec":{"id":"run-charts-reading-a-measure-over-time","label":"Run charts: reading a measure over time"}},{"id":"useful-observation","term":"Useful observation","def":"A run-chart point that does not fall exactly on the median and therefore\ncounts toward runs.","mdef":"A run-chart point that does not fall exactly on the median and therefore\ncounts toward runs.","core":false,"sec":{"id":"run-charts-reading-a-measure-over-time","label":"Run charts: reading a measure over time"}},{"id":"signal","term":"Signal","def":"A pattern in a measure over time that chance would rarely produce: on a\nrun chart, a nonrandom pattern worth investigating; on a control chart,\nevidence of special-cause variation.","mdef":"A pattern in a measure over time that chance would rarely produce: on a\nrun chart, a nonrandom pattern worth investigating; on a control chart,\nevidence of special-cause variation.","core":true,"sec":{"id":"run-charts-reading-a-measure-over-time","label":"Run charts: reading a measure over time"}},{"id":"shift","term":"Shift","def":"A run-chart signal of six or more consecutive points all above or all\nbelow the median.","mdef":"A run-chart signal of six or more consecutive points all above or all\nbelow the median.","core":true,"sec":{"id":"run-charts-reading-a-measure-over-time","label":"Run charts: reading a measure over time"}},{"id":"trend","term":"Trend","def":"A run-chart signal of five or more consecutive points all going up or\nall going down.","mdef":"A run-chart signal of five or more consecutive points all going up or\nall going down.","core":true,"sec":{"id":"run-charts-reading-a-measure-over-time","label":"Run charts: reading a measure over time"}},{"id":"astronomical-point","term":"Astronomical point","def":"A run-chart point so different from the rest that any reader of the\nchart would agree it is unusual.","mdef":"A run-chart point so different from the rest that any reader of the\nchart would agree it is unusual.","core":false,"sec":{"id":"run-charts-reading-a-measure-over-time","label":"Run charts: reading a measure over time"}},{"id":"control-chart","term":"Control chart","def":"A time-ordered chart with a center line and calculated limits, usually\nthree standard errors from the center, that mark the range of\ncommon-cause variation.","mdef":"A time-ordered chart with a center line and calculated limits, usually\nthree standard errors from the center, that mark the range of\ncommon-cause variation.","core":true,"sec":{"id":"run-chart-or-control-chart","label":"Run chart or control chart?"}},{"id":"benchmark","term":"Benchmark","def":"A reference point, such as a baseline, a target, or a peer group, used\nto judge whether a value meets expectations or is changing.","mdef":"A reference point, such as a baseline, a target, or a peer group, used\nto judge whether a value meets expectations or is changing.","core":true,"sec":{"id":"benchmarking-select-an-appropriate-comparison","label":"Benchmarking: select an appropriate comparison"}},{"id":"percentile-rank","term":"Percentile rank","def":"The share of a comparison group whose values fall below a given value.","mdef":"The share of a comparison group whose values fall below a given value.","core":false,"sec":{"id":"benchmarking-select-an-appropriate-comparison","label":"Benchmarking: select an appropriate comparison"}},{"id":"case-mix","term":"Case mix","def":"The kinds of patients and visits a unit serves, which shape its rates\nand limit comparisons with units that serve different patients.","mdef":"The kinds of patients and visits a unit serves, which shape its rates\nand limit comparisons with units that serve different patients.","core":false,"sec":{"id":"benchmarking-select-an-appropriate-comparison","label":"Benchmarking: select an appropriate comparison"}},{"id":"dashboard","term":"Dashboard","def":"A single-screen visual display of the few measures needed to monitor\nprogress toward one or more objectives.","mdef":"A single-screen visual display of the few measures needed to monitor\nprogress toward one or more objectives.","core":true,"sec":{"id":"dashboards-decision-focused-monitoring","label":"Dashboards: decision-focused monitoring"}},{"id":"key-performance-indicator-kpi","term":"Key performance indicator (KPI)","def":"A measure chosen because it tracks progress toward a goal.","mdef":"A measure chosen because it tracks progress toward a goal.","core":true,"sec":{"id":"dashboards-decision-focused-monitoring","label":"Dashboards: decision-focused monitoring"}},{"id":"kpi-card","term":"KPI card","def":"A dashboard element that shows a KPI’s current value beside its\nbenchmark and status.","mdef":"A dashboard element that shows a KPI’s current value beside its\nbenchmark and status.","core":false,"sec":{"id":"dashboards-decision-focused-monitoring","label":"Dashboards: decision-focused monitoring"}},{"id":"sparkline","term":"Sparkline","def":"A small line chart drawn inside one worksheet cell to show a trend\nbeside a number.","mdef":"A small line chart drawn inside one worksheet cell to show a trend\nbeside a number.","core":false,"sec":{"id":"dashboards-decision-focused-monitoring","label":"Dashboards: decision-focused monitoring"}},{"id":"funnel-plot","term":"Funnel plot","def":"A chart of each unit’s rate against its volume, with control limits that\nnarrow as volume grows, used to compare units of different sizes.","mdef":"A chart of each unit’s rate against its volume, with control limits that\nnarrow as volume grows, used to compare units of different sizes.","core":false,"sec":{"id":"practice-b-benchmark-a-county-against-two-peer-groups","label":"Practice B: benchmark a county against two peer groups"}}]}</script>
+</section>
+<section id="practice" class="study-panel" role="tabpanel" aria-labelledby="tab-practice">
+<h2>Practice problems</h2>
+<p class="study-hint">These are the chapter's Try It and Practice tasks. Work each one in Excel or on paper before you open the answer, then mark whether your result matched. The datasets are on the <a href="datasets.html">Datasets</a> page.</p>
+<div class="pp-list"><article class="pp-item" data-id="p-practice-a">
+<header class="pp-head"><h3>1. Practice A: is emergency department door-to-provider time changing?</h3><a class="pp-src" href="ch11.html#practice-a-is-emergency-department-door-to-provider-time-changing">Open in the chapter</a></header>
+<div class="pp-task">
+<p>The emergency department (ED) file records, for each visit, the
+minutes from arrival to the first contact with a provider in
+<code>door_to_provider_minutes</code> (column <code>AI</code>). The
+measure is the <strong>average door-to-provider time per month</strong>:
+the sum of the recorded times divided by the number of visits with a
+recorded time, January 2024 to December 2025. The 584 visits with no
+recorded time are excluded, which Excel’s average does automatically.
+You build a run chart of that monthly average and apply the run
+rules.</p><details class="pp-steps"><summary>Show the full task</summary><p><strong>Set up the data.</strong></p>
+<ol type="1">
+<li>Open <a class="ds-ref" href="datasets/DS3_ed_throughput_clean.csv" download title="Download DS3_ed_throughput_clean.csv"><code>datasets/DS3_ed_throughput_clean.csv</code></a> in
+Excel.</li>
+<li>Choose <strong>File &gt; Save As</strong>, pick <strong>Excel
+Workbook (.xlsx)</strong>, and name it <code>ch11_ed.xlsx</code>.</li>
+<li>Click any cell inside the data, choose <strong>Insert &gt;
+Table</strong>, confirm <strong>My table has headers</strong>, and click
+<strong>OK</strong>.</li>
+<li>On the <strong>Table Design</strong> tab (named
+<strong>Table</strong> on macOS), set the <strong>Table Name</strong> to
+<code>ED</code>.</li>
+<li>Click cell <code>AM1</code>, the first empty column header to the
+right of the Table, type <code>arrival_month</code>, and press Enter.
+The Table grows to include the new column.</li>
+<li>Click <code>AM2</code> and enter
+<code>=TEXT([@[arrival_date]], "yyyy-mm")</code>. Excel fills the
+formula down the whole column, as calculated columns did in Chapter 8.
+<code>AM2</code> shows <code>2025-07</code>. (If
+<code>arrival_date</code> opened as text rather than a date, use
+<code>=LEFT([@[arrival_date]], 7)</code> instead.)</li>
+</ol>
+<p><strong>Build the monthly average with a PivotTable.</strong></p>
+<ol start="7" type="1">
+<li>With a cell in the Table selected, choose <strong>Insert &gt;
+PivotTable</strong>, select <strong>New Worksheet</strong>, and click
+<strong>OK</strong>. Rename the new sheet <code>Calc</code>.</li>
+<li>Drag <code>arrival_month</code> to <strong>Rows</strong>.</li>
+<li>Drag <code>door_to_provider_minutes</code> to
+<strong>Values</strong>. Click it, choose <strong>Value Field
+Settings</strong> (<strong>Field Settings</strong> on a Mac), select
+<strong>Average</strong>, click <strong>Number Format</strong>, choose
+<strong>Number</strong> with <strong>1</strong> decimal place, and click
+<strong>OK</strong> twice.</li>
+<li>Check the result. Cells <code>A4:A27</code> list the 24 months from
+<code>2024-01</code> to <code>2025-12</code>, and the <strong>Grand
+Total</strong> in <code>B28</code> shows <code>43.4</code>. July 2024,
+in <code>B10</code>, shows <code>45.8</code>, the highest month.</li>
+</ol>
+<p><strong>Check the counts behind each average.</strong></p>
+<ol start="11" type="1">
+<li>Drag <code>door_to_provider_minutes</code> to
+<strong>Values</strong> a second time. Click it, choose <strong>Value
+Field Settings</strong> (<strong>Field Settings</strong> on a Mac), and
+select <strong>Count</strong>. Column <code>C</code> shows how many
+visits in each month have a recorded time: from <code>615</code> (August
+2025) to <code>863</code> (January 2025). Every month rests on several
+hundred times, so the monthly averages are comparable; the 584 visits
+with no recorded time are left out of both columns.</li>
+</ol>
+<p><strong>Add the median and the run-rule columns.</strong></p>
+<ol start="12" type="1">
+<li>In <code>D3:K3</code> type the headers <code>Month</code>,
+<code>Minutes</code>, <code>Median</code>, <code>Side</code>,
+<code>Last side</code>, <code>Run</code>, <code>Direction</code>, and
+<code>Trend</code>, one per cell, and make them
+<strong>Bold</strong>.</li>
+<li>Click <code>D4</code> and type <code>=A4</code>; click
+<code>E4</code> and type <code>=B4</code>. Type the addresses rather
+than clicking the PivotTable cells.</li>
+<li>In <code>F4</code> enter <code>=MEDIAN($E$4:$E$27)</code>. In
+<code>G4</code> enter
+<code>=IF(E4&gt;F4, "Above", IF(E4&lt;F4, "Below", "On"))</code>.</li>
+<li>Select <code>D4:G4</code> and drag the fill handle down to row 27.
+Format <code>E4:F27</code> as <strong>Number</strong> with 1 decimal
+place. <code>F4</code> shows <code>43.3</code>, and <code>G4</code>
+shows <code>Below</code>, because January 2024 (42.8 minutes) is under
+the median.</li>
+<li>In <code>H4</code> enter <code>=IF(G4="On", "", G4)</code>. In
+<code>H5</code> enter <code>=IF(G5="On", H4, G5)</code> and fill it down
+to <code>H27</code>.</li>
+<li>In <code>I4</code> enter <code>=IF(G4="On", 0, 1)</code>. In
+<code>I5</code> enter <code>=IF(G5="On", I4, IF(H5=H4, I4+1, 1))</code>
+and fill it down to <code>I27</code>.</li>
+<li>In <code>J5</code> enter
+<code>=IF(E5&gt;E4, "Up", IF(E5&lt;E4, "Down", J4))</code>.</li>
+<li>In <code>K5</code> enter
+<code>=IF(E5=E4, K4, IF(J5=J4, K4+1, 1))</code>. Select
+<code>J5:K5</code> and fill down to row 27. Cell <code>K10</code> shows
+<code>6</code>: six consecutive rises from January to July 2024.</li>
+</ol>
+<p><strong>Apply the run rules.</strong></p>
+<ol start="20" type="1">
+<li>In <code>P3:R18</code> type the same run-limit table as walkthrough
+step 20.</li>
+<li>In <code>M3</code> type <code>Run-rule checks</code> and make it
+<strong>Bold</strong>. In <code>M4:M10</code> type the same seven labels
+as walkthrough step 21.</li>
+<li>In <code>N4</code> enter
+<code>=COUNTIF(G4:G27, "&lt;&gt;On")</code>, which counts the months
+that are not on the median, the useful points. It shows
+<code>24</code>.</li>
+<li>In <code>N5</code> enter
+<code>=IF(N4=0, 0, SUMPRODUCT((H5:H27&lt;&gt;H4:H26)*(H4:H26&lt;&gt;""))+1)</code>.
+It shows <code>9</code>, within the limits.</li>
+<li>In <code>N6</code> and <code>N7</code> enter the two
+<code>XLOOKUP</code> formulas from walkthrough step 24. They show
+<code>8</code> and <code>18</code>.</li>
+<li>In <code>N8</code> enter <code>=MAX(I4:I27)</code>. It shows
+<code>4</code>, short of a shift.</li>
+<li>In <code>N9</code> enter <code>=MAX(K5:K27)+1</code>. It shows
+<code>7</code>, at least 5, so the trend rule fires.</li>
+<li>In <code>N10</code> enter the same <code>IF(OR(...))</code> formula
+as walkthrough step 27. It shows <code>Signal: investigate</code>.</li>
+</ol>
+<p><strong>Chart and read the result.</strong></p>
+<ol start="28" type="1">
+<li>Select <code>D3:F27</code> and choose <strong>Insert &gt; Line &gt;
+Line with Markers</strong>. Title the chart
+<code>Monthly door-to-provider time with median</code>.</li>
+<li>Format the median series with no markers and a dashed line, as in
+walkthrough step 31. Look for an astronomical point; none of the 24
+months stands far apart from the rest.</li>
+<li>In <code>M13</code> type <code>Change, Jan to Jul 2024 (min)</code>
+and in <code>N13</code> enter <code>=E10-E4</code>. It shows
+<code>2.9</code> once formatted with 1 decimal place.</li>
+<li>In <code>M14</code> type <code>Change as share of median</code> and
+in <code>N14</code> enter <code>=N13/F4</code>, formatted as a
+percentage with 1 decimal place. It shows <code>6.7%</code>.</li>
+<li>Write two sentences for the ED manager: one naming the rule that
+fired and the months involved, and one judging whether a change of about
+3 minutes, or 7 percent, is large enough to act on. Save the
+workbook.</li>
+</ol></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> The monthly averages run
+from <code>42.1</code> minutes (August 2025) to <code>45.8</code>
+minutes (July 2024), around a median of <code>43.3</code>. The run count
+(<code>9</code>) and the longest run (<code>4</code>) are within their
+limits, but January to July 2024 rise for seven consecutive points, so
+the trend rule fires. The rise totals <code>2.9</code> minutes, about
+<code>6.7%</code> of the median, and the series falls back to
+<code>43.0</code> in August 2024. An effective summary states both
+facts: “Door-to-provider time rose every month from January to July
+2024, a trend signal, but the rise was under 3 minutes and reversed in
+August. It warrants a question to the ED team about what changed in
+early 2024 but does not call for an urgent response.”</p></div></details>
+</article>
+<article class="pp-item" data-id="p-practice-b">
+<header class="pp-head"><h3>2. Practice B: benchmark a county against two peer groups</h3><a class="pp-src" href="ch11.html#practice-b-benchmark-a-county-against-two-peer-groups">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Analysts for Somerset County, Maine, want to know how the county’s
+adult obesity rate compares with that of other counties. The measure is
+<code>obesity_pct</code> (column <code>G</code>), the estimated
+percentage of adults with obesity in the synthetic county file. The
+column stores percentage points, such as <code>32.3</code>, not Excel
+proportions such as <code>0.323</code>, so type and compare values in
+the same form. You apply the Chicot County method from Key concepts to a
+new measure and a new region, then choose a chart for each audience.</p><details class="pp-steps"><summary>Show the full task</summary><p><strong>Set up the data and find the county.</strong></p>
+<ol type="1">
+<li>Open <a class="ds-ref" href="datasets/PH1_places_county_wide.csv" download title="Download PH1_places_county_wide.csv"><code>datasets/PH1_places_county_wide.csv</code></a>, choose
+<strong>File &gt; Save As</strong>, pick <strong>Excel Workbook
+(.xlsx)</strong>, and name it <code>ch11_benchmark.xlsx</code>.</li>
+<li>Click any cell inside the data, choose <strong>Insert &gt;
+Table</strong>, confirm <strong>My table has headers</strong>, and click
+<strong>OK</strong>. Set the <strong>Table Name</strong> to
+<code>Places</code>.</li>
+<li>Open the filter arrow on <code>county_name</code> (column
+<code>B</code>), type <code>Somerset</code> in the search box, and click
+<strong>OK</strong>. Four counties named Somerset remain.</li>
+<li>Open the filter arrow on <code>state_abbr</code> (column
+<code>C</code>), leave only <code>ME</code> checked, and click
+<strong>OK</strong>. One row remains, and its <code>obesity_pct</code>
+shows <code>32.3</code>.</li>
+<li>Choose <strong>Data &gt; Clear</strong> to remove both filters, so
+the histogram you build later includes every county.</li>
+</ol>
+<p><strong>Calculate the two comparisons.</strong></p>
+<ol start="6" type="1">
+<li>Add a worksheet named <code>Benchmark</code>. In <code>A1</code>
+type <code>Somerset County, ME: Adult Obesity Benchmark</code> and make
+it <strong>Bold</strong>, size 14.</li>
+<li>In <code>A3</code> type <code>Measure</code> and in <code>B3</code>
+type <code>Value</code>, and make them <strong>Bold</strong>.</li>
+<li>In <code>A4</code> type <code>Somerset County, ME (%)</code> and in
+<code>B4</code> type <code>32.3</code>.</li>
+<li>In <code>A5</code> type <code>All counties</code> and in
+<code>B5</code> enter <code>=COUNT(Places[obesity_pct])</code>. It shows
+<code>3143</code>.</li>
+<li>In <code>A6</code> type <code>National median (%)</code> and in
+<code>B6</code> enter <code>=MEDIAN(Places[obesity_pct])</code>. It
+shows <code>31.3</code>.</li>
+<li>In <code>A7</code> type <code>Share of all counties below</code> and
+in <code>B7</code> enter
+<code>=COUNTIF(Places[obesity_pct], "&lt;"&amp;B4) / B5</code>. Format
+it as a percentage with 1 decimal place. It shows
+<code>55.7%</code>.</li>
+<li>In <code>A8</code> type <code>Northeast counties</code> and in
+<code>B8</code> enter
+<code>=COUNTIFS(Places[region], "Northeast")</code>. It shows
+<code>217</code>.</li>
+<li>In <code>A9</code> type <code>Northeast median (%)</code> and in
+<code>B9</code> enter
+<code>=MEDIAN(FILTER(Places[obesity_pct], Places[region]="Northeast"))</code>.
+It shows <code>28.3</code>, so both comparisons now use the same
+statistic, the median. (<code>FILTER</code> needs Microsoft 365 or Excel
+2021 or later, the versions this book supports.)</li>
+<li>In <code>A10</code> type
+<code>Share of Northeast counties below</code> and in <code>B10</code>
+enter
+<code>=COUNTIFS(Places[region], "Northeast", Places[obesity_pct], "&lt;"&amp;B4) / B8</code>.
+Format it as a percentage with 1 decimal place. It shows
+<code>76.5%</code>.</li>
+</ol>
+<p><strong>Choose and build the chart.</strong></p>
+<ol start="15" type="1">
+<li>Use Table 2 to name the question. You are showing where one value
+sits in the distribution of many values, so the default chart is a
+histogram.</li>
+<li>Go to the <code>Places</code> sheet and select the
+<code>obesity_pct</code> values, <code>G2:G3144</code>.</li>
+<li>Choose <strong>Insert &gt; Insert Statistic Chart &gt;
+Histogram</strong> (on macOS, <strong>Insert</strong>, then the
+<strong>Statistical chart</strong> icon, then
+<strong>Histogram</strong>), as in Chapter 9.</li>
+<li>Right-click the horizontal axis, choose <strong>Format
+Axis</strong>, and set <strong>Bin width</strong> to
+<code>1</code>.</li>
+<li>Replace the chart title with a sentence that states the finding,
+such as
+<code>Somerset County, ME, at 32.3%, sits just above the national median</code>.
+Move the chart to the <code>Benchmark</code> sheet.</li>
+<li>Write two sentences: one for a national audience and one for a
+Northeast audience. Name the peer group behind each sentence and why it
+suits that audience. Save the workbook.</li>
+</ol>
+<div class="tryit" id="try-it-1">
+<p>Use the dashboard you built in the walkthrough to see how a target
+and a filter change the reading.</p>
+<ol type="1">
+<li>On <code>Dashboard</code>, click <code>B6</code>, type
+<code>17%</code>, and press Enter. <code>B7</code> changes to
+<code>At or below target</code>, and the amber fill on <code>B4</code>
+disappears, because 16.6 percent is now below the target.</li>
+<li>Type <code>14%</code> in <code>B6</code> again and press Enter.
+<code>B7</code> returns to <code>Above target</code>, and
+<code>B4</code> turns amber again.</li>
+<li>Click <strong>Pulmonology</strong> on the slicer. <code>B4</code>
+shows <code>8.6%</code>, <code>B5</code> shows <code>15.6%</code>,
+<code>B7</code> shows <code>At or below target</code>, and
+<code>B8</code> turns red with <code>Signal: investigate</code>.</li>
+<li>Go to <code>Calc</code> and record the number of runs in
+<code>N5</code>, the limits in <code>N6</code> and <code>N7</code>, the
+longest run in <code>N8</code>, and the longest trend in
+<code>N9</code>.</li>
+<li>Using Table 3, name the rule that fires, and explain in one sentence
+what the pattern means.</li>
+<li>Suggest one process explanation the clinic could check, and one
+statistical reason to be cautious.</li>
+<li>Click <strong>Clear Filter</strong> on the slicer before you close
+the workbook.</li>
+</ol>
+<p>Changing the target changed the status but not the run-rule result. A
+target judges where a measure is; the run rules judge whether it is
+changing.</p>
+</div>
+<div class="goingdeeper">
+<p><strong>Funnel plots for comparing providers of different
+sizes.</strong> A ranked table of clinic rates, sometimes called a
+league table, invites the conclusion that the top and bottom clinics
+differ in quality. Small clinics, however, have more variable rates, so
+by chance they appear at the top and bottom of the ranking more often
+than large clinics do. A <strong>funnel plot</strong> plots each unit’s
+rate against its volume, with control limits that narrow as volume grows
+(Spiegelhalter, 2005). Figure 22 draws one for the 14 clinics.</p>
+<p>Most clinics fall inside the 95 percent limits. Riverbend Behavioral
+Health (SP03), at 18.5 percent, sits just above the upper 99.8 percent
+limit, which by Spiegelhalter’s convention is a signal that warrants
+investigation. It is the network’s only behavioral health clinic, so
+part of that gap may reflect case mix, the same caution that applies to
+urgent care.</p>
+<p>The two urgent care clinics (UC01 and UC02) fall far below the lower
+limit, which may reflect differences in case mix and scheduling
+practices rather than better management. Compared only with one another,
+around their own rate of 16.4 percent, the six primary care clinics all
+fall inside their 95 percent limits: their spread from 15.7 to 17.6
+percent is what chance produces at their volumes. A funnel plot answers
+“is this unit’s rate consistent with the network rate at its volume?” It
+cannot answer whether the units are comparable peers.</p>
+<figure id="fig:ch11-funnel">
+<img src="figures/generated/ch_11_funnel.png"
+alt="Figure 22: Funnel plot of the no-show rate for 14 clinics against their kept-or-missed appointment volume, January 2024 to December 2025. The center line is the network rate of 16.1 percent; the dashed and solid curves are the 95 and 99.8 percent limits (1.96 and 3.09 standard errors), which narrow as volume grows. SP03 sits just above the upper 99.8 percent limit; UC01 and UC02 fall below the lower limit, which may reflect differences in case mix and scheduling practices. Source: datasets/DS2_appointments_clean.csv, 30,571 appointments." />
+<figcaption aria-hidden="true">Figure 22: Funnel plot of the no-show
+rate for 14 clinics against their kept-or-missed appointment volume,
+January 2024 to December 2025. The center line is the network rate of
+16.1 percent; the dashed and solid curves are the 95 and 99.8 percent
+limits (1.96 and 3.09 standard errors), which narrow as volume grows.
+SP03 sits just above the upper 99.8 percent limit; UC01 and UC02 fall
+below the lower limit, which may reflect differences in case mix and
+scheduling practices. Source:
+<a class="ds-ref" href="datasets/DS2_appointments_clean.csv" download title="Download DS2_appointments_clean.csv"><code>datasets/DS2_appointments_clean.csv</code></a>, 30,571
+appointments.</figcaption>
+</figure>
+<p>Control charts in practice also apply run-type rules alongside the
+limits, so a sustained shift inside the limits is still detected
+(Provost &amp; Murray, 2022). Mohammed et al. (2008) give a practical
+tutorial on building p-charts for healthcare data.</p>
+</div>
+<div class="realworld">
+<p>The following is an illustrative scenario, not a specific
+organization. A hospital’s quality dashboard colors each weekly measure
+red whenever it is worse than the week before. Because weekly numbers
+move up about half the time by chance, about half of the cells are red
+each Monday. Managers learn to disregard the red cells. When a genuine
+problem occurs, a sustained rise in patient falls on one unit, its red
+cells look no different from those of any other week, and it goes
+unnoticed for two months.</p>
+<p>The remedy is not a more prominent color. The team replaces
+week-over-week coloring with run charts and one agreed rule set, and
+colors a cell only when a rule fires. Red now appears a few times a
+quarter, each time with a chart that shows why. Because the alerts are
+rare and explained, managers attend to them again. The design choice
+that restored confidence in the alerts was the same one this chapter
+teaches: flag signals, not every change.</p>
+</div>
+<div class="recap">
+<ul>
+<li>Choose a chart from the question and the type of data: bars to
+compare, lines for time, histograms and box plots for distributions,
+100% stacked bars for composition, scatterplots for relationships, and
+treemaps for hierarchies.</li>
+<li>Readers judge position and length more accurately than angle and
+area, so start bars at zero, sort by value, label directly, use color
+with a purpose, and write a title that states the finding.</li>
+<li>A run chart plots a measure in time order around its median; a
+shift, trend, unusual number of runs, or astronomical point is a signal
+worth investigating, not proof of a cause.</li>
+<li>A benchmark gives a number meaning, and the choice of peer group can
+change the conclusion, so state which comparison you use and why.</li>
+<li>A dashboard is a few decision-linked views on one screen, each KPI
+with a definition, a benchmark, and a rule for when to act.</li>
+</ul>
+</div>
+<div class="exercises">
+<ol type="1">
+<li>Name the default chart for each question, and give the type of data
+it needs: (a) how ED arrivals are distributed by hour of the day; (b)
+what share of each specialty’s appointments end in each outcome; (c)
+whether clinics with longer appointment lead times have higher no-show
+rates; (d) how appointment volume splits across specialties and, within
+each, across visit types.</li>
+<li>A colleague’s slide shows the eight specialty shares from Figure 13
+as a 3-D pie with a legend and the title “Specialties.” List three
+changes that would make the chart more accurate and quicker to
+interpret, and explain each in one sentence.</li>
+<li>A monthly measure takes these 14 values: 21, 23, 22, 20, 24, 25, 26,
+27, 28, 26, 27, 25, 22, 21. Calculate the median, count the runs, and
+find the longest run and the longest trend. Using Table 3, state which
+rules fire.</li>
+<li>Explain in two or three sentences how a run chart and a control
+chart differ, and describe a situation in which you would choose
+each.</li>
+<li>A peer clinic reports a 9 percent no-show rate against your clinic’s
+16 percent. Before concluding that the peer performs better, name four
+checks you would make, drawing on Chapter 2 and this chapter.</li>
+<li>In <code>ch11_dashboard.xlsx</code>, select <strong>OB/GYN</strong>
+(obstetrics and gynecology) on the slicer. Record the latest rate, the
+median, the target status, and the run-rule result, and write two
+sentences a clinic manager could act on.</li>
+<li>A manager asks you to add a fifth chart to the dashboard. Write the
+question you would ask before agreeing, and describe one case in which
+you would decline the request.</li>
+</ol>
+</div>
+<div class="answerkey">
+<p><strong>Try It (target and Pulmonology).</strong> Raising the target
+to 17 percent changes <code>B7</code> to <code>At or below target</code>
+and removes the amber fill, but leaves <code>B8</code> unchanged: a
+target judges level, and the run rules judge change. With Pulmonology
+selected, <code>N5</code> shows <code>19</code> runs against limits of
+<code>8</code> and <code>18</code>, <code>N8</code> a longest run of
+<code>3</code>, and <code>N9</code> a longest trend of <code>4</code>
+points. More than 18 runs is a signal, so the <strong>too many
+runs</strong> rule fires: the rate alternates above and below its median
+of 15.6 percent more regularly than chance would produce. One process
+explanation to check is a scheduling pattern that alternates month to
+month, such as a provider who works only in alternate months. The
+statistical caution is that pulmonology is small, 665 kept-or-missed
+appointments over 24 months, so its monthly rates vary considerably, and
+with eight specialties checked, one signal can be chance. The latest
+month, December 2025, shows <code>8.6%</code>, below the 14 percent
+target: a unit can be under target and still show a signal.</p>
+<p><strong>Practice A interpretation.</strong> The monthly averages run
+from <code>42.1</code> minutes (August 2025) to <code>45.8</code>
+minutes (July 2024), around a median of <code>43.3</code>. The run count
+(<code>9</code>) and the longest run (<code>4</code>) are within their
+limits, but January to July 2024 rise for seven consecutive points, so
+the trend rule fires. The rise totals <code>2.9</code> minutes, about
+<code>6.7%</code> of the median, and the series falls back to
+<code>43.0</code> in August 2024. An effective summary states both
+facts: “Door-to-provider time rose every month from January to July
+2024, a trend signal, but the rise was under 3 minutes and reversed in
+August. It warrants a question to the ED team about what changed in
+early 2024 but does not call for an urgent response.”</p>
+<p><strong>Practice B interpretation.</strong> Nationally, Somerset
+County’s <code>32.3</code> is just above the median of <code>31.3</code>
+and higher than <code>55.7%</code> of counties (1,750 of 3,143), so it
+sits near the middle. Among the <code>217</code> Northeast counties,
+whose median is <code>28.3</code>, it is higher than <code>76.5%</code>
+(166 of 217), in the upper quarter. A histogram is the appropriate chart
+because the question is where one value falls in a distribution. For a
+national audience: “Somerset County’s adult obesity rate is close to the
+national median.” For a Northeast audience: “Among Northeast counties,
+Somerset County has one of the higher adult obesity rates, above about
+three in four.” The regional comparison fits a Northeast health agency
+comparing similar counties; the national one fits a national ranking.
+Because the file is synthetic, these values illustrate the method, not
+the real county.</p>
+<p><strong>Exercises.</strong> Answers to the end-of-chapter exercises
+are provided to instructors in the instructor answer guide.</p>
+</div>
+<div class="furtherreading">
+<ul>
+<li>Anhøj, J., &amp; Olesen, A. V. (2014). Run charts revisited: A
+simulation study of run chart rules for detection of non-random
+variation in health care processes. <em>PLOS ONE, 9</em>(11), e113825.
+<a href="https://doi.org/10.1371/journal.pone.0113825"
+class="uri">https://doi.org/10.1371/journal.pone.0113825</a></li>
+<li>Benneyan, J. C., Lloyd, R. C., &amp; Plsek, P. E. (2003).
+Statistical process control as a tool for research and healthcare
+improvement. <em>Quality and Safety in Health Care, 12</em>(6), 458–464.
+<a href="https://doi.org/10.1136/qhc.12.6.458"
+class="uri">https://doi.org/10.1136/qhc.12.6.458</a></li>
+<li>Centers for Disease Control and Prevention. (2025). <em>PLACES:
+Methodology.</em> <a
+href="https://www.cdc.gov/places/methodology/index.html"
+class="uri">https://www.cdc.gov/places/methodology/index.html</a></li>
+<li>Cleveland, W. S., &amp; McGill, R. (1984). Graphical perception:
+Theory, experimentation, and application to the development of graphical
+methods. <em>Journal of the American Statistical Association,
+79</em>(387), 531–554. <a
+href="https://doi.org/10.1080/01621459.1984.10478080"
+class="uri">https://doi.org/10.1080/01621459.1984.10478080</a></li>
+<li>Few, S. (2013). <em>Information dashboard design: Displaying data
+for at-a-glance monitoring</em> (2nd ed.). Analytics Press.</li>
+<li>Knaflic, C. N. (2015). <em>Storytelling with data: A data
+visualization guide for business professionals.</em> Wiley.</li>
+<li>Microsoft. (n.d.-a). <em>Create a PivotChart.</em> Microsoft
+Support. <a
+href="https://support.microsoft.com/en-us/office/create-a-pivotchart-c1b1e057-6990-4c38-b52b-8255538e7b1c"
+class="uri">https://support.microsoft.com/en-us/office/create-a-pivotchart-c1b1e057-6990-4c38-b52b-8255538e7b1c</a></li>
+<li>Microsoft. (n.d.-b). <em>Use conditional formatting to highlight
+information in Excel.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/office/use-conditional-formatting-to-highlight-information-in-excel-fed60dfa-1d3f-4e13-9ecb-f1951ff89d7f"
+class="uri">https://support.microsoft.com/en-us/office/use-conditional-formatting-to-highlight-information-in-excel-fed60dfa-1d3f-4e13-9ecb-f1951ff89d7f</a></li>
+<li>Microsoft. (n.d.-c). <em>Use slicers to filter data.</em> Microsoft
+Support. <a
+href="https://support.microsoft.com/en-us/office/use-slicers-to-filter-data-249f966b-a9d5-4b0f-b31a-12651785d29d"
+class="uri">https://support.microsoft.com/en-us/office/use-slicers-to-filter-data-249f966b-a9d5-4b0f-b31a-12651785d29d</a></li>
+<li>Microsoft. (n.d.-d). <em>Use sparklines to show data trends.</em>
+Microsoft Support. <a
+href="https://support.microsoft.com/en-us/excel/get-started/use-sparklines-to-show-data-trends"
+class="uri">https://support.microsoft.com/en-us/excel/get-started/use-sparklines-to-show-data-trends</a></li>
+<li>Mohammed, M. A., Worthington, P., &amp; Woodall, W. H. (2008).
+Plotting basic control charts: Tutorial notes for healthcare
+practitioners. <em>Quality and Safety in Health Care, 17</em>(2),
+137–145. <a href="https://doi.org/10.1136/qshc.2004.012047"
+class="uri">https://doi.org/10.1136/qshc.2004.012047</a></li>
+<li>Okabe, M., &amp; Ito, K. (2008). <em>Color universal design (CUD):
+How to make figures and presentations that are friendly to colorblind
+people.</em> <a href="https://jfly.uni-koeln.de/color/"
+class="uri">https://jfly.uni-koeln.de/color/</a></li>
+<li>Perla, R. J., Provost, L. P., &amp; Murray, S. K. (2011). The run
+chart: A simple analytical tool for learning from variation in
+healthcare processes. <em>BMJ Quality &amp; Safety, 20</em>(1), 46–51.
+<a href="https://doi.org/10.1136/bmjqs.2009.037895"
+class="uri">https://doi.org/10.1136/bmjqs.2009.037895</a></li>
+<li>Provost, L. P., &amp; Murray, S. K. (2022). <em>The health care data
+guide: Learning from data for improvement</em> (2nd ed.).
+Jossey-Bass.</li>
+<li>Spiegelhalter, D. J. (2005). Funnel plots for comparing
+institutional performance. <em>Statistics in Medicine, 24</em>(8),
+1185–1202. <a href="https://doi.org/10.1002/sim.1970"
+class="uri">https://doi.org/10.1002/sim.1970</a></li>
+<li>Tufte, E. R. (2001). <em>The visual display of quantitative
+information</em> (2nd ed.). Graphics Press.</li>
+<li>Wilke, C. O. (2019). <em>Fundamentals of data visualization.</em>
+O’Reilly Media. <a href="https://clauswilke.com/dataviz/"
+class="uri">https://clauswilke.com/dataviz/</a></li>
+<li>World Wide Web Consortium. (2023). <em>Web content accessibility
+guidelines (WCAG) 2.2.</em> <a href="https://www.w3.org/TR/WCAG22/"
+class="uri">https://www.w3.org/TR/WCAG22/</a></li>
+</ul>
+</div>
+<div class="glossarybox">
+<dl>
+<dt>100% stacked bar chart</dt>
+<dd>
+A bar chart in which each bar is divided into segments that sum to 100
+percent, showing how a whole splits into parts across groups.
+</dd>
+<dt>Astronomical point</dt>
+<dd>
+A run-chart point so different from the rest that any reader of the
+chart would agree it is unusual.
+</dd>
+<dt>Benchmark</dt>
+<dd>
+A reference point, such as a baseline, a target, or a peer group, used
+to judge whether a value meets expectations or is changing.
+</dd>
+<dt>Case mix</dt>
+<dd>
+The kinds of patients and visits a unit serves, which shape its rates
+and limit comparisons with units that serve different patients.
+</dd>
+<dt>Chartjunk</dt>
+<dd>
+Decoration in a chart, such as heavy gridlines, shadows, and 3-D
+effects, that does not encode data and competes with it.
+</dd>
+<dt>Control chart</dt>
+<dd>
+A time-ordered chart with a center line and calculated limits, usually
+three standard errors from the center, that mark the range of
+common-cause variation.
+</dd>
+<dt>Dashboard</dt>
+<dd>
+A single-screen visual display of the few measures needed to monitor
+progress toward one or more objectives.
+</dd>
+<dt>Data visualization</dt>
+<dd>
+The practice of encoding data as visual marks, such as lengths,
+positions, and colors, so a reader can identify patterns that may be
+less apparent in a table.
+</dd>
+<dt>Data-ink</dt>
+<dd>
+The ink in a chart that encodes data, as distinct from decoration.
+</dd>
+<dt>Donut chart</dt>
+<dd>
+A pie chart with its center removed, often to display the total; like a
+pie, it encodes shares as angles.
+</dd>
+<dt>Funnel plot</dt>
+<dd>
+A chart of each unit’s rate against its volume, with control limits that
+narrow as volume grows, used to compare units of different sizes.
+</dd>
+<dt>Key performance indicator (KPI)</dt>
+<dd>
+A measure chosen because it tracks progress toward a goal.
+</dd>
+<dt>KPI card</dt>
+<dd>
+A dashboard element that shows a KPI’s current value beside its
+benchmark and status.
+</dd>
+<dt>Percentile rank</dt>
+<dd>
+The share of a comparison group whose values fall below a given value.
+</dd>
+<dt>Run</dt>
+<dd>
+A sequence of one or more consecutive points on the same side of the
+median on a run chart.
+</dd>
+<dt>Run chart</dt>
+<dd>
+A chart of a measure in time order with the median as its center line
+and no calculated limits.
+</dd>
+<dt>Shift</dt>
+<dd>
+A run-chart signal of six or more consecutive points all above or all
+below the median.
+</dd>
+<dt>Signal</dt>
+<dd>
+A pattern in a measure over time that chance would rarely produce: on a
+run chart, a nonrandom pattern worth investigating; on a control chart,
+evidence of special-cause variation.
+</dd>
+<dt>Sparkline</dt>
+<dd>
+A small line chart drawn inside one worksheet cell to show a trend
+beside a number.
+</dd>
+<dt>Sunburst chart</dt>
+<dd>
+A chart of nested categories drawn as rings, with the top level in the
+inner ring and each segment split outward into its parts.
+</dd>
+<dt>Trend</dt>
+<dd>
+A run-chart signal of five or more consecutive points all going up or
+all going down.
+</dd>
+<dt>Treemap</dt>
+<dd>
+A chart that draws each category as a rectangle with area proportional
+to its value, often nested to show hierarchy.
+</dd>
+<dt>Useful observation</dt>
+<dd>
+A run-chart point that does not fall exactly on the median and therefore
+counts toward runs.
+</dd>
+</dl>
+</div></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> Nationally, Somerset
+County’s <code>32.3</code> is just above the median of <code>31.3</code>
+and higher than <code>55.7%</code> of counties (1,750 of 3,143), so it
+sits near the middle. Among the <code>217</code> Northeast counties,
+whose median is <code>28.3</code>, it is higher than <code>76.5%</code>
+(166 of 217), in the upper quarter. A histogram is the appropriate chart
+because the question is where one value falls in a distribution. For a
+national audience: “Somerset County’s adult obesity rate is close to the
+national median.” For a Northeast audience: “Among Northeast counties,
+Somerset County has one of the higher adult obesity rates, above about
+three in four.” The regional comparison fits a Northeast health agency
+comparing similar counties; the national one fits a national ranking.
+Because the file is synthetic, these values illustrate the method, not
+the real county.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-try-it-target-and-pulmonology-tryit-1">
+<header class="pp-head"><h3>3. Try It: target and Pulmonology</h3><a class="pp-src" href="ch11.html#try-it-1">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Use the dashboard you built in the walkthrough to see how a target
+and a filter change the reading.</p>
+<ol type="1">
+<li>On <code>Dashboard</code>, click <code>B6</code>, type
+<code>17%</code>, and press Enter. <code>B7</code> changes to
+<code>At or below target</code>, and the amber fill on <code>B4</code>
+disappears, because 16.6 percent is now below the target.</li>
+<li>Type <code>14%</code> in <code>B6</code> again and press Enter.
+<code>B7</code> returns to <code>Above target</code>, and
+<code>B4</code> turns amber again.</li>
+<li>Click <strong>Pulmonology</strong> on the slicer. <code>B4</code>
+shows <code>8.6%</code>, <code>B5</code> shows <code>15.6%</code>,
+<code>B7</code> shows <code>At or below target</code>, and
+<code>B8</code> turns red with <code>Signal: investigate</code>.</li>
+<li>Go to <code>Calc</code> and record the number of runs in
+<code>N5</code>, the limits in <code>N6</code> and <code>N7</code>, the
+longest run in <code>N8</code>, and the longest trend in
+<code>N9</code>.</li>
+<li>Using Table 3, name the rule that fires, and explain in one sentence
+what the pattern means.</li>
+<li>Suggest one process explanation the clinic could check, and one
+statistical reason to be cautious.</li>
+<li>Click <strong>Clear Filter</strong> on the slicer before you close
+the workbook.</li>
+</ol>
+<p>Changing the target changed the status but not the run-rule result. A
+target judges where a measure is; the run rules judge whether it is
+changing.</p>
+</div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> Raising the target
+to 17 percent changes <code>B7</code> to <code>At or below target</code>
+and removes the amber fill, but leaves <code>B8</code> unchanged: a
+target judges level, and the run rules judge change. With Pulmonology
+selected, <code>N5</code> shows <code>19</code> runs against limits of
+<code>8</code> and <code>18</code>, <code>N8</code> a longest run of
+<code>3</code>, and <code>N9</code> a longest trend of <code>4</code>
+points. More than 18 runs is a signal, so the <strong>too many
+runs</strong> rule fires: the rate alternates above and below its median
+of 15.6 percent more regularly than chance would produce. One process
+explanation to check is a scheduling pattern that alternates month to
+month, such as a provider who works only in alternate months. The
+statistical caution is that pulmonology is small, 665 kept-or-missed
+appointments over 24 months, so its monthly rates vary considerably, and
+with eight specialties checked, one signal can be chance. The latest
+month, December 2025, shows <code>8.6%</code>, below the 14 percent
+target: a unit can be under target and still show a signal.</p></div></details>
+</article></div>
+</section>
+<section id="quiz" class="study-panel" role="tabpanel" aria-labelledby="tab-quiz">
+<h2>Practice quiz</h2>
+<p class="study-hint">10 questions that apply the chapter to new data. Choose an answer and check it to see why each option is right or wrong. Your best score is kept in this browser; the quiz is for practice and is not graded.</p>
+<div class="qz-app" id="quizApp"></div>
+<ol class="qz-static" id="quizStatic"><li class="qz-static-item"><p>An emergency department director asks whether door-to-provider minutes are spread differently across the five triage levels: are some levels both slower and more variable than others? Which default chart fits the question?</p>
+<ol type="A"><li>A box plot, with one box for each triage level</li><li>A column chart of the mean minutes for each triage level</li><li>A line chart joining the five triage levels in order</li><li>A pie chart of the visits in each triage level</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. The question asks about distribution across groups, and a box plot shows each group&#39;s median, spread, and points far from the rest side by side.</li><li><strong>B.</strong> A single average per group hides the spread, which is half of what the director asked about. The chooser lists this as the pattern to avoid for distributions.</li><li><strong>C.</strong> A line chart tracks a measure over time. Joining categories with a line implies a sequence of change that the question does not involve.</li><li><strong>D.</strong> A pie shows how one whole divides into parts. It would show how many visits fall in each level, not how long those visits wait.</li></ul><p><a href="ch11.html#choose-the-chart-from-the-question-and-the-data">Review in the chapter: Choose the chart from the question and the data</a></p></div></details></li>
+<li class="qz-static-item"><p>A finance team wants a donut chart showing each of the eight payers&#39; share of the 8,500 inpatient discharges in <code>DS4_inpatient_clean.csv</code>. The shares range from 24.3 percent down to 2.9 percent, and two payers hold 12.6 and 10.0 percent. What does the chapter recommend?</p>
+<ol type="A"><li>Use a sorted bar chart, from largest share to smallest</li><li>Keep the donut, since the total can be displayed in its center</li><li>Use a treemap, because area is easier to judge than angle</li><li>Keep the donut but add a 3-D tilt so the small slices stand out</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Readers judge position and length more accurately than angle. With eight parts, including several of similar size, a sorted bar chart lets readers rank the payers directly.</li><li><strong>B.</strong> Showing the total does not solve the problem. The donut still encodes shares as angles, and eight parts exceed the few, clearly different parts a pie or donut can carry.</li><li><strong>C.</strong> Area is judged less accurately than position or length, and the payer list has no nested categories, so a hierarchy chart adds nothing here.</li><li><strong>D.</strong> A 3-D tilt makes the nearer slices look larger than they are, which distorts the shares instead of clarifying them.</li></ul><p><a href="ch11.html#choose-the-chart-from-the-question-and-the-data">Review in the chapter: Choose the chart from the question and the data</a></p></div></details></li>
+<li class="qz-static-item"><p>For 2024 discharges in <code>DS4_inpatient_clean.csv</code>, the 30-day readmission rate is 8.4 percent for Surgery (58 of 688) and 12.5 percent for Behavioral Health (36 of 287). A draft bar chart starts its axis at 8 percent. What happens to the comparison?</p>
+<ol type="A"><li>Its bar looks over 10 times as long; the true ratio is about 1.5</li><li>Nothing important changes, because the bar labels still show the correct values</li><li>The chart becomes more accurate, because the difference is easier to see</li><li>The ratio stays the same, because both bars lose the same 8 points</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Above an 8 percent start, the visible lengths are about 0.4 and 4.5 points. Starting the axis at zero restores the true ratio of about 1.5 (12.5 / 8.4).</li><li><strong>B.</strong> Labels help, but a bar encodes its value as length. Readers compare lengths first, so a truncated axis misstates the ratio before anyone reads a label.</li><li><strong>C.</strong> The difference is easier to see only because it is exaggerated. The zero-baseline rule applies to bars precisely because length carries the value.</li><li><strong>D.</strong> Subtracting the same amount from both bars changes their ratio. Removing 8 points from 8.4 leaves very little, so the Surgery bar nearly disappears.</li></ul><p><a href="ch11.html#design-the-chart-for-accuracy-and-clarity">Review in the chapter: Design the chart for accuracy and clarity</a></p></div></details></li>
+<li class="qz-static-item"><p>A quality analyst drafts a chart of readmission rates for five service lines with the bars in alphabetical order, a legend in the corner, red and green as the only signal of status, and the title &quot;Readmissions by service line.&quot; Which changes follow the chapter&#39;s design principles? Select all that apply.</p>
+<ol type="A"><li>Sort the bars from highest rate to lowest</li><li>Place each value and name next to its bar instead of in a legend</li><li>Retitle the chart with the finding, such as &quot;Behavioral Health has the highest readmission rate&quot;</li><li>Keep red and green as the only status cue, since the legend explains them</li><li>Add shadows and a border so the chart stands out in the report</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A and B and C.</strong></p><ul><li><strong>A.</strong> Correct. Service lines have no natural order, so sorting by value shows the ranking that alphabetical order obscures.</li><li><strong>B.</strong> Correct. Direct labels spare the reader from looking back and forth between a legend and the chart.</li><li><strong>C.</strong> Correct. A title that states the finding tells a reader with limited time what to see.</li><li><strong>D.</strong> Color should never be the only carrier of meaning; readers with color vision deficiency may not distinguish red from green. Add a label or symbol as well.</li><li><strong>E.</strong> Shadows and borders are chartjunk: they carry no data and compete with the bars for attention.</li></ul><p><a href="ch11.html#design-the-chart-for-accuracy-and-clarity">Review in the chapter: Design the chart for accuracy and clarity</a></p></div></details></li>
+<li class="qz-static-item"><p>Clinic PC03 in <code>DS2_appointments_clean.csv</code> has these monthly no-show rates (percent) from January 2024 to December 2025: 18.8, 15.0, 21.8, 16.5, 14.8, 15.7, 16.7, 17.8, 18.7, 12.1, 15.3, 14.4, 21.1, 21.7, 16.9, 14.9, 16.1, 19.2, 11.6, 16.5, 15.6, 18.9, 18.0, 18.2. The median is 16.6 percent, no point falls on it, and the series makes 11 runs. Applying the chapter&#39;s rules, which signal appears?</p>
+<ol type="A"><li>A trend: May to September 2024 rise for five consecutive points</li><li>A shift: the longest run on one side of the median is six points</li><li>Too few runs: 11 runs is below the lower limit for 24 points</li><li>No signal: the five rising points stay inside the series&#39; range</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. The rates 14.8, 15.7, 16.7, 17.8, and 18.7 each go up, which meets the five-point trend rule. The chapter advises caution, since a trend that only just meets the rule is a weak signal.</li><li><strong>B.</strong> The longest run here is three points, for example October to December 2024 below the median. A shift needs six or more.</li><li><strong>C.</strong> For 24 useful observations, the limits are fewer than 8 or more than 18 runs. Eleven runs falls within them.</li><li><strong>D.</strong> The trend rule depends on consecutive direction, not on the range of values. Five consecutive increases meet the rule.</li></ul><p><a href="ch11.html#run-charts-reading-a-measure-over-time">Review in the chapter: Run charts: reading a measure over time</a></p></div></details></li>
+<li class="qz-static-item"><p>True or false: On a run chart of 24 monthly rates, the month with the highest rate counts as an astronomical point, because it lies farther from the median than any other month.</p>
+<ol type="A"><li>True</li><li>False</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> Every chart has a highest and a lowest point. Being the series maximum does not by itself make a point unusual.</li><li><strong>B.</strong> Correct. An astronomical point lies far outside the range of the other points, so that any reader would agree it is unusual. The highest month on an ordinary series does not meet that standard.</li></ul><p><a href="ch11.html#run-charts-reading-a-measure-over-time">Review in the chapter: Run charts: reading a measure over time</a></p></div></details></li>
+<li class="qz-static-item"><p>A pediatric clinic has just started a reminder-call project and has 12 months of no-show rates. The team wants an early read on whether anything is changing, with minimal arithmetic. Which tool fits, and why?</p>
+<ol type="A"><li>A run chart, which needs only time order and a median to read sustained patterns</li><li>A control chart, because its limits are required before any signal can be read</li><li>A run chart, because it proves the process is stable when no rule fires</li><li>A control chart, because it uses the median as its center line</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Teams often begin with a run chart early in an improvement effort and move to a control chart once the process is stable and data are plentiful.</li><li><strong>B.</strong> A run chart reads signals such as shifts and trends without calculated limits. Limits add a way to judge single unusual points.</li><li><strong>C.</strong> A run chart reports a nonrandom signal or random variation. Judging stability requires a control chart.</li><li><strong>D.</strong> A control chart usually centers on the mean, such as the overall rate. The median is the center line of a run chart.</li></ul><p><a href="ch11.html#run-chart-or-control-chart">Review in the chapter: Run chart or control chart?</a></p></div></details></li>
+<li class="qz-static-item"><p>In <code>PH1_places_county_wide.csv</code>, Fresno County, California, has a physical inactivity rate of 24.1 percent. It is higher than 46.8 percent of all 3,143 counties (median 24.4) and higher than 64.1 percent of the 448 West-region counties (median 22.6). Which reading follows the chapter&#39;s guidance?</p>
+<ol type="A"><li>Near the national middle, above the regional middle; state the peer group</li><li>It is below average, because it is under the national median</li><li>Only the regional comparison counts, because national peers are never comparable</li><li>The two percentile ranks conflict, so one of the calculations must contain an error</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Both comparisons are valid and answer different questions. The choice of peer group changes the conclusion, so state it.</li><li><strong>B.</strong> Nationally it sits just below the middle, but among the West-region counties it ranks above the middle. One comparison does not settle the reading.</li><li><strong>C.</strong> The national comparison answers a different question, how the county ranks in the country. Neither peer group is wrong.</li><li><strong>D.</strong> Different peer groups have different distributions, so the same value can rank differently. Here the West median is lower than the national median.</li></ul><p><a href="ch11.html#benchmarking-select-an-appropriate-comparison">Review in the chapter: Benchmarking: select an appropriate comparison</a></p></div></details></li>
+<li class="qz-static-item"><p>A hospital&#39;s 2024 30-day readmission rate is 9.9 percent (429 of 4,336 discharges in <code>DS4_inpatient_clean.csv</code>). A board member notes that a nearby surgical specialty hospital reports 8.0 percent. Within the hospital, Surgery discharges have a rate of 8.4 percent and Behavioral Health discharges 12.5 percent. What is the most appropriate response?</p>
+<ol type="A"><li>Compare the peer with the Surgery service line, after confirming the definition and period</li><li>Conclude that the specialty hospital provides better care, since its overall rate is lower</li><li>Set the hospital&#39;s target at 8.0 percent so that it matches the peer</li><li>Drop Behavioral Health from the hospital&#39;s rate so the two totals line up</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. The two hospitals differ in case mix. Matching on surgical patients gives a more comparable peer, and the definition and period checks still apply.</li><li><strong>B.</strong> The overall rates mix different kinds of patients. A gap between hospitals with different case mix reflects differences in the services, not necessarily in quality.</li><li><strong>C.</strong> A target set to match a noncomparable peer inherits that peer&#39;s case mix problem. The comparison itself needs to be made appropriate first.</li><li><strong>D.</strong> Removing one group to make a number look comparable alters the measure&#39;s definition. Matching on the patients both hospitals serve is the appropriate approach.</li></ul><p><a href="ch11.html#benchmarking-select-an-appropriate-comparison">Review in the chapter: Benchmarking: select an appropriate comparison</a></p></div></details></li>
+<li class="qz-static-item"><p>On a dashboard sheet, <code>B4</code> holds the latest monthly no-show rate and <code>B6</code> holds the target. You want <code>B4</code> to turn amber only when the latest rate is above target. In **New Rule &gt; Use a formula to determine which cells to format**, which formula should you enter?</p>
+<ol type="A"><li><code>=$B$4&gt;$B$6</code></li><li><code>=$B$6&gt;$B$4</code></li><li><code>=$B$4&lt;&gt;$B$6</code></li><li><code>=$B$4&gt;$B$4</code></li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. The rule applies the format when the formula is TRUE, which happens when the latest rate exceeds the target.</li><li><strong>B.</strong> This reverses the comparison, so the cell would turn amber when the rate is below target, the opposite of the intended alert.</li><li><strong>C.</strong> This is TRUE whenever the two values differ, so the cell would turn amber below target as well as above it.</li><li><strong>D.</strong> A value is never greater than itself, so this formula is always FALSE and the format would never appear.</li></ul><p><a href="ch11.html#dashboards-decision-focused-monitoring">Review in the chapter: Dashboards: decision-focused monitoring</a></p></div></details></li></ol>
+<script type="application/json" id="quizData">{"items":[{"id":"ch11-q01","type":"mc","objective":1,"stem":"An emergency department director asks whether door-to-provider minutes are spread differently across the five triage levels: are some levels both slower and more variable than others? Which default chart fits the question?","options":[{"html":"A box plot, with one box for each triage level","correct":true,"feedback":"Correct. The question asks about distribution across groups, and a box plot shows each group&#39;s median, spread, and points far from the rest side by side."},{"html":"A column chart of the mean minutes for each triage level","correct":false,"feedback":"A single average per group hides the spread, which is half of what the director asked about. The chooser lists this as the pattern to avoid for distributions."},{"html":"A line chart joining the five triage levels in order","correct":false,"feedback":"A line chart tracks a measure over time. Joining categories with a line implies a sequence of change that the question does not involve."},{"html":"A pie chart of the visits in each triage level","correct":false,"feedback":"A pie shows how one whole divides into parts. It would show how many visits fall in each level, not how long those visits wait."}],"sec":{"id":"choose-the-chart-from-the-question-and-the-data","label":"Choose the chart from the question and the data"}},{"id":"ch11-q02","type":"mc","objective":1,"stem":"A finance team wants a donut chart showing each of the eight payers&#39; share of the 8,500 inpatient discharges in \u003ccode>DS4_inpatient_clean.csv\u003c/code>. The shares range from 24.3 percent down to 2.9 percent, and two payers hold 12.6 and 10.0 percent. What does the chapter recommend?","options":[{"html":"Use a sorted bar chart, from largest share to smallest","correct":true,"feedback":"Correct. Readers judge position and length more accurately than angle. With eight parts, including several of similar size, a sorted bar chart lets readers rank the payers directly."},{"html":"Keep the donut, since the total can be displayed in its center","correct":false,"feedback":"Showing the total does not solve the problem. The donut still encodes shares as angles, and eight parts exceed the few, clearly different parts a pie or donut can carry."},{"html":"Use a treemap, because area is easier to judge than angle","correct":false,"feedback":"Area is judged less accurately than position or length, and the payer list has no nested categories, so a hierarchy chart adds nothing here."},{"html":"Keep the donut but add a 3-D tilt so the small slices stand out","correct":false,"feedback":"A 3-D tilt makes the nearer slices look larger than they are, which distorts the shares instead of clarifying them."}],"sec":{"id":"choose-the-chart-from-the-question-and-the-data","label":"Choose the chart from the question and the data"}},{"id":"ch11-q03","type":"mc","objective":2,"stem":"For 2024 discharges in \u003ccode>DS4_inpatient_clean.csv\u003c/code>, the 30-day readmission rate is 8.4 percent for Surgery (58 of 688) and 12.5 percent for Behavioral Health (36 of 287). A draft bar chart starts its axis at 8 percent. What happens to the comparison?","options":[{"html":"Its bar looks over 10 times as long; the true ratio is about 1.5","correct":true,"feedback":"Correct. Above an 8 percent start, the visible lengths are about 0.4 and 4.5 points. Starting the axis at zero restores the true ratio of about 1.5 (12.5 / 8.4)."},{"html":"Nothing important changes, because the bar labels still show the correct values","correct":false,"feedback":"Labels help, but a bar encodes its value as length. Readers compare lengths first, so a truncated axis misstates the ratio before anyone reads a label."},{"html":"The chart becomes more accurate, because the difference is easier to see","correct":false,"feedback":"The difference is easier to see only because it is exaggerated. The zero-baseline rule applies to bars precisely because length carries the value."},{"html":"The ratio stays the same, because both bars lose the same 8 points","correct":false,"feedback":"Subtracting the same amount from both bars changes their ratio. Removing 8 points from 8.4 leaves very little, so the Surgery bar nearly disappears."}],"sec":{"id":"design-the-chart-for-accuracy-and-clarity","label":"Design the chart for accuracy and clarity"}},{"id":"ch11-q04","type":"ms","objective":2,"stem":"A quality analyst drafts a chart of readmission rates for five service lines with the bars in alphabetical order, a legend in the corner, red and green as the only signal of status, and the title &quot;Readmissions by service line.&quot; Which changes follow the chapter&#39;s design principles? Select all that apply.","options":[{"html":"Sort the bars from highest rate to lowest","correct":true,"feedback":"Correct. Service lines have no natural order, so sorting by value shows the ranking that alphabetical order obscures."},{"html":"Place each value and name next to its bar instead of in a legend","correct":true,"feedback":"Correct. Direct labels spare the reader from looking back and forth between a legend and the chart."},{"html":"Retitle the chart with the finding, such as &quot;Behavioral Health has the highest readmission rate&quot;","correct":true,"feedback":"Correct. A title that states the finding tells a reader with limited time what to see."},{"html":"Keep red and green as the only status cue, since the legend explains them","correct":false,"feedback":"Color should never be the only carrier of meaning; readers with color vision deficiency may not distinguish red from green. Add a label or symbol as well."},{"html":"Add shadows and a border so the chart stands out in the report","correct":false,"feedback":"Shadows and borders are chartjunk: they carry no data and compete with the bars for attention."}],"sec":{"id":"design-the-chart-for-accuracy-and-clarity","label":"Design the chart for accuracy and clarity"}},{"id":"ch11-q05","type":"mc","objective":3,"stem":"Clinic PC03 in \u003ccode>DS2_appointments_clean.csv\u003c/code> has these monthly no-show rates (percent) from January 2024 to December 2025: 18.8, 15.0, 21.8, 16.5, 14.8, 15.7, 16.7, 17.8, 18.7, 12.1, 15.3, 14.4, 21.1, 21.7, 16.9, 14.9, 16.1, 19.2, 11.6, 16.5, 15.6, 18.9, 18.0, 18.2. The median is 16.6 percent, no point falls on it, and the series makes 11 runs. Applying the chapter&#39;s rules, which signal appears?","options":[{"html":"A trend: May to September 2024 rise for five consecutive points","correct":true,"feedback":"Correct. The rates 14.8, 15.7, 16.7, 17.8, and 18.7 each go up, which meets the five-point trend rule. The chapter advises caution, since a trend that only just meets the rule is a weak signal."},{"html":"A shift: the longest run on one side of the median is six points","correct":false,"feedback":"The longest run here is three points, for example October to December 2024 below the median. A shift needs six or more."},{"html":"Too few runs: 11 runs is below the lower limit for 24 points","correct":false,"feedback":"For 24 useful observations, the limits are fewer than 8 or more than 18 runs. Eleven runs falls within them."},{"html":"No signal: the five rising points stay inside the series&#39; range","correct":false,"feedback":"The trend rule depends on consecutive direction, not on the range of values. Five consecutive increases meet the rule."}],"sec":{"id":"run-charts-reading-a-measure-over-time","label":"Run charts: reading a measure over time"}},{"id":"ch11-q06","type":"tf","objective":3,"stem":"True or false: On a run chart of 24 monthly rates, the month with the highest rate counts as an astronomical point, because it lies farther from the median than any other month.","options":[{"html":"True","correct":false,"feedback":"Every chart has a highest and a lowest point. Being the series maximum does not by itself make a point unusual."},{"html":"False","correct":true,"feedback":"Correct. An astronomical point lies far outside the range of the other points, so that any reader would agree it is unusual. The highest month on an ordinary series does not meet that standard."}],"sec":{"id":"run-charts-reading-a-measure-over-time","label":"Run charts: reading a measure over time"}},{"id":"ch11-q07","type":"mc","objective":4,"stem":"A pediatric clinic has just started a reminder-call project and has 12 months of no-show rates. The team wants an early read on whether anything is changing, with minimal arithmetic. Which tool fits, and why?","options":[{"html":"A run chart, which needs only time order and a median to read sustained patterns","correct":true,"feedback":"Correct. Teams often begin with a run chart early in an improvement effort and move to a control chart once the process is stable and data are plentiful."},{"html":"A control chart, because its limits are required before any signal can be read","correct":false,"feedback":"A run chart reads signals such as shifts and trends without calculated limits. Limits add a way to judge single unusual points."},{"html":"A run chart, because it proves the process is stable when no rule fires","correct":false,"feedback":"A run chart reports a nonrandom signal or random variation. Judging stability requires a control chart."},{"html":"A control chart, because it uses the median as its center line","correct":false,"feedback":"A control chart usually centers on the mean, such as the overall rate. The median is the center line of a run chart."}],"sec":{"id":"run-chart-or-control-chart","label":"Run chart or control chart?"}},{"id":"ch11-q08","type":"mc","objective":5,"stem":"In \u003ccode>PH1_places_county_wide.csv\u003c/code>, Fresno County, California, has a physical inactivity rate of 24.1 percent. It is higher than 46.8 percent of all 3,143 counties (median 24.4) and higher than 64.1 percent of the 448 West-region counties (median 22.6). Which reading follows the chapter&#39;s guidance?","options":[{"html":"Near the national middle, above the regional middle; state the peer group","correct":true,"feedback":"Correct. Both comparisons are valid and answer different questions. The choice of peer group changes the conclusion, so state it."},{"html":"It is below average, because it is under the national median","correct":false,"feedback":"Nationally it sits just below the middle, but among the West-region counties it ranks above the middle. One comparison does not settle the reading."},{"html":"Only the regional comparison counts, because national peers are never comparable","correct":false,"feedback":"The national comparison answers a different question, how the county ranks in the country. Neither peer group is wrong."},{"html":"The two percentile ranks conflict, so one of the calculations must contain an error","correct":false,"feedback":"Different peer groups have different distributions, so the same value can rank differently. Here the West median is lower than the national median."}],"sec":{"id":"benchmarking-select-an-appropriate-comparison","label":"Benchmarking: select an appropriate comparison"}},{"id":"ch11-q09","type":"mc","objective":5,"stem":"A hospital&#39;s 2024 30-day readmission rate is 9.9 percent (429 of 4,336 discharges in \u003ccode>DS4_inpatient_clean.csv\u003c/code>). A board member notes that a nearby surgical specialty hospital reports 8.0 percent. Within the hospital, Surgery discharges have a rate of 8.4 percent and Behavioral Health discharges 12.5 percent. What is the most appropriate response?","options":[{"html":"Compare the peer with the Surgery service line, after confirming the definition and period","correct":true,"feedback":"Correct. The two hospitals differ in case mix. Matching on surgical patients gives a more comparable peer, and the definition and period checks still apply."},{"html":"Conclude that the specialty hospital provides better care, since its overall rate is lower","correct":false,"feedback":"The overall rates mix different kinds of patients. A gap between hospitals with different case mix reflects differences in the services, not necessarily in quality."},{"html":"Set the hospital&#39;s target at 8.0 percent so that it matches the peer","correct":false,"feedback":"A target set to match a noncomparable peer inherits that peer&#39;s case mix problem. The comparison itself needs to be made appropriate first."},{"html":"Drop Behavioral Health from the hospital&#39;s rate so the two totals line up","correct":false,"feedback":"Removing one group to make a number look comparable alters the measure&#39;s definition. Matching on the patients both hospitals serve is the appropriate approach."}],"sec":{"id":"benchmarking-select-an-appropriate-comparison","label":"Benchmarking: select an appropriate comparison"}},{"id":"ch11-q10","type":"mc","objective":6,"stem":"On a dashboard sheet, \u003ccode>B4\u003c/code> holds the latest monthly no-show rate and \u003ccode>B6\u003c/code> holds the target. You want \u003ccode>B4\u003c/code> to turn amber only when the latest rate is above target. In **New Rule &gt; Use a formula to determine which cells to format**, which formula should you enter?","options":[{"html":"\u003ccode>=$B$4&gt;$B$6\u003c/code>","correct":true,"feedback":"Correct. The rule applies the format when the formula is TRUE, which happens when the latest rate exceeds the target."},{"html":"\u003ccode>=$B$6&gt;$B$4\u003c/code>","correct":false,"feedback":"This reverses the comparison, so the cell would turn amber when the rate is below target, the opposite of the intended alert."},{"html":"\u003ccode>=$B$4&lt;&gt;$B$6\u003c/code>","correct":false,"feedback":"This is TRUE whenever the two values differ, so the cell would turn amber below target as well as above it."},{"html":"\u003ccode>=$B$4&gt;$B$4\u003c/code>","correct":false,"feedback":"A value is never greater than itself, so this formula is always FALSE and the format would never appear."}],"sec":{"id":"dashboards-decision-focused-monitoring","label":"Dashboards: decision-focused monitoring"}}],"objectives":["Choose a chart that matches the question and the type of data, extending the Chapter 6 chart chooser to composition, relationship, and hierarchy.","Apply design choices that make a chart accurate and quick to interpret: a zero baseline for bars, sorted order, direct labels, purposeful color, and a title that states the finding.","Build a run chart with a median center line and apply the shift, trend, and runs rules to separate a signal from ordinary variation.","Distinguish a run chart from a control chart and say when each one is the appropriate tool.","Choose a comparable benchmark, such as past performance, a target, or a matched peer group, and judge where a value sits against it.","Design and build an interactive Excel dashboard with a key performance indicator (KPI) card, a run chart, a sparkline, a breakdown chart, and a slicer."],"chapterUrl":"ch11.html"}</script>
+</section>
+<section id="objectives" class="study-panel printable" role="tabpanel" aria-labelledby="tab-objectives">
+<h2>Can you do this?</h2>
+<p class="study-hint">For each objective, decide whether you could do it now without the chapter open. For any you mark Not yet, follow its link back to the chapter.</p>
+<ol class="study-objectives" id="studyObjectives"><li data-id="o1-b2csn7"><span class="obj-text">Choose a chart that matches the question and the type of data,
+extending the Chapter 6 chart chooser to composition, relationship, and
+hierarchy.<a class="obj-link" href="ch11.html#choose-the-chart-from-the-question-and-the-data">Review in the chapter: Choose the chart from the question and the data</a></span></li><li data-id="o2-1a86xpu"><span class="obj-text">Apply design choices that make a chart accurate and quick to
+interpret: a zero baseline for bars, sorted order, direct labels,
+purposeful color, and a title that states the finding.<a class="obj-link" href="ch11.html#design-the-chart-for-accuracy-and-clarity">Review in the chapter: Design the chart for accuracy and clarity</a></span></li><li data-id="o3-4rq4ky"><span class="obj-text">Build a run chart with a median center line and apply the shift,
+trend, and runs rules to separate a signal from ordinary variation.<a class="obj-link" href="ch11.html#run-charts-reading-a-measure-over-time">Review in the chapter: Run charts: reading a measure over time</a></span></li><li data-id="o4-12139x"><span class="obj-text">Distinguish a run chart from a control chart and say when each one
+is the appropriate tool.<a class="obj-link" href="ch11.html#run-chart-or-control-chart">Review in the chapter: Run chart or control chart?</a></span></li><li data-id="o5-15k6e2a"><span class="obj-text">Choose a comparable benchmark, such as past performance, a target,
+or a matched peer group, and judge where a value sits against it.<a class="obj-link" href="ch11.html#benchmarking-select-an-appropriate-comparison">Review in the chapter: Benchmarking: select an appropriate comparison</a></span></li><li data-id="o6-2ivima"><span class="obj-text">Design and build an interactive Excel dashboard with a key
+performance indicator (KPI) card, a run chart, a sparkline, a breakdown
+chart, and a slicer.<a class="obj-link" href="ch11.html#dashboards-decision-focused-monitoring">Review in the chapter: Dashboards: decision-focused monitoring</a></span></li></ol>
+<p class="study-summary" id="objSummary" aria-live="polite"></p>
+</section>
+<section id="big-ideas" class="study-panel printable" role="tabpanel" aria-labelledby="tab-big-ideas">
+<h2>Big ideas</h2>
+<p class="study-hint">Before you read each point, try to state the chapter's main ideas from memory.</p>
+<ul class="study-recap"><li>Choose a chart from the question and the type of data: bars to
+compare, lines for time, histograms and box plots for distributions,
+100% stacked bars for composition, scatterplots for relationships, and
+treemaps for hierarchies.</li><li>Readers judge position and length more accurately than angle and
+area, so start bars at zero, sort by value, label directly, use color
+with a purpose, and write a title that states the finding.</li><li>A run chart plots a measure in time order around its median; a
+shift, trend, unusual number of runs, or astronomical point is a signal
+worth investigating, not proof of a cause.</li><li>A benchmark gives a number meaning, and the choice of peer group can
+change the conclusion, so state which comparison you use and why.</li><li>A dashboard is a few decision-linked views on one screen, each KPI
+with a definition, a benchmark, and a rule for when to act.</li></ul>
+</section>
+<section id="term-list" class="study-panel printable study-terms-section" role="tabpanel" aria-labelledby="tab-term-list">
+<h2><span class="t-all">All key terms</span><span class="t-core">Core key terms</span></h2>
+<p class="study-hint">Terms marked Core are the ones to learn first. Each link opens the section of the chapter that teaches the term.</p>
+<div class="table-wrap"><table class="study-terms"><thead><tr><th scope="col">Term</th><th scope="col">Definition</th><th scope="col">Taught in</th></tr></thead><tbody><tr><td class="st-term"><strong>Data visualization</strong></td><td>The practice of encoding data as visual marks, such as lengths,
+positions, and colors, so a reader can identify patterns that may be
+less apparent in a table.</td><td class="st-src"><a href="ch11.html#choose-the-chart-from-the-question-and-the-data">Choose the chart from the question and the data</a></td></tr><tr><td class="st-term"><strong>Donut chart</strong></td><td>A pie chart with its center removed, often to display the total; like a
+pie, it encodes shares as angles.</td><td class="st-src"><a href="ch11.html#choose-the-chart-from-the-question-and-the-data">Choose the chart from the question and the data</a></td></tr><tr><td class="st-term"><strong>100% stacked bar chart</strong></td><td>A bar chart in which each bar is divided into segments that sum to 100
+percent, showing how a whole splits into parts across groups.</td><td class="st-src"><a href="ch11.html#choose-the-chart-from-the-question-and-the-data">Choose the chart from the question and the data</a></td></tr><tr><td class="st-term"><strong>Treemap</strong></td><td>A chart that draws each category as a rectangle with area proportional
+to its value, often nested to show hierarchy.</td><td class="st-src"><a href="ch11.html#choose-the-chart-from-the-question-and-the-data">Choose the chart from the question and the data</a></td></tr><tr><td class="st-term"><strong>Sunburst chart</strong></td><td>A chart of nested categories drawn as rings, with the top level in the
+inner ring and each segment split outward into its parts.</td><td class="st-src"><a href="ch11.html#choose-the-chart-from-the-question-and-the-data">Choose the chart from the question and the data</a></td></tr><tr><td class="st-term"><strong>Data-ink</strong></td><td>The ink in a chart that encodes data, as distinct from decoration.</td><td class="st-src"><a href="ch11.html#design-the-chart-for-accuracy-and-clarity">Design the chart for accuracy and clarity</a></td></tr><tr><td class="st-term"><strong>Chartjunk</strong></td><td>Decoration in a chart, such as heavy gridlines, shadows, and 3-D
+effects, that does not encode data and competes with it.</td><td class="st-src"><a href="ch11.html#design-the-chart-for-accuracy-and-clarity">Design the chart for accuracy and clarity</a></td></tr><tr class="is-core"><td class="st-term"><strong>Run</strong> <span class="core-badge">Core</span></td><td>A sequence of one or more consecutive points on the same side of the
+median on a run chart.</td><td class="st-src"><a href="ch11.html#run-charts-reading-a-measure-over-time">Run charts: reading a measure over time</a></td></tr><tr class="is-core"><td class="st-term"><strong>Run chart</strong> <span class="core-badge">Core</span></td><td>A chart of a measure in time order with the median as its center line
+and no calculated limits.</td><td class="st-src"><a href="ch11.html#run-charts-reading-a-measure-over-time">Run charts: reading a measure over time</a></td></tr><tr><td class="st-term"><strong>Useful observation</strong></td><td>A run-chart point that does not fall exactly on the median and therefore
+counts toward runs.</td><td class="st-src"><a href="ch11.html#run-charts-reading-a-measure-over-time">Run charts: reading a measure over time</a></td></tr><tr class="is-core"><td class="st-term"><strong>Signal</strong> <span class="core-badge">Core</span></td><td>A pattern in a measure over time that chance would rarely produce: on a
+run chart, a nonrandom pattern worth investigating; on a control chart,
+evidence of special-cause variation.</td><td class="st-src"><a href="ch11.html#run-charts-reading-a-measure-over-time">Run charts: reading a measure over time</a></td></tr><tr class="is-core"><td class="st-term"><strong>Shift</strong> <span class="core-badge">Core</span></td><td>A run-chart signal of six or more consecutive points all above or all
+below the median.</td><td class="st-src"><a href="ch11.html#run-charts-reading-a-measure-over-time">Run charts: reading a measure over time</a></td></tr><tr class="is-core"><td class="st-term"><strong>Trend</strong> <span class="core-badge">Core</span></td><td>A run-chart signal of five or more consecutive points all going up or
+all going down.</td><td class="st-src"><a href="ch11.html#run-charts-reading-a-measure-over-time">Run charts: reading a measure over time</a></td></tr><tr><td class="st-term"><strong>Astronomical point</strong></td><td>A run-chart point so different from the rest that any reader of the
+chart would agree it is unusual.</td><td class="st-src"><a href="ch11.html#run-charts-reading-a-measure-over-time">Run charts: reading a measure over time</a></td></tr><tr class="is-core"><td class="st-term"><strong>Control chart</strong> <span class="core-badge">Core</span></td><td>A time-ordered chart with a center line and calculated limits, usually
+three standard errors from the center, that mark the range of
+common-cause variation.</td><td class="st-src"><a href="ch11.html#run-chart-or-control-chart">Run chart or control chart?</a></td></tr><tr class="is-core"><td class="st-term"><strong>Benchmark</strong> <span class="core-badge">Core</span></td><td>A reference point, such as a baseline, a target, or a peer group, used
+to judge whether a value meets expectations or is changing.</td><td class="st-src"><a href="ch11.html#benchmarking-select-an-appropriate-comparison">Benchmarking: select an appropriate comparison</a></td></tr><tr><td class="st-term"><strong>Percentile rank</strong></td><td>The share of a comparison group whose values fall below a given value.</td><td class="st-src"><a href="ch11.html#benchmarking-select-an-appropriate-comparison">Benchmarking: select an appropriate comparison</a></td></tr><tr><td class="st-term"><strong>Case mix</strong></td><td>The kinds of patients and visits a unit serves, which shape its rates
+and limit comparisons with units that serve different patients.</td><td class="st-src"><a href="ch11.html#benchmarking-select-an-appropriate-comparison">Benchmarking: select an appropriate comparison</a></td></tr><tr class="is-core"><td class="st-term"><strong>Dashboard</strong> <span class="core-badge">Core</span></td><td>A single-screen visual display of the few measures needed to monitor
+progress toward one or more objectives.</td><td class="st-src"><a href="ch11.html#dashboards-decision-focused-monitoring">Dashboards: decision-focused monitoring</a></td></tr><tr class="is-core"><td class="st-term"><strong>Key performance indicator (KPI)</strong> <span class="core-badge">Core</span></td><td>A measure chosen because it tracks progress toward a goal.</td><td class="st-src"><a href="ch11.html#dashboards-decision-focused-monitoring">Dashboards: decision-focused monitoring</a></td></tr><tr><td class="st-term"><strong>KPI card</strong></td><td>A dashboard element that shows a KPI’s current value beside its
+benchmark and status.</td><td class="st-src"><a href="ch11.html#dashboards-decision-focused-monitoring">Dashboards: decision-focused monitoring</a></td></tr><tr><td class="st-term"><strong>Sparkline</strong></td><td>A small line chart drawn inside one worksheet cell to show a trend
+beside a number.</td><td class="st-src"><a href="ch11.html#dashboards-decision-focused-monitoring">Dashboards: decision-focused monitoring</a></td></tr><tr><td class="st-term"><strong>Funnel plot</strong></td><td>A chart of each unit’s rate against its volume, with control limits that
+narrow as volume grows, used to compare units of different sizes.</td><td class="st-src"><a href="ch11.html#practice-b-benchmark-a-county-against-two-peer-groups">Practice B: benchmark a county against two peer groups</a></td></tr></tbody></table></div>
+</section>
+    </article>
+    <div class="page-nav review-nav"><a class="pn prev" href="ch10-review.html"><span class="pn-dir">Previous review</span><span class="pn-title">Chapter 10 review</span></a><a class="pn pn-mid" href="ch11.html"><span class="pn-dir">Back to the chapter</span><span class="pn-title">Chapter 11: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring</span></a><a class="pn next" href="ch12-review.html"><span class="pn-dir">Next review</span><span class="pn-title">Chapter 12 review</span></a></div>
+  </main>
+  
+</div>
+<footer class="site-footer">
+  <div class="footer-links"><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">License</a><a href="https://github.com/Yar177/intro-to-HDA-site" rel="noopener" target="_blank">Source</a><a href="index.html#reuse">Cite &amp; reuse</a><a href="changelog.html">Changelog</a><a href="errata.html">Errata</a><a href="author.html">About the author</a><a href="glossary.html">Glossary</a><a href="study.html">Study tools</a><a href="data-dictionaries.html">Data dictionaries</a><a href="instructor.html">Instructor resources</a></div>
+  <div class="footer-badges"><a class="license-badge" href="https://creativecommons.org/licenses/by/4.0/" rel="license">Text: CC BY 4.0</a><span class="license-badge">Code: MIT</span><a class="license-badge doi-badge" href="https://doi.org/10.5281/zenodo.23327956" rel="noopener" target="_blank">DOI: 10.5281/zenodo.23327956</a></div>
+  <p>Introduction to Healthcare Data Analytics</p>
+    <p class="muted">First Edition</p>
+  <p class="muted">Copyright &copy; 2026 Dr. Hoshiar J Sher. Text licensed CC BY 4.0; code MIT.</p>
+</footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement;var n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script>
+<script src="assets/lightbox.js" defer></script>
+<script src="assets/sidebars.js" defer></script>
+<script src="assets/study.js" defer></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var el = document.getElementById('pagefind-search');
+  if (el && window.PagefindUI) { new PagefindUI({ element: el, showSubResults: true, showImages: false, excerptLength: 15 }); }
+  // Search toggle: bar hidden by default, expands on icon click.
+  var toggle = document.getElementById('searchToggle');
+  var wrap = toggle ? toggle.parentElement.querySelector('.search-wrap') : null;
+  var input = el ? el.querySelector('input.pagefind-ui__search-input') : null;
+  if (!toggle || !wrap || !input) return;
+  var nav = toggle.parentElement;
+  function setOpen(open) {
+    wrap.classList.toggle('open', open);
+    nav.classList.toggle('search-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close search' : 'Open search');
+    if (open) { input.focus(); }
+    else {
+      input.value = '';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.blur();
+    }
+  }
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setOpen(!wrap.classList.contains('open'));
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (wrap.classList.contains('open') && !input.value &&
+        !wrap.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.cite-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var t = btn.getAttribute('data-bibtex') || '';
+      var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy BibTeX'; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(done, done); }
+      else { done(); }
+    });
+  });
+  var bar = document.getElementById('readingProgressBar');
+  if (bar) {
+    var onScroll = function () {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    };
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+});
+</script>
+</body>
+</html>

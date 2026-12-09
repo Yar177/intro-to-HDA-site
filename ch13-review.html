@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 13 review — Introduction to Healthcare Data Analytics</title>
+<meta name="description" content="Chapter 13 review for Multiple Linear Regression and Holding Factors Constant: flashcards for 17 key terms, 4 practice problems with answers, and a…">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Hoshiar J Sher, EdD">
+<link rel="canonical" href="https://yar177.github.io/intro-to-HDA-site/ch13-review.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Introduction to Healthcare Data Analytics">
+<meta property="og:title" content="Chapter 13 review — Introduction to Healthcare Data Analytics">
+<meta property="og:description" content="Chapter 13 review for Multiple Linear Regression and Holding Factors Constant: flashcards for 17 key terms, 4 practice problems with answers, and a…">
+<meta property="og:url" content="https://yar177.github.io/intro-to-HDA-site/ch13-review.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/lightbox.css">
+<link rel="stylesheet" href="pagefind/pagefind-ui.css">
+<script src="pagefind/pagefind-ui.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1F4E79">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Chapter 13 review","description":"Chapter 13 review for Multiple Linear Regression and Holding Factors Constant: flashcards for 17 key terms, 4 practice problems with answers, and a…","url":"https://yar177.github.io/intro-to-HDA-site/ch13-review.html","isPartOf":{"@type":"Book","name":"Introduction to Healthcare Data Analytics","doi":"10.5281/zenodo.23327956"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MCZME7BHKK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MCZME7BHKK',{anonymize_ip:true});</script>
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('sidebarCollapsed')==='1'){document.documentElement.classList.add('sidebar-collapsed');}if(localStorage.getItem('tocCollapsed')==='1'){document.documentElement.classList.add('toc-collapsed');}}catch(e){}})();</script>
+</head>
+<body data-pagefind-ignore="all">
+<header class="site-header">
+  <a class="brand" href="index.html">Introduction to Healthcare Data Analytics</a>
+  <nav class="header-nav"><a class="hlink" href="index.html">Home</a><a class="hlink" href="datasets.html">Datasets</a><a class="hlink hlink-mode" href="ch13.html" title="Return to reading the book"><svg class="hlink-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>Read</a><button class="search-toggle" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="pagefind-search" title="Search">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+</button><div class="search-wrap"><div id="pagefind-search" role="search"></div></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+<svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+</button></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="siteSidebar" aria-label="Chapter reviews"><div class="sidebar-head"><span class="sidebar-head-text">Chapter reviews</span><button class="rail-toggle sidebar-toggle" id="sidebarToggle" type="button" aria-label="Collapse contents panel" aria-expanded="true" aria-controls="siteSidebar" title="Collapse contents panel"><span aria-hidden="true">&#8249;</span></button></div><div class="nav-list"><a class="nav-item" href="study.html" title="Study tools" aria-label="Study tools"><span class="nav-num">★</span><span class="nav-title">Study tools</span></a><a class="nav-item" href="final-guide.html" title="Final exam study guide" aria-label="Final exam study guide"><span class="nav-num">✓</span><span class="nav-title">Final exam study guide</span></a><a class="nav-item" href="ch01-review.html" title="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters" aria-label="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters"><span class="nav-num">1</span><span class="nav-title">What Healthcare Data Analytics Is and Why It Matters</span></a><a class="nav-item" href="ch02-review.html" title="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources" aria-label="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources"><span class="nav-num">2</span><span class="nav-title">Understanding Healthcare Systems, Stakeholders, and Data Sources</span></a><a class="nav-item" href="ch03-review.html" title="Chapter 3 review: Excel as the Analyst&#39;s Workbench" aria-label="Chapter 3 review: Excel as the Analyst&#39;s Workbench"><span class="nav-num">3</span><span class="nav-title">Excel as the Analyst&#39;s Workbench</span></a><a class="nav-item" href="ch04-review.html" title="Chapter 4 review: Working with Data: Structure, Measures, and Study Design" aria-label="Chapter 4 review: Working with Data: Structure, Measures, and Study Design"><span class="nav-num">4</span><span class="nav-title">Working with Data: Structure, Measures, and Study Design</span></a><a class="nav-item" href="ch05-review.html" title="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics" aria-label="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics"><span class="nav-num">5</span><span class="nav-title">Healthcare Coding, Terminology, Governance, Privacy, and Ethics</span></a><a class="nav-item" href="ch06-review.html" title="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts" aria-label="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts"><span class="nav-num">6</span><span class="nav-title">Excel Foundations: Formulas, Functions, References, and Charts</span></a><a class="nav-item" href="ch07-review.html" title="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow" aria-label="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow"><span class="nav-num">7</span><span class="nav-title">Importing Data and Building a Reusable Excel Workflow</span></a><a class="nav-item" href="ch08-review.html" title="Chapter 8 review: Cleaning, Transforming, and Validating Data" aria-label="Chapter 8 review: Cleaning, Transforming, and Validating Data"><span class="nav-num">8</span><span class="nav-title">Cleaning, Transforming, and Validating Data</span></a><a class="nav-item" href="ch09-review.html" title="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping" aria-label="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping"><span class="nav-num">9</span><span class="nav-title">Summarizing Data: Descriptive Statistics and Grouping</span></a><a class="nav-item" href="ch10-review.html" title="Chapter 10 review: Distributions, Variation, and Statistical Inference" aria-label="Chapter 10 review: Distributions, Variation, and Statistical Inference"><span class="nav-num">10</span><span class="nav-title">Distributions, Variation, and Statistical Inference</span></a><a class="nav-item" href="ch11-review.html" title="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring" aria-label="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring"><span class="nav-num">11</span><span class="nav-title">Data Visualization, Dashboards, Benchmarking, and Performance Monitoring</span></a><a class="nav-item" href="ch12-review.html" title="Chapter 12 review: Simple Linear Regression for Numerical Outcomes" aria-label="Chapter 12 review: Simple Linear Regression for Numerical Outcomes"><span class="nav-num">12</span><span class="nav-title">Simple Linear Regression for Numerical Outcomes</span></a><a class="nav-item active" href="ch13-review.html" title="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant" aria-label="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant" aria-current="page"><span class="nav-num">13</span><span class="nav-title">Multiple Linear Regression and Holding Factors Constant</span></a><a class="nav-item" href="ch14-review.html" title="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification" aria-label="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification"><span class="nav-num">14</span><span class="nav-title">Logistic Regression for Binary Outcomes and Risk Stratification</span></a><a class="nav-item" href="ch15-review.html" title="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication" aria-label="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication"><span class="nav-num">15</span><span class="nav-title">Applied Healthcare Analytics, Decision Support, and Capstone Communication</span></a></div><div class="sidebar-head"><span class="sidebar-head-text">Book</span></div><div class="nav-list"><a class="nav-item" href="ch13.html" title="Read the chapters" aria-label="Read the chapters"><span class="nav-num">↩</span><span class="nav-title">Read the chapters</span></a></div></nav>
+  <main class="content">
+    <p class="chapter-kicker">Chapter 13 · Review</p>
+    
+    <article class="prose study-page">
+      <h1>Chapter 13 review</h1>
+<p class="study-subtitle"><a href="ch13.html">Multiple Linear Regression and Holding Factors Constant</a></p>
+<p class="study-lede">Use this page after you read the chapter. Answer from memory first, then check. <a href="study.html#method">How to study with these pages</a></p>
+<div class="study-dash" id="studyDash" hidden>
+  <div class="sd-stats"><div class="sd-stat" data-stat="core"><span class="sd-num">&ndash;</span><span class="sd-label">Core terms known</span></div><div class="sd-stat" data-stat="practice"><span class="sd-num">&ndash;</span><span class="sd-label">Problems checked</span></div><div class="sd-stat" data-stat="quiz"><span class="sd-num">&ndash;</span><span class="sd-label">Best quiz score</span></div><div class="sd-stat" data-stat="objectives"><span class="sd-num">&ndash;</span><span class="sd-label">Objectives marked Got it</span></div></div>
+  <div class="sd-actions">
+    <button type="button" class="gr-btn gr-btn-primary" id="startCards">Start flashcards</button>
+    <details class="study-more"><summary class="gr-btn gr-btn-ghost">More</summary>
+      <div class="study-more-menu">
+        <button type="button" id="studyPrint">Print study sheet</button>
+        <label class="study-check"><input type="checkbox" id="studyPrintAll"> Print all 17 terms, not only the 8 Core terms</label>
+        <button type="button" id="studyReset">Reset progress for this chapter</button>
+      </div>
+    </details>
+  </div>
+  <p class="sd-note">Progress is stored only in this browser.</p>
+</div>
+<div class="study-tabs" role="tablist" aria-label="Review activities" hidden><button type="button" role="tab" id="tab-flashcards" aria-controls="flashcards" aria-selected="false" tabindex="-1">Flashcards</button><button type="button" role="tab" id="tab-practice" aria-controls="practice" aria-selected="false" tabindex="-1">Practice problems</button><button type="button" role="tab" id="tab-quiz" aria-controls="quiz" aria-selected="false" tabindex="-1">Quiz</button><button type="button" role="tab" id="tab-objectives" aria-controls="objectives" aria-selected="false" tabindex="-1">Objectives</button><button type="button" role="tab" id="tab-big-ideas" aria-controls="big-ideas" aria-selected="false" tabindex="-1">Big ideas</button><button type="button" role="tab" id="tab-term-list" aria-controls="term-list" aria-selected="false" tabindex="-1">Term list</button></div>
+<section id="flashcards" class="study-panel" role="tabpanel" aria-labelledby="tab-flashcards">
+<h2>Key-term flashcards</h2>
+<p class="study-hint">State the definition in your own words before you flip each card, then mark whether you knew it. Start with the 8 Core terms, the ones the chapter's objectives and recap rely on most, and then move to all 17.</p>
+<div class="fc-app" id="flashcards-app" data-chapter="ch13"></div>
+<noscript><p class="study-hint">The flashcards need JavaScript. The term list below works without it.</p></noscript>
+<script type="application/json" id="studyData">{"chapter":"ch13","chapterUrl":"ch13.html","cards":[{"id":"predictor","term":"Predictor","def":"Another name for an explanatory variable, the variable used to predict\nor explain the response.","mdef":"Another name for an explanatory variable, the variable used to predict\nor explain the response.","core":false,"sec":{"id":"from-one-explanatory-variable-to-several","label":"From one explanatory variable to several"}},{"id":"multiple-linear-regression","term":"Multiple linear regression","def":"A regression that predicts a numerical response from two or more\nexplanatory variables at once, with one coefficient for each.","mdef":"A regression that predicts a numerical response from two or more\nexplanatory variables at once, with one coefficient for each.","core":true,"sec":{"id":"from-one-explanatory-variable-to-several","label":"From one explanatory variable to several"}},{"id":"coefficient","term":"Coefficient","def":"In a regression, the number that multiplies an explanatory variable: the\nchange in the predicted response for a one-unit increase in that\nvariable, with the other explanatory variables held constant.","mdef":"In a regression, the number that multiplies an explanatory variable: the\nchange in the predicted response for a one-unit increase in that\nvariable, with the other explanatory variables held constant.","core":true,"sec":{"id":"from-one-explanatory-variable-to-several","label":"From one explanatory variable to several"}},{"id":"comorbidity","term":"Comorbidity","def":"A health condition a patient has in addition to the main reason for an\nadmission or visit.","mdef":"A health condition a patient has in addition to the main reason for an\nadmission or visit.","core":false,"sec":{"id":"from-one-explanatory-variable-to-several","label":"From one explanatory variable to several"}},{"id":"holding-the-other-variables-constant","term":"Holding the other variables constant","def":"The condition attached to every coefficient in a multiple regression:\nthe comparison is among observations alike on the other explanatory\nvariables in the model.","mdef":"The condition attached to every coefficient in a multiple regression:\nthe comparison is among observations alike on the other explanatory\nvariables in the model.","core":false,"sec":{"id":"reading-a-coefficient-holding-the-other-variables-constant","label":"Reading a coefficient: holding the other variables constant"}},{"id":"indicator-variable","term":"Indicator variable","def":"A column coded 1 when a condition or category is present and 0 when it\nis absent, so that a regression can use it; also called a dummy\nvariable.","mdef":"A column coded 1 when a condition or category is present and 0 when it\nis absent, so that a regression can use it; also called a dummy\nvariable.","core":true,"sec":{"id":"indicator-variables-for-yes-or-no-factors","label":"Indicator variables for yes-or-no factors"}},{"id":"reference-category","term":"Reference category","def":"The level of a category that has no indicator column of its own; each\nindicator’s coefficient compares its level with this one.","mdef":"The level of a category that has no indicator column of its own; each\nindicator’s coefficient compares its level with this one.","core":true,"sec":{"id":"categories-with-more-than-two-levels","label":"Categories with more than two levels"}},{"id":"indicator-variable-trap","term":"Indicator-variable trap","def":"The error of including an indicator for every level of a category, which\nrepeats information the other indicators hold; least squares cannot\nestimate a separate coefficient for every level, and Excel’s\n\u003ccode>LINEST\u003c/code> drops one column, reporting 0 for its coefficient\nand standard error.","mdef":"The error of including an indicator for every level of a category, which\nrepeats information the other indicators hold; least squares cannot\nestimate a separate coefficient for every level, and Excel’s\n\u003ccode>LINEST\u003c/code> drops one column, reporting 0 for its coefficient\nand standard error.","core":false,"sec":{"id":"categories-with-more-than-two-levels","label":"Categories with more than two levels"}},{"id":"adjustment","term":"Adjustment","def":"Including a variable in a regression so that the other coefficients are\nread with that variable held constant.","mdef":"Including a variable in a regression so that the other coefficients are\nread with that variable held constant.","core":true,"sec":{"id":"why-coefficients-change-confounding-and-adjustment","label":"Why coefficients change: confounding and adjustment"}},{"id":"spread-adjusted-standard-errors","term":"Spread-adjusted standard errors","def":"Standard errors calculated in a way that allows the residual spread to\ndiffer across observations; also called heteroskedasticity-consistent\nstandard errors.","mdef":"Standard errors calculated in a way that allows the residual spread to\ndiffer across observations; also called heteroskedasticity-consistent\nstandard errors.","core":false,"sec":{"id":"how-precise-is-each-coefficient","label":"How precise is each coefficient?"}},{"id":"patient-clustered-standard-errors","term":"Patient-clustered standard errors","def":"Standard errors that allow for similarity among repeated observations of\nthe same patient, such as several stays by one person.","mdef":"Standard errors that allow for similarity among repeated observations of\nthe same patient, such as several stays by one person.","core":false,"sec":{"id":"how-precise-is-each-coefficient","label":"How precise is each coefficient?"}},{"id":"adjusted-r-squared","term":"Adjusted R-squared","def":"A version of R-squared that applies a penalty for each explanatory\nvariable, so that it rises only when an added variable reduces the\nunexplained variation enough to offset the penalty.","mdef":"A version of R-squared that applies a penalty for each explanatory\nvariable, so that it rises only when an added variable reduces the\nunexplained variation enough to offset the penalty.","core":true,"sec":{"id":"does-adding-a-variable-help","label":"Does adding a variable help?"}},{"id":"overfitting","term":"Overfitting","def":"Fitting a model so closely to the chance features of one sample that it\npredicts new data less well than a simpler model would.","mdef":"Fitting a model so closely to the chance features of one sample that it\npredicts new data less well than a simpler model would.","core":false,"sec":{"id":"does-adding-a-variable-help","label":"Does adding a variable help?"}},{"id":"multicollinearity","term":"Multicollinearity","def":"Strong correlation among explanatory variables, which makes their\nindividual coefficients imprecise and unstable.","mdef":"Strong correlation among explanatory variables, which makes their\nindividual coefficients imprecise and unstable.","core":true,"sec":{"id":"does-adding-a-variable-help","label":"Does adding a variable help?"}},{"id":"linest","term":"LINEST","def":"An Excel function that fits a least-squares regression with one or more\nexplanatory variables and returns the coefficients, in reverse order of\nthe explanatory columns, with optional standard errors and R-squared.","mdef":"An Excel function that fits a least-squares regression with one or more\nexplanatory variables and returns the coefficients, in reverse order of\nthe explanatory columns, with optional standard errors and R-squared.","core":true,"sec":{"id":"fitting-the-model-in-excel-linest","label":"Fitting the model in Excel: LINEST"}},{"id":"variance-inflation-factor-vif","term":"Variance inflation factor (VIF)","def":"A measure of how much a coefficient’s variance is enlarged by that\nvariable’s correlation with the other explanatory variables, calculated\nas 1 ÷ (1 − R-squared) from regressing the variable on the others.","mdef":"A measure of how much a coefficient’s variance is enlarged by that\nvariable’s correlation with the other explanatory variables, calculated\nas 1 ÷ (1 − R-squared) from regressing the variable on the others.","core":false,"sec":{"id":"practice-b-when-an-added-variable-does-not-help","label":"Practice B: when an added variable does not help"}},{"id":"interaction","term":"Interaction","def":"A term, usually the product of two explanatory variables, that lets the\nassociation of one variable with the response change with the value of\nthe other.","mdef":"A term, usually the product of two explanatory variables, that lets the\nassociation of one variable with the response change with the value of\nthe other.","core":false,"sec":{"id":"practice-b-when-an-added-variable-does-not-help","label":"Practice B: when an added variable does not help"}}]}</script>
+</section>
+<section id="practice" class="study-panel" role="tabpanel" aria-labelledby="tab-practice">
+<h2>Practice problems</h2>
+<p class="study-hint">These are the chapter's Try It and Practice tasks. Work each one in Excel or on paper before you open the answer, then mark whether your result matched. The datasets are on the <a href="datasets.html">Datasets</a> page.</p>
+<div class="pp-list"><article class="pp-item" data-id="p-try-it-predictions-by-hand-tryit-1">
+<header class="pp-head"><h3>1. Try It: predictions by hand</h3><a class="pp-src" href="ch13.html#try-it-1">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Calculate predicted charges by hand from the rounded equation above,
+predicted charges = $5,804 + $2,035 × days + $5,067 × ICU + $3,637 ×
+surgery − $29 × comorbidities.</p>
+<ol type="1">
+<li>Calculate the predicted charges for a 3-day surgical stay without
+ICU care, with 2 comorbidities.</li>
+<li>Calculate the predicted charges for the same stay with ICU
+care.</li>
+<li>Subtract the first prediction from the second, and explain in one
+sentence why the difference does not depend on the length of the
+stay.</li>
+</ol>
+
+</div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> (1) $5,804 + $2,035 ×
+3 + $5,067 × 0 + $3,637 × 1 − $29 × 2 = $5,804 + $6,105 + $0 + $3,637 −
+$58 = $15,488. (2) With ICU care, $15,488 + $5,067 = $20,555. (3) The
+difference is $5,067, the ICU coefficient. The two stays have the same
+values for every other variable, so every other term is identical in
+both predictions and cancels when one is subtracted from the other; the
+length of stay therefore does not affect the difference.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-try-it-the-per-day-coefficient-in-stages-tryit-2">
+<header class="pp-head"><h3>2. Try It: the per-day coefficient in stages</h3><a class="pp-src" href="ch13.html#try-it-2">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Use the walkthrough workbook to watch the per-day coefficient change
+as variables enter the model one group at a time.</p>
+<ol type="1">
+<li>On the <code>Model</code> sheet, in <code>A35</code> type
+<code>Days coefficient, days and ICU only</code>.</li>
+<li>In <code>B35</code> enter
+<code>=INDEX(LINEST(Inpatient[total_charges_usd], Inpatient[[los]:[icu]]), 1, 2)</code>.
+Record the value.</li>
+<li>In <code>A36</code> type
+<code>ICU coefficient, days and ICU only</code>; in <code>B36</code>
+enter the same formula with <code>1, 1</code> in place of
+<code>1, 2</code>. Record the value.</li>
+<li>Explain why the length of stay coefficient sits in column 2 of this
+result and the ICU coefficient in column 1.</li>
+<li>Write two sentences that trace the per-day coefficient from $2,132
+(alone) to the value in <code>B35</code> to $2,035 (all four variables),
+and the ICU coefficient from $8,016 (alone) to the value in
+<code>B36</code> to $5,067.</li>
+</ol>
+
+</div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> (1–3)
+<code>B35</code> shows about <code>2072.41</code> and <code>B36</code>
+about <code>5237.09</code>. (4) <code>LINEST</code> lists coefficients
+in reverse order of the explanatory columns; with <code>los</code> first
+and <code>icu</code> second, the ICU coefficient comes first and the
+length of stay coefficient second. (5) The per-day coefficient falls
+from $2,132 alone, to $2,072 with ICU care held constant, to $2,035 with
+ICU care, surgery, and comorbidities held constant, so each added
+variable takes over a small part of the association previously credited
+to length of stay. The ICU coefficient falls from $8,016 alone, to
+$5,237 with length of stay held constant, to $5,067 with all four
+variables, because ICU stays are longer and more often surgical.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-practice-a">
+<header class="pp-head"><h3>3. Practice A: county diabetes, physical inactivity, and urban or rural setting</h3><a class="pp-src" href="ch13.html#practice-a-county-diabetes-physical-inactivity-and-urban-or-rural-setting">Open in the chapter</a></header>
+<div class="pp-task">
+<p>In Chapter 12’s Practice A, a line of the diagnosed diabetes rate on
+the obesity rate across counties had a slope of about
+<code>0.4523</code>. Here you add physical inactivity and the county’s
+urban or rural setting, a category with four levels: <strong>Urban
+core</strong>, <strong>Suburban</strong>, <strong>Small town</strong>,
+and <strong>Rural</strong>. Urban core serves as the reference
+category.</p><details class="pp-steps"><summary>Show the full task</summary><div class="caution">
+<p>County rates describe counties, not people. As Chapter 12 explained,
+reading a county-level association as a statement about individuals is
+the ecological fallacy. A coefficient here compares counties, holding
+the county’s other rates and setting constant. The urban or rural labels
+and the sizes of these coefficients are synthetic as well; they do not
+describe the real counties, and some labels differ from the counties’
+actual settings.</p>
+</div>
+<ol type="1">
+<li>Open <a class="ds-ref" href="datasets/PH1_places_county_wide.csv" download title="Download PH1_places_county_wide.csv"><code>datasets/PH1_places_county_wide.csv</code></a> and save a
+working copy named <code>ch13_counties</code>, as in the
+walkthrough.</li>
+<li>Click any cell inside the data, choose <strong>Insert &gt;
+Table</strong>, confirm <strong>My table has headers</strong>, and click
+<strong>OK</strong>.</li>
+<li>On the <strong>Table Design</strong> tab, set the <strong>Table
+Name</strong> to <code>Places</code>. The file has 3,143 counties in
+columns <code>A</code> to <code>S</code>.</li>
+<li>Click <code>T1</code>, type <code>obesity</code>, and press
+Enter.</li>
+<li>In <code>T2</code> enter <code>=[@[obesity_pct]]</code>.
+<code>T2</code> shows <code>33.6</code>, the rate for Cleburne County,
+Alabama.</li>
+<li>Click <code>U1</code>, type <code>inactivity</code>, and press
+Enter.</li>
+<li>In <code>U2</code> enter <code>=[@[physical_inactivity_pct]]</code>.
+<code>U2</code> shows <code>26.8</code>.</li>
+<li>Click <code>V1</code>, type <code>rural</code>, and press
+Enter.</li>
+<li>In <code>V2</code> enter
+<code>=IF([@[urban_rural_group]]="Rural", 1, 0)</code>.</li>
+<li>Click <code>W1</code>, type <code>small_town</code>, and press
+Enter.</li>
+<li>In <code>W2</code> enter
+<code>=IF([@[urban_rural_group]]="Small town", 1, 0)</code>.</li>
+<li>Click <code>X1</code>, type <code>suburban</code>, and press
+Enter.</li>
+<li>In <code>X2</code> enter
+<code>=IF([@[urban_rural_group]]="Suburban", 1, 0)</code>. Cleburne
+County is an urban core county, so <code>V2</code>, <code>W2</code>, and
+<code>X2</code> all show <code>0</code>.</li>
+<li>Add a worksheet named <code>Model</code>. In <code>A3</code> type
+<code>Counties</code>; in <code>B3</code> enter
+<code>=COUNT(Places[diagnosed_diabetes_pct])</code>. It shows
+<code>3143</code>.</li>
+<li>Type the labels <code>inactivity</code> in <code>D2</code>,
+<code>obesity</code> in <code>E2</code>, and <code>intercept</code> in
+<code>F2</code>.</li>
+<li>In <code>D3</code> enter
+<code>=LINEST(Places[diagnosed_diabetes_pct], Places[[obesity]:[inactivity]], TRUE, TRUE)</code>.
+The obesity coefficient in <code>E3</code> is about <code>0.3557</code>,
+the inactivity coefficient in <code>D3</code> about <code>0.1928</code>,
+and the R-squared in <code>D5</code> about <code>0.6394</code>.</li>
+<li>Type the labels <code>suburban</code> in <code>D10</code>,
+<code>small_town</code> in <code>E10</code>, <code>rural</code> in
+<code>F10</code>, <code>inactivity</code> in <code>G10</code>,
+<code>obesity</code> in <code>H10</code>, and <code>intercept</code> in
+<code>I10</code>.</li>
+<li>In <code>D11</code> enter
+<code>=LINEST(Places[diagnosed_diabetes_pct], Places[[obesity]:[suburban]], TRUE, TRUE)</code>.
+Check: suburban about <code>-0.8461</code>, small town about
+<code>-1.4716</code>, rural about <code>-2.5631</code>, inactivity about
+<code>0.2642</code>, obesity about <code>0.3699</code>, intercept about
+<code>-2.9245</code>, and R-squared in <code>D13</code> about
+<code>0.6959</code>.</li>
+<li>In <code>A15</code> type <code>Explanatory variables</code>; in
+<code>B15</code> type <code>5</code>.</li>
+<li>In <code>A16</code> type <code>Adjusted R-squared</code>; in
+<code>B16</code> enter <code>=1-(1-D13)*(B3-1)/(B3-B15-1)</code>. It
+shows about <code>0.6954</code>.</li>
+<li>In <code>A18</code> type <code>Rural lower 95%</code>; in
+<code>B18</code> enter <code>=F11-1.96*F12</code>. It shows about
+<code>-2.78</code>.</li>
+<li>In <code>A19</code> type <code>Rural upper 95%</code>; in
+<code>B19</code> enter <code>=F11+1.96*F12</code>. It shows about
+<code>-2.35</code>.</li>
+<li>Write three sentences: one that interprets the obesity coefficient
+in the final model, one that interprets the rural coefficient, and one
+that explains why the obesity coefficient changed from
+<code>0.4523</code> in Chapter 12 to <code>0.3557</code> when inactivity
+was added.</li>
+</ol></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> In the final model, a
+county with an obesity rate 1 percentage point higher has a predicted
+diagnosed diabetes rate about 0.37 points higher, holding physical
+inactivity and urban or rural setting constant. Rural counties have
+predicted diabetes rates about 2.56 points lower than urban core
+counties with the same obesity and inactivity rates; the 95 percent
+confidence interval, −2.78 to −2.35, excludes zero.</p>
+<p>The obesity coefficient fell from 0.4523 to 0.3557 when inactivity
+was added because counties with high obesity rates also tend to have
+high inactivity rates, and part of the association that the simple line
+credited to obesity is now credited to inactivity. Adding the setting
+indicators raised R-squared from 0.6394 to 0.6959, and adjusted
+R-squared rose as well, from 0.6392 to 0.6954, so the improvement
+exceeds the rise that any added variable produces. As the chapter notes,
+this does not show that the larger model would predict other counties
+better. These are synthetic county rates, and the associations describe
+counties, not individuals.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-practice-b">
+<header class="pp-head"><h3>4. Practice B: when an added variable does not help</h3><a class="pp-src" href="ch13.html#practice-b-when-an-added-variable-does-not-help">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Open <a class="ds-ref" href="datasets/DS9_wellness_screening.csv" download title="Download DS9_wellness_screening.csv"><code>datasets/DS9_wellness_screening.csv</code></a>, the file of
+100 adults that Chapter 12 introduced, save a working copy named
+<code>ch13_wellness</code>, and convert the data to a Table named
+<code>Wellness</code>. The response is systolic blood pressure
+(<code>systolic_bp</code>, column <code>J</code>), in millimeters of
+mercury (mmHg).</p><details class="pp-steps"><summary>Show the full task</summary><p>Add four calculated columns at the right edge of the Table, in this
+order. Their headers begin with <code>x_</code> so that they differ from
+the existing headers:</p>
+<ul>
+<li><code>x_age</code> in <code>U</code>, with
+<code>=[@[age]]</code>;</li>
+<li><code>x_bmi</code> in <code>V</code>, with
+<code>=[@[bmi]]</code>;</li>
+<li><code>x_waist</code> in <code>W</code>, with
+<code>=[@[waist_cm]]</code>;</li>
+<li><code>x_birth_month</code> in <code>X</code>, with
+<code>=[@[birth_month]]</code>.</li>
+</ul>
+<p>Then, on a <code>Model</code> sheet, fit three models with
+<code>LINEST</code>, with <code>stats</code> set to <code>TRUE</code>,
+and calculate adjusted R-squared for each. Each block fills five rows,
+so leave at least six rows between blocks to avoid a
+<code>#SPILL!</code> error:</p>
+<ul>
+<li><strong>Model 1</strong>, age and BMI
+(<code>Wellness[[x_age]:[x_bmi]]</code>): R-squared about
+<code>0.2816</code>, adjusted R-squared about <code>0.2668</code>; BMI
+coefficient about <code>0.512</code> with a standard error of about
+<code>0.241</code>.</li>
+<li><strong>Model 2</strong>, age, BMI, and waist
+(<code>Wellness[[x_age]:[x_waist]]</code>): R-squared about
+<code>0.2825</code>, adjusted R-squared about <code>0.2601</code>; BMI
+coefficient about <code>0.725</code> with a standard error of about
+<code>0.652</code>, and waist coefficient about
+<code>-0.138</code>.</li>
+<li><strong>Model 3</strong>, age, BMI, waist, and birth month
+(<code>Wellness[[x_age]:[x_birth_month]]</code>): R-squared about
+<code>0.2826</code>, adjusted R-squared about <code>0.2524</code>.</li>
+</ul>
+<p>Then calculate the correlation between BMI and waist with
+<code>=CORREL(Wellness[x_bmi], Wellness[x_waist])</code>, which returns
+about <code>0.928</code>. Write a short paragraph that names the model
+you would report and explains your choice, using adjusted R-squared, the
+change in the BMI standard error, and the correlation.</p>
+<div class="goingdeeper">
+<p><strong>p-values and the Analysis ToolPak.</strong> On desktop Excel,
+<strong>Data &gt; Data Analysis &gt; Regression</strong> fits the same
+model when the <strong>Input X Range</strong> covers the adjacent
+explanatory columns (Microsoft, n.d.-e). Its output repeats the
+coefficients and standard errors from <code>LINEST</code>, reports
+adjusted R-squared directly, and adds a 95 percent confidence interval
+and a p-value for each coefficient. Each p-value applies Chapter 10’s
+reasoning to one coefficient. The test divides the coefficient by its
+standard error, and the p-value is the probability of a result at least
+that many standard errors from zero if the true coefficient were zero
+and the model’s assumptions held. Because those assumptions include even
+residual spread, the inpatient p-values share the limitation described
+for the intervals. For the four-variable inpatient model, the p-values
+for length of stay, ICU care, and surgery are below 0.001, and the
+p-value for comorbidities is 0.70, consistent with its interval
+including zero. A small p-value shows that an association is
+distinguishable from zero, not that it is large or causal.</p>
+<p><strong>Measuring multicollinearity.</strong> The <strong>variance
+inflation factor (VIF)</strong> measures how much a coefficient’s
+variance, the square of its standard error, is enlarged by the
+variable’s correlation with the other explanatory variables (Kim, 2019).
+It equals 1 ÷ (1 − R-squared), where this R-squared comes from
+regressing that explanatory variable on the others. In the wellness
+model with age, BMI, and waist, regressing BMI on age and waist gives an
+R-squared of 0.864, so BMI’s VIF is about 7.3. With age alone beside it,
+BMI’s VIF is about 1.0. Values above about 5 to 10 are commonly treated
+as a sign of serious multicollinearity.</p>
+<p><strong>Interactions.</strong> The model in Figure 2 assumes that ICU
+care adds the same amount at every length of stay, which is why its two
+lines are parallel. An <strong>interaction</strong> term, a calculated
+column that multiplies two explanatory variables, such as
+<code>=[@[los]]*[@[icu]]</code>, lets the gap change with length of stay
+(Gelman et al., 2020). Added to the four-variable model, its coefficient
+is about −$278 per day (conventional standard error $120), which would
+suggest the ICU gap narrows for longer stays.</p>
+<p>With spread-adjusted standard errors, however, the interval runs from
+about −$666 to $111 and includes zero, so the data do not establish that
+the gap changes. The ICU coefficient itself becomes about $6,885 in that
+model, now the gap at a stay of 0 days, which shows why coefficients in
+a model with interactions are harder to read on their own. Interactions
+are best added when the question calls for them.</p>
+</div>
+<div class="realworld">
+<p>The following is an illustrative scenario that uses the Riverbend
+teaching data; it does not describe a specific organization. A quality
+committee receives a report showing that stays on the surgical service
+average about $5,884 more in charges than stays on the medicine service,
+and a member proposes reviewing the surgical service’s billing
+practices. The analyst fits a multiple regression with length of stay,
+ICU care, and the service lines as indicator variables, with Medicine as
+the reference category. Holding length of stay and ICU care constant,
+the surgical service’s coefficient is about $3,724, so about $2,160 of
+the difference is associated with longer stays and more ICU care. The
+analyst reports both figures and adds a limit: “The remaining difference
+compares stays alike in length and ICU care, but it is not evidence
+about billing practices. Differences in the procedures performed may
+contribute, but this model does not measure them.” The committee refers
+the question to the service’s clinical and financial leaders, with the
+procedures that account for the largest charges as the starting
+point.</p>
+<p>The CFO’s question has a numerical answer, charges. Many healthcare
+questions have a yes-or-no answer instead, such as whether a patient is
+readmitted; Chapter 14 introduces the regression model for outcomes of
+that kind.</p>
+</div>
+<div class="recap">
+<ul>
+<li>A multiple linear regression predicts a response from several
+explanatory variables at once: predicted response = intercept + one
+coefficient × variable term for each variable, fitted by least
+squares.</li>
+<li>Each coefficient is the change in the predicted response for a
+one-unit increase in its variable, holding the other explanatory
+variables in the model constant; it compares observations that already
+differed, not the effect of changing one variable.</li>
+<li>Indicator variables code a yes-or-no factor as 1 or 0; a category
+with m levels needs m − 1 indicators, and each coefficient compares its
+level with the reference category.</li>
+<li>A coefficient changes when a related variable enters the model
+because adjustment separates overlapping associations; adjustment holds
+constant only what is measured and does not establish cause.</li>
+<li>Each coefficient has a standard error and a 95 percent confidence
+interval, coefficient ± 1.96 × standard error. R-squared never falls as
+variables are added, so adjusted R-squared, the number of observations
+per coefficient, and correlations among the explanatory variables guide
+whether a variable belongs.</li>
+</ul>
+</div>
+<div class="exercises">
+<ol type="1">
+<li>Using the rounded walkthrough equation, predicted charges = $5,804 +
+$2,035 × days + $5,067 × ICU + $3,637 × surgery − $29 × comorbidities,
+calculate the predicted charges for a 7-day stay that included ICU care
+and surgery, with 4 comorbidities. Then name each part of the equation
+you used: the intercept, the coefficients, and the indicator
+variables.</li>
+<li>Interpret the surgery coefficient, $3,637, in one sentence that
+includes the phrase “holding the other variables constant.” Then explain
+why the sentence does not say that performing surgery on a patient adds
+$3,637 to that patient’s charges.</li>
+<li>The inpatient file’s <code>service_line</code> column has five
+levels: Medicine, Surgery, Cardiology, Behavioral Health, and Obstetrics
+(OB). (a) With Medicine as the reference category, how many indicator
+columns does a model need, and what values would a medicine stay hold in
+them? (b) A model of charges on length of stay, ICU care, and the four
+service-line indicators gives a Cardiology coefficient of about −$51
+with a standard error of about $468. Interpret the coefficient, and
+state what its 95 percent confidence interval shows.</li>
+<li>Fitted alone, ICU care has a coefficient of $8,016; in the
+four-variable model, $5,067. Using Table 1, explain why the coefficient
+fell, and discuss whether surgery and length of stay each fit the
+definition of a confounding variable for this comparison. Then name one
+factor that the four-variable model does not hold constant and that
+could still affect the ICU coefficient.</li>
+<li>A manager reads the comorbidity coefficient, −$29, and concludes
+that patients with more comorbidities are slightly less expensive to
+treat. Using the coefficient’s 95 percent confidence interval from
+Table 2 and what the data record, write a two-sentence reply.</li>
+<li>A colleague fits the wellness file’s systolic blood pressure on
+seven explanatory variables and reports that R-squared rose from 0.282
+with age and BMI to 0.287 with all seven. Using Figure 7, explain why
+the rise in R-squared alone does not show that the larger model is
+preferable, compare the two models’ adjusted R-squared, and state which
+model you would report.</li>
+<li>In the walkthrough’s Part E, emergent admissions average about $167
+less than elective ones without adjustment, but have a coefficient of
+about $452 more with adjustment. Explain the change using the share of
+each admission type that included surgery, and explain why neither
+figure supports a firm conclusion about emergent admissions.</li>
+</ol>
+</div>
+<div class="answerkey">
+<p><strong>Try It (predictions by hand).</strong> (1) $5,804 + $2,035 ×
+3 + $5,067 × 0 + $3,637 × 1 − $29 × 2 = $5,804 + $6,105 + $0 + $3,637 −
+$58 = $15,488. (2) With ICU care, $15,488 + $5,067 = $20,555. (3) The
+difference is $5,067, the ICU coefficient. The two stays have the same
+values for every other variable, so every other term is identical in
+both predictions and cancels when one is subtracted from the other; the
+length of stay therefore does not affect the difference.</p>
+<p><strong>Try It (the per-day coefficient in stages).</strong> (1–3)
+<code>B35</code> shows about <code>2072.41</code> and <code>B36</code>
+about <code>5237.09</code>. (4) <code>LINEST</code> lists coefficients
+in reverse order of the explanatory columns; with <code>los</code> first
+and <code>icu</code> second, the ICU coefficient comes first and the
+length of stay coefficient second. (5) The per-day coefficient falls
+from $2,132 alone, to $2,072 with ICU care held constant, to $2,035 with
+ICU care, surgery, and comorbidities held constant, so each added
+variable takes over a small part of the association previously credited
+to length of stay. The ICU coefficient falls from $8,016 alone, to
+$5,237 with length of stay held constant, to $5,067 with all four
+variables, because ICU stays are longer and more often surgical.</p>
+<p><strong>Practice A interpretation.</strong> In the final model, a
+county with an obesity rate 1 percentage point higher has a predicted
+diagnosed diabetes rate about 0.37 points higher, holding physical
+inactivity and urban or rural setting constant. Rural counties have
+predicted diabetes rates about 2.56 points lower than urban core
+counties with the same obesity and inactivity rates; the 95 percent
+confidence interval, −2.78 to −2.35, excludes zero.</p>
+<p>The obesity coefficient fell from 0.4523 to 0.3557 when inactivity
+was added because counties with high obesity rates also tend to have
+high inactivity rates, and part of the association that the simple line
+credited to obesity is now credited to inactivity. Adding the setting
+indicators raised R-squared from 0.6394 to 0.6959, and adjusted
+R-squared rose as well, from 0.6392 to 0.6954, so the improvement
+exceeds the rise that any added variable produces. As the chapter notes,
+this does not show that the larger model would predict other counties
+better. These are synthetic county rates, and the associations describe
+counties, not individuals.</p>
+<p><strong>Practice B interpretation.</strong> Report Model 1, age and
+BMI. Adding waist raised R-squared by less than 0.001, lowered adjusted
+R-squared from 0.2668 to 0.2601, and nearly tripled the standard error
+of the BMI coefficient, from 0.241 to 0.652, while giving waist a
+negative coefficient. BMI and waist have a correlation of 0.928, so they
+carry nearly the same information, and the model cannot divide their
+shared association between them: multicollinearity. Adding birth month
+lowered adjusted R-squared again, to 0.2524, consistent with a variable
+that has no relationship with blood pressure. An added variable does not
+always reduce precision; its effect depends on how much variation it
+explains and how strongly it overlaps with the variables already in the
+model.</p>
+<p><strong>Exercises.</strong> Answers to the end-of-chapter exercises
+are provided to instructors in the instructor answer guide.</p>
+</div>
+<div class="furtherreading">
+<ul>
+<li>Agency for Healthcare Research and Quality. (2026).
+<em>Cost-to-charge ratio files.</em> Healthcare Cost and Utilization
+Project. <a href="https://hcup-us.ahrq.gov/db/ccr/costtocharge.jsp"
+class="uri">https://hcup-us.ahrq.gov/db/ccr/costtocharge.jsp</a></li>
+<li>Babyak, M. A. (2004). What you see may not be what you get: A brief,
+nontechnical introduction to overfitting in regression-type models.
+<em>Psychosomatic Medicine, 66</em>(3), 411–421. <a
+href="https://doi.org/10.1097/01.psy.0000127692.23278.a9"
+class="uri">https://doi.org/10.1097/01.psy.0000127692.23278.a9</a></li>
+<li>Bzovsky, S., Phillips, M. R., Guymer, R. H., Wykoff, C. C., Thabane,
+L., Bhandari, M., Chaudhary, V., &amp; R.E.T.I.N.A. Study Group. (2022).
+The clinician’s guide to interpreting a regression analysis. <em>Eye,
+36</em>(9), 1715–1717. <a
+href="https://doi.org/10.1038/s41433-022-01949-z"
+class="uri">https://doi.org/10.1038/s41433-022-01949-z</a></li>
+<li>Diez, D. M., Çetinkaya-Rundel, M., &amp; Barr, C. D. (2019).
+<em>OpenIntro statistics</em> (4th ed.). OpenIntro. <a
+href="https://www.openintro.org/book/os/"
+class="uri">https://www.openintro.org/book/os/</a></li>
+<li>Gelman, A., Hill, J., &amp; Vehtari, A. (2020). <em>Regression and
+other stories.</em> Cambridge University Press. <a
+href="https://doi.org/10.1017/9781139161879"
+class="uri">https://doi.org/10.1017/9781139161879</a></li>
+<li>Hernán, M. A. (2018). The C-word: Scientific euphemisms do not
+improve causal inference from observational data. <em>American Journal
+of Public Health, 108</em>(5), 616–619. <a
+href="https://doi.org/10.2105/AJPH.2018.304337"
+class="uri">https://doi.org/10.2105/AJPH.2018.304337</a></li>
+<li>James, G., Witten, D., Hastie, T., &amp; Tibshirani, R. (2021).
+<em>An introduction to statistical learning: With applications in R</em>
+(2nd ed.). Springer. <a href="https://doi.org/10.1007/978-1-0716-1418-1"
+class="uri">https://doi.org/10.1007/978-1-0716-1418-1</a></li>
+<li>Kim, J. H. (2019). Multicollinearity and misleading statistical
+results. <em>Korean Journal of Anesthesiology, 72</em>(6), 558–569. <a
+href="https://doi.org/10.4097/kja.19087"
+class="uri">https://doi.org/10.4097/kja.19087</a></li>
+<li>Microsoft. (n.d.-a). <em>Dynamic array formulas and spilled array
+behavior.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/excel/dynamic-array-formulas-and-spilled-array-behavior"
+class="uri">https://support.microsoft.com/en-us/excel/dynamic-array-formulas-and-spilled-array-behavior</a></li>
+<li>Microsoft. (n.d.-b). <em>INDEX function.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/excel/functions/index-function"
+class="uri">https://support.microsoft.com/en-us/excel/functions/index-function</a></li>
+<li>Microsoft. (n.d.-c). <em>LINEST function.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/excel/functions/linest-function"
+class="uri">https://support.microsoft.com/en-us/excel/functions/linest-function</a></li>
+<li>Microsoft. (n.d.-d). <em>Perform a regression analysis.</em>
+Microsoft Support. <a
+href="https://support.microsoft.com/en-us/excel/perform-a-regression-analysis"
+class="uri">https://support.microsoft.com/en-us/excel/perform-a-regression-analysis</a></li>
+<li>Microsoft. (n.d.-e). <em>Use the Analysis ToolPak to perform complex
+data analysis.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/excel/use-the-analysis-toolpak-to-perform-complex-data-analysis"
+class="uri">https://support.microsoft.com/en-us/excel/use-the-analysis-toolpak-to-perform-complex-data-analysis</a></li>
+<li>Riley, R. D., Ensor, J., Snell, K. I. E., Harrell, F. E., Jr.,
+Martin, G. P., Reitsma, J. B., Moons, K. G. M., Collins, G., &amp; van
+Smeden, M. (2020). Calculating the sample size required for developing a
+clinical prediction model. <em>BMJ, 368</em>, Article m441. <a
+href="https://doi.org/10.1136/bmj.m441"
+class="uri">https://doi.org/10.1136/bmj.m441</a></li>
+<li>Schneider, A., Hommel, G., &amp; Blettner, M. (2010). Linear
+regression analysis: Part 14 of a series on evaluation of scientific
+publications. <em>Deutsches Ärzteblatt International, 107</em>(44),
+776–782. <a href="https://doi.org/10.3238/arztebl.2010.0776"
+class="uri">https://doi.org/10.3238/arztebl.2010.0776</a></li>
+<li>Westreich, D., &amp; Greenland, S. (2013). The Table 2 fallacy:
+Presenting and interpreting confounder and modifier coefficients.
+<em>American Journal of Epidemiology, 177</em>(4), 292–298. <a
+href="https://doi.org/10.1093/aje/kws412"
+class="uri">https://doi.org/10.1093/aje/kws412</a></li>
+</ul>
+</div>
+<div class="glossarybox">
+<dl>
+<dt>Adjusted R-squared</dt>
+<dd>
+A version of R-squared that applies a penalty for each explanatory
+variable, so that it rises only when an added variable reduces the
+unexplained variation enough to offset the penalty.
+</dd>
+<dt>Adjustment</dt>
+<dd>
+Including a variable in a regression so that the other coefficients are
+read with that variable held constant.
+</dd>
+<dt>Coefficient</dt>
+<dd>
+In a regression, the number that multiplies an explanatory variable: the
+change in the predicted response for a one-unit increase in that
+variable, with the other explanatory variables held constant.
+</dd>
+<dt>Comorbidity</dt>
+<dd>
+A health condition a patient has in addition to the main reason for an
+admission or visit.
+</dd>
+<dt>Holding the other variables constant</dt>
+<dd>
+The condition attached to every coefficient in a multiple regression:
+the comparison is among observations alike on the other explanatory
+variables in the model.
+</dd>
+<dt>Indicator variable</dt>
+<dd>
+A column coded 1 when a condition or category is present and 0 when it
+is absent, so that a regression can use it; also called a dummy
+variable.
+</dd>
+<dt>Indicator-variable trap</dt>
+<dd>
+The error of including an indicator for every level of a category, which
+repeats information the other indicators hold; least squares cannot
+estimate a separate coefficient for every level, and Excel’s
+<code>LINEST</code> drops one column, reporting 0 for its coefficient
+and standard error.
+</dd>
+<dt>Interaction</dt>
+<dd>
+A term, usually the product of two explanatory variables, that lets the
+association of one variable with the response change with the value of
+the other.
+</dd>
+<dt>LINEST</dt>
+<dd>
+An Excel function that fits a least-squares regression with one or more
+explanatory variables and returns the coefficients, in reverse order of
+the explanatory columns, with optional standard errors and R-squared.
+</dd>
+<dt>Multicollinearity</dt>
+<dd>
+Strong correlation among explanatory variables, which makes their
+individual coefficients imprecise and unstable.
+</dd>
+<dt>Multiple linear regression</dt>
+<dd>
+A regression that predicts a numerical response from two or more
+explanatory variables at once, with one coefficient for each.
+</dd>
+<dt>Overfitting</dt>
+<dd>
+Fitting a model so closely to the chance features of one sample that it
+predicts new data less well than a simpler model would.
+</dd>
+<dt>Patient-clustered standard errors</dt>
+<dd>
+Standard errors that allow for similarity among repeated observations of
+the same patient, such as several stays by one person.
+</dd>
+<dt>Predictor</dt>
+<dd>
+Another name for an explanatory variable, the variable used to predict
+or explain the response.
+</dd>
+<dt>Reference category</dt>
+<dd>
+The level of a category that has no indicator column of its own; each
+indicator’s coefficient compares its level with this one.
+</dd>
+<dt>Spread-adjusted standard errors</dt>
+<dd>
+Standard errors calculated in a way that allows the residual spread to
+differ across observations; also called heteroskedasticity-consistent
+standard errors.
+</dd>
+<dt>Variance inflation factor (VIF)</dt>
+<dd>
+A measure of how much a coefficient’s variance is enlarged by that
+variable’s correlation with the other explanatory variables, calculated
+as 1 ÷ (1 − R-squared) from regressing the variable on the others.
+</dd>
+</dl>
+</div></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> Report Model 1, age and
+BMI. Adding waist raised R-squared by less than 0.001, lowered adjusted
+R-squared from 0.2668 to 0.2601, and nearly tripled the standard error
+of the BMI coefficient, from 0.241 to 0.652, while giving waist a
+negative coefficient. BMI and waist have a correlation of 0.928, so they
+carry nearly the same information, and the model cannot divide their
+shared association between them: multicollinearity. Adding birth month
+lowered adjusted R-squared again, to 0.2524, consistent with a variable
+that has no relationship with blood pressure. An added variable does not
+always reduce precision; its effect depends on how much variation it
+explains and how strongly it overlaps with the variables already in the
+model.</p></div></details>
+</article></div>
+</section>
+<section id="quiz" class="study-panel" role="tabpanel" aria-labelledby="tab-quiz">
+<h2>Practice quiz</h2>
+<p class="study-hint">10 questions that apply the chapter to new data. Choose an answer and check it to see why each option is right or wrong. Your best score is kept in this browser; the quiz is for practice and is not graded.</p>
+<div class="qz-app" id="quizApp"></div>
+<ol class="qz-static" id="quizStatic"><li class="qz-static-item"><p>A model of emergency department (ED) visits in <code>DS3_ed_throughput_clean.csv</code> gives: predicted length of stay (minutes) = 178.9 + 7.9 × lab tests + 23.5 × imaging + 471.5 × boarding, where imaging and boarding are 1 for yes and 0 for no. What is the predicted length of stay for a visit with 3 lab tests and imaging, without boarding?</p>
+<ol type="A"><li>178.9 + 7.9 × 3 + 23.5 × 1 = about 226 minutes</li><li>178.9 + 7.9 + 23.5 = about 210 minutes</li><li>178.9 + 7.9 × 3 + 23.5 + 471.5 = about 698 minutes</li><li>7.9 × 3 + 23.5 × 1 = about 47 minutes in total</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Each coefficient is multiplied by the visit&#39;s value and added to the intercept. The boarding term is 471.5 × 0, so it adds nothing.</li><li><strong>B.</strong> This adds the lab coefficient once instead of multiplying it by the 3 lab tests on the visit.</li><li><strong>C.</strong> The visit did not board, so the boarding indicator is 0 and its coefficient is multiplied by 0, not added.</li><li><strong>D.</strong> This leaves out the intercept, 178.9 minutes, which every prediction starts from.</li></ul><p><a href="ch13.html#from-one-explanatory-variable-to-several">Review in the chapter: From one explanatory variable to several</a></p></div></details></li>
+<li class="qz-static-item"><p>In the same ED model, the imaging coefficient is about 23.5 minutes. Which sentence interprets it in the way the chapter recommends?</p>
+<ol type="A"><li>Ordering imaging for a patient adds about 23.5 minutes to that patient&#39;s stay in the ED.</li><li>Visits with imaging average 23.5 minutes longer than visits without it, across all ED visits.</li><li>Among visits alike in lab count and boarding, imaging is associated with about 23.5 more minutes.</li><li>Each additional imaging study is associated with 23.5 more minutes, holding the other variables constant.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: C.</strong></p><ul><li><strong>A.</strong> This describes the effect of an action on one patient. The data compare visits that already differed, so the coefficient is an association, not a cause.</li><li><strong>B.</strong> That describes an unadjusted comparison of all visits. The coefficient compares visits that are alike on lab count and boarding.</li><li><strong>C.</strong> Correct. An indicator&#39;s coefficient is the difference in the predicted response between the two groups, holding the other variables constant, stated in minutes and without a causal claim.</li><li><strong>D.</strong> Imaging is a yes-or-no indicator, not a count of studies. Its coefficient compares visits with any imaging to visits without it.</li></ul><p><a href="ch13.html#reading-a-coefficient-holding-the-other-variables-constant">Review in the chapter: Reading a coefficient: holding the other variables constant</a></p></div></details></li>
+<li class="qz-static-item"><p>An analyst models the county high blood pressure rate in <code>PH1_places_county_wide.csv</code> after copying <code>obesity_pct</code> and <code>current_smoking_pct</code> into two adjacent columns named <code>obesity</code> and <code>smoking</code>, in that order, using <code>=LINEST(Places[high_blood_pressure_pct], Places[[obesity]:[smoking]], TRUE, TRUE)</code>. Row 1 of the result reads <code>0.1642</code>, <code>0.3814</code>, <code>16.6385</code>. Which interpretation is correct?</p>
+<ol type="A"><li>Holding obesity constant, each 1-point higher smoking rate goes with a 0.1642-point higher predicted rate.</li><li>Holding smoking constant, each 1-point higher obesity rate goes with a 0.1642-point higher predicted rate.</li><li>The intercept is 0.1642, and 16.6385 is the coefficient for the smoking rate in percentage points.</li><li>Holding obesity constant, each 1-point higher smoking rate goes with a 0.3814-point higher predicted rate.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. <code>LINEST</code> lists coefficients in reverse order of the columns, so the first value belongs to <code>smoking</code>, the last column, and the intercept comes last. Both rates are in percentage points.</li><li><strong>B.</strong> This reads row 1 in column order. <code>LINEST</code> reverses the order, so 0.1642 is the smoking coefficient and 0.3814 is the obesity coefficient.</li><li><strong>C.</strong> The intercept is the last value in row 1, not the first. A smoking coefficient of 16.6 points per point would also be implausibly large.</li><li><strong>D.</strong> 0.3814 sits in the second position, which belongs to the first column, <code>obesity</code>. The smoking coefficient is the first value, 0.1642.</li></ul><p><a href="ch13.html#fitting-the-model-in-excel-linest">Review in the chapter: Fitting the model in Excel: LINEST</a></p></div></details></li>
+<li class="qz-static-item"><p>The analyst adds the county&#39;s census region, which has four levels: Midwest, Northeast, South, and West. Midwest is the reference category. In the model with obesity, smoking, and the region indicators, the South coefficient is about −0.52 percentage points. What does this coefficient compare?</p>
+<ol type="A"><li>Southern counties with the average high blood pressure rate across all four regions</li><li>Southern counties with Midwestern counties that have the same obesity and smoking rates</li><li>Southern counties with all counties outside the South, adjusted for obesity and smoking</li><li>The change in predicted rate for each step from Midwest to Northeast to South to West</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> Each indicator&#39;s coefficient compares its level with the reference category, not with an overall average.</li><li><strong>B.</strong> Correct. The South coefficient is the difference in predicted rate from the Midwest, the reference category, holding obesity and smoking constant. Southern counties are predicted about 0.52 points lower.</li><li><strong>C.</strong> Because the Northeast and West have their own indicators, the comparison group is only the reference category, Midwest, not every other region combined.</li><li><strong>D.</strong> The regions are not coded as a 1-to-4 scale. Each level other than the reference has its own 0/1 column, so no ordering or equal spacing is assumed.</li></ul><p><a href="ch13.html#categories-with-more-than-two-levels">Review in the chapter: Categories with more than two levels</a></p></div></details></li>
+<li class="qz-static-item"><p>You set up the region indicators in an Excel Table for the county model, with Midwest as the reference category. Which statements about the coding are correct? Select all that apply.</p>
+<ol type="A"><li>The model needs three indicator columns: Northeast, South, and West.</li><li>A Midwestern county holds 0 in all three indicator columns.</li><li><code>=IF([@[region]]=&quot;West&quot;, 1, 0)</code> creates the West indicator in a calculated column.</li><li>Adding a fourth column for Midwest makes the model more complete.</li><li>Choosing South as the reference instead would change the predicted rates.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A and B and C.</strong></p><ul><li><strong>A.</strong> Correct. A category with m levels needs m − 1 indicators; four regions need three.</li><li><strong>B.</strong> Correct. The reference category is the group with 0 in every indicator, so it needs no column of its own.</li><li><strong>C.</strong> Correct. The <code>IF</code> formula returns 1 when the region is West and 0 otherwise. The text must match the spelling in the data.</li><li><strong>D.</strong> A Midwest column repeats what the other three already hold, the indicator-variable trap. <code>LINEST</code> would report 0 for the redundant coefficient.</li><li><strong>E.</strong> The reference category changes how the coefficients read, not the model&#39;s predictions.</li></ul><p><a href="ch13.html#indicator-variables-for-yes-or-no-factors">Review in the chapter: Indicator variables for yes-or-no factors</a></p></div></details></li>
+<li class="qz-static-item"><p>Across 3,143 counties, the obesity coefficient for the high blood pressure rate is 0.449 when obesity is the only explanatory variable and 0.381 once the smoking rate is added. The obesity and smoking rates have a correlation of 0.65. What best explains the change?</p>
+<ol type="A"><li>Adding smoking introduced an error, so the simple coefficient of 0.449 should be reported.</li><li>Smoking made the obesity coefficient less precise, so its true value is now unknown.</li><li>Counties with more obesity tend to smoke more, so part of the 0.449 belonged to smoking.</li><li>The adjusted 0.381 is the causal effect of obesity on a county&#39;s high blood pressure rate.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: C.</strong></p><ul><li><strong>A.</strong> A coefficient that changes when a variable enters is not an error. The two coefficients answer different questions.</li><li><strong>B.</strong> The change is about which comparison the coefficient makes, not mainly about precision. The obesity interval remains narrow, about 0.362 to 0.401.</li><li><strong>C.</strong> Correct. Smoking is related to both obesity and the response, so the simple coefficient absorbed part of its association. The adjusted coefficient compares counties with the same smoking rate.</li><li><strong>D.</strong> Adjustment holds constant only the variables in the model. It does not turn an association from observational data into a cause.</li></ul><p><a href="ch13.html#why-coefficients-change-confounding-and-adjustment">Review in the chapter: Why coefficients change: confounding and adjustment</a></p></div></details></li>
+<li class="qz-static-item"><p>In the ED model, the boarding coefficient is about 471.5 minutes, holding lab count and imaging constant. True or false: Because the model adjusts for lab count and imaging, this coefficient shows that ending boarding would shorten each boarded patient&#39;s ED stay by about 471.5 minutes.</p>
+<ol type="A"><li>True</li><li>False</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> Adjustment holds constant only what is measured and included. Boarded patients may differ in ways the model does not record, such as severity or bed availability, and the data compare visits that already differed.</li><li><strong>B.</strong> Correct. The coefficient is an adjusted association from observational data. It describes how boarded and other visits differ when alike on lab count and imaging, not what a change in practice would achieve.</li></ul><p><a href="ch13.html#why-coefficients-change-confounding-and-adjustment">Review in the chapter: Why coefficients change: confounding and adjustment</a></p></div></details></li>
+<li class="qz-static-item"><p>In the county model with region indicators, the West coefficient is −0.329 (standard error 0.150) and the Northeast coefficient is −0.256 (standard error 0.198). Using coefficient ± 1.96 × standard error, which conclusion is correct?</p>
+<ol type="A"><li>Both intervals exclude zero, because both coefficients are negative.</li><li>Neither interval excludes zero, because both coefficients are under 1 point.</li><li>Only the Northeast interval excludes zero, since it has the larger standard error.</li><li>West, about −0.62 to −0.04, excludes zero; Northeast, about −0.64 to 0.13, does not.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: D.</strong></p><ul><li><strong>A.</strong> A negative coefficient can still have an interval that crosses zero. The Northeast interval runs from about −0.64 to 0.13.</li><li><strong>B.</strong> The size of a coefficient alone does not decide this; it must be compared with its standard error. The West interval, about −0.62 to −0.04, lies below zero.</li><li><strong>C.</strong> A larger standard error makes an interval wider, so it is more likely to include zero. The Northeast interval, −0.64 to 0.13, includes it.</li><li><strong>D.</strong> Correct. −0.329 ± 1.96 × 0.150 and −0.256 ± 1.96 × 0.198 give these intervals. The Northeast data are consistent with a small difference in either direction from the Midwest.</li></ul><p><a href="ch13.html#how-precise-is-each-coefficient">Review in the chapter: How precise is each coefficient?</a></p></div></details></li>
+<li class="qz-static-item"><p>In <code>DS9_wellness_screening.csv</code> (100 adults), resting heart rate on weekly exercise hours alone gives R-squared 0.5241 and adjusted R-squared 0.5193. Adding sleep hours, screen time, and vitamin D (four variables in all) raises R-squared to 0.5307. What is the larger model&#39;s adjusted R-squared, and what does it suggest?</p>
+<ol type="A"><li>About 0.5307, the same as R-squared, so the three added variables improve the model</li><li>About 0.5109, lower than 0.5193, so the added variables do not offset their penalty</li><li>About 0.5252, higher than 0.5193, so the larger model fits better after the penalty</li><li>It cannot be found without refitting, because adjusted R-squared needs each coefficient</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> Adjusted R-squared applies a penalty for each variable, so it is lower than R-squared: 1 − (1 − 0.5307) × 99 ÷ 95.</li><li><strong>B.</strong> Correct. 1 − (1 − 0.5307) × (100 − 1) ÷ (100 − 4 − 1) = 0.5109. The small rise in R-squared is what any added variable produces, and adjusted R-squared falls.</li><li><strong>C.</strong> This does not follow from the formula. With n = 100 and k = 4, the penalty factor is 99 ÷ 95, which brings the value down to about 0.5109.</li><li><strong>D.</strong> Adjusted R-squared needs only R-squared, the number of observations, and the number of explanatory variables.</li></ul><p><a href="ch13.html#does-adding-a-variable-help">Review in the chapter: Does adding a variable help?</a></p></div></details></li>
+<li class="qz-static-item"><p>For 17,416 ED visits, lab count alone gives an adjusted R-squared of 0.037. Adding imaging and boarding raises it to 0.696, and the boarding interval is about 467 to 476 minutes. Which conclusion is best supported?</p>
+<ol type="A"><li>The rise shows the larger model will predict next year&#39;s visits about as well.</li><li>Imaging and boarding improve the fit by far more than the penalty for two variables.</li><li>The rise proves that boarding causes most of the variation in ED length of stay.</li><li>Lab count should be dropped, since its model&#39;s adjusted R-squared was only 0.037.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> A rise in adjusted R-squared is a useful signal, not a proof of performance on new data. That requires testing the model on visits not used to fit it.</li><li><strong>B.</strong> Correct. With 17,416 visits the penalty is tiny, and adjusted R-squared rises sharply, so the added variables account for much of the variation the lab model left unexplained.</li><li><strong>C.</strong> Adjusted R-squared measures fit. It says nothing about cause, which observational data and adjustment cannot establish.</li><li><strong>D.</strong> A low fit for one variable alone does not mean it lacks an association. Its coefficient is about 7.9 minutes per test with an interval well above zero in the larger model.</li></ul><p><a href="ch13.html#does-adding-a-variable-help">Review in the chapter: Does adding a variable help?</a></p></div></details></li></ol>
+<script type="application/json" id="quizData">{"items":[{"id":"ch13-q01","type":"mc","objective":1,"stem":"A model of emergency department (ED) visits in \u003ccode>DS3_ed_throughput_clean.csv\u003c/code> gives: predicted length of stay (minutes) = 178.9 + 7.9 × lab tests + 23.5 × imaging + 471.5 × boarding, where imaging and boarding are 1 for yes and 0 for no. What is the predicted length of stay for a visit with 3 lab tests and imaging, without boarding?","options":[{"html":"178.9 + 7.9 × 3 + 23.5 × 1 = about 226 minutes","correct":true,"feedback":"Correct. Each coefficient is multiplied by the visit&#39;s value and added to the intercept. The boarding term is 471.5 × 0, so it adds nothing."},{"html":"178.9 + 7.9 + 23.5 = about 210 minutes","correct":false,"feedback":"This adds the lab coefficient once instead of multiplying it by the 3 lab tests on the visit."},{"html":"178.9 + 7.9 × 3 + 23.5 + 471.5 = about 698 minutes","correct":false,"feedback":"The visit did not board, so the boarding indicator is 0 and its coefficient is multiplied by 0, not added."},{"html":"7.9 × 3 + 23.5 × 1 = about 47 minutes in total","correct":false,"feedback":"This leaves out the intercept, 178.9 minutes, which every prediction starts from."}],"sec":{"id":"from-one-explanatory-variable-to-several","label":"From one explanatory variable to several"}},{"id":"ch13-q02","type":"mc","objective":2,"stem":"In the same ED model, the imaging coefficient is about 23.5 minutes. Which sentence interprets it in the way the chapter recommends?","options":[{"html":"Ordering imaging for a patient adds about 23.5 minutes to that patient&#39;s stay in the ED.","correct":false,"feedback":"This describes the effect of an action on one patient. The data compare visits that already differed, so the coefficient is an association, not a cause."},{"html":"Visits with imaging average 23.5 minutes longer than visits without it, across all ED visits.","correct":false,"feedback":"That describes an unadjusted comparison of all visits. The coefficient compares visits that are alike on lab count and boarding."},{"html":"Among visits alike in lab count and boarding, imaging is associated with about 23.5 more minutes.","correct":true,"feedback":"Correct. An indicator&#39;s coefficient is the difference in the predicted response between the two groups, holding the other variables constant, stated in minutes and without a causal claim."},{"html":"Each additional imaging study is associated with 23.5 more minutes, holding the other variables constant.","correct":false,"feedback":"Imaging is a yes-or-no indicator, not a count of studies. Its coefficient compares visits with any imaging to visits without it."}],"sec":{"id":"reading-a-coefficient-holding-the-other-variables-constant","label":"Reading a coefficient: holding the other variables constant"}},{"id":"ch13-q03","type":"mc","objective":2,"stem":"An analyst models the county high blood pressure rate in \u003ccode>PH1_places_county_wide.csv\u003c/code> after copying \u003ccode>obesity_pct\u003c/code> and \u003ccode>current_smoking_pct\u003c/code> into two adjacent columns named \u003ccode>obesity\u003c/code> and \u003ccode>smoking\u003c/code>, in that order, using \u003ccode>=LINEST(Places[high_blood_pressure_pct], Places[[obesity]:[smoking]], TRUE, TRUE)\u003c/code>. Row 1 of the result reads \u003ccode>0.1642\u003c/code>, \u003ccode>0.3814\u003c/code>, \u003ccode>16.6385\u003c/code>. Which interpretation is correct?","options":[{"html":"Holding obesity constant, each 1-point higher smoking rate goes with a 0.1642-point higher predicted rate.","correct":true,"feedback":"Correct. \u003ccode>LINEST\u003c/code> lists coefficients in reverse order of the columns, so the first value belongs to \u003ccode>smoking\u003c/code>, the last column, and the intercept comes last. Both rates are in percentage points."},{"html":"Holding smoking constant, each 1-point higher obesity rate goes with a 0.1642-point higher predicted rate.","correct":false,"feedback":"This reads row 1 in column order. \u003ccode>LINEST\u003c/code> reverses the order, so 0.1642 is the smoking coefficient and 0.3814 is the obesity coefficient."},{"html":"The intercept is 0.1642, and 16.6385 is the coefficient for the smoking rate in percentage points.","correct":false,"feedback":"The intercept is the last value in row 1, not the first. A smoking coefficient of 16.6 points per point would also be implausibly large."},{"html":"Holding obesity constant, each 1-point higher smoking rate goes with a 0.3814-point higher predicted rate.","correct":false,"feedback":"0.3814 sits in the second position, which belongs to the first column, \u003ccode>obesity\u003c/code>. The smoking coefficient is the first value, 0.1642."}],"sec":{"id":"fitting-the-model-in-excel-linest","label":"Fitting the model in Excel: LINEST"}},{"id":"ch13-q04","type":"mc","objective":3,"stem":"The analyst adds the county&#39;s census region, which has four levels: Midwest, Northeast, South, and West. Midwest is the reference category. In the model with obesity, smoking, and the region indicators, the South coefficient is about −0.52 percentage points. What does this coefficient compare?","options":[{"html":"Southern counties with the average high blood pressure rate across all four regions","correct":false,"feedback":"Each indicator&#39;s coefficient compares its level with the reference category, not with an overall average."},{"html":"Southern counties with Midwestern counties that have the same obesity and smoking rates","correct":true,"feedback":"Correct. The South coefficient is the difference in predicted rate from the Midwest, the reference category, holding obesity and smoking constant. Southern counties are predicted about 0.52 points lower."},{"html":"Southern counties with all counties outside the South, adjusted for obesity and smoking","correct":false,"feedback":"Because the Northeast and West have their own indicators, the comparison group is only the reference category, Midwest, not every other region combined."},{"html":"The change in predicted rate for each step from Midwest to Northeast to South to West","correct":false,"feedback":"The regions are not coded as a 1-to-4 scale. Each level other than the reference has its own 0/1 column, so no ordering or equal spacing is assumed."}],"sec":{"id":"categories-with-more-than-two-levels","label":"Categories with more than two levels"}},{"id":"ch13-q05","type":"ms","objective":3,"stem":"You set up the region indicators in an Excel Table for the county model, with Midwest as the reference category. Which statements about the coding are correct? Select all that apply.","options":[{"html":"The model needs three indicator columns: Northeast, South, and West.","correct":true,"feedback":"Correct. A category with m levels needs m − 1 indicators; four regions need three."},{"html":"A Midwestern county holds 0 in all three indicator columns.","correct":true,"feedback":"Correct. The reference category is the group with 0 in every indicator, so it needs no column of its own."},{"html":"\u003ccode>=IF([@[region]]=&quot;West&quot;, 1, 0)\u003c/code> creates the West indicator in a calculated column.","correct":true,"feedback":"Correct. The \u003ccode>IF\u003c/code> formula returns 1 when the region is West and 0 otherwise. The text must match the spelling in the data."},{"html":"Adding a fourth column for Midwest makes the model more complete.","correct":false,"feedback":"A Midwest column repeats what the other three already hold, the indicator-variable trap. \u003ccode>LINEST\u003c/code> would report 0 for the redundant coefficient."},{"html":"Choosing South as the reference instead would change the predicted rates.","correct":false,"feedback":"The reference category changes how the coefficients read, not the model&#39;s predictions."}],"sec":{"id":"indicator-variables-for-yes-or-no-factors","label":"Indicator variables for yes-or-no factors"}},{"id":"ch13-q06","type":"mc","objective":4,"stem":"Across 3,143 counties, the obesity coefficient for the high blood pressure rate is 0.449 when obesity is the only explanatory variable and 0.381 once the smoking rate is added. The obesity and smoking rates have a correlation of 0.65. What best explains the change?","options":[{"html":"Adding smoking introduced an error, so the simple coefficient of 0.449 should be reported.","correct":false,"feedback":"A coefficient that changes when a variable enters is not an error. The two coefficients answer different questions."},{"html":"Smoking made the obesity coefficient less precise, so its true value is now unknown.","correct":false,"feedback":"The change is about which comparison the coefficient makes, not mainly about precision. The obesity interval remains narrow, about 0.362 to 0.401."},{"html":"Counties with more obesity tend to smoke more, so part of the 0.449 belonged to smoking.","correct":true,"feedback":"Correct. Smoking is related to both obesity and the response, so the simple coefficient absorbed part of its association. The adjusted coefficient compares counties with the same smoking rate."},{"html":"The adjusted 0.381 is the causal effect of obesity on a county&#39;s high blood pressure rate.","correct":false,"feedback":"Adjustment holds constant only the variables in the model. It does not turn an association from observational data into a cause."}],"sec":{"id":"why-coefficients-change-confounding-and-adjustment","label":"Why coefficients change: confounding and adjustment"}},{"id":"ch13-q07","type":"tf","objective":4,"stem":"In the ED model, the boarding coefficient is about 471.5 minutes, holding lab count and imaging constant. True or false: Because the model adjusts for lab count and imaging, this coefficient shows that ending boarding would shorten each boarded patient&#39;s ED stay by about 471.5 minutes.","options":[{"html":"True","correct":false,"feedback":"Adjustment holds constant only what is measured and included. Boarded patients may differ in ways the model does not record, such as severity or bed availability, and the data compare visits that already differed."},{"html":"False","correct":true,"feedback":"Correct. The coefficient is an adjusted association from observational data. It describes how boarded and other visits differ when alike on lab count and imaging, not what a change in practice would achieve."}],"sec":{"id":"why-coefficients-change-confounding-and-adjustment","label":"Why coefficients change: confounding and adjustment"}},{"id":"ch13-q08","type":"mc","objective":5,"stem":"In the county model with region indicators, the West coefficient is −0.329 (standard error 0.150) and the Northeast coefficient is −0.256 (standard error 0.198). Using coefficient ± 1.96 × standard error, which conclusion is correct?","options":[{"html":"Both intervals exclude zero, because both coefficients are negative.","correct":false,"feedback":"A negative coefficient can still have an interval that crosses zero. The Northeast interval runs from about −0.64 to 0.13."},{"html":"Neither interval excludes zero, because both coefficients are under 1 point.","correct":false,"feedback":"The size of a coefficient alone does not decide this; it must be compared with its standard error. The West interval, about −0.62 to −0.04, lies below zero."},{"html":"Only the Northeast interval excludes zero, since it has the larger standard error.","correct":false,"feedback":"A larger standard error makes an interval wider, so it is more likely to include zero. The Northeast interval, −0.64 to 0.13, includes it."},{"html":"West, about −0.62 to −0.04, excludes zero; Northeast, about −0.64 to 0.13, does not.","correct":true,"feedback":"Correct. −0.329 ± 1.96 × 0.150 and −0.256 ± 1.96 × 0.198 give these intervals. The Northeast data are consistent with a small difference in either direction from the Midwest."}],"sec":{"id":"how-precise-is-each-coefficient","label":"How precise is each coefficient?"}},{"id":"ch13-q09","type":"mc","objective":5,"stem":"In \u003ccode>DS9_wellness_screening.csv\u003c/code> (100 adults), resting heart rate on weekly exercise hours alone gives R-squared 0.5241 and adjusted R-squared 0.5193. Adding sleep hours, screen time, and vitamin D (four variables in all) raises R-squared to 0.5307. What is the larger model&#39;s adjusted R-squared, and what does it suggest?","options":[{"html":"About 0.5307, the same as R-squared, so the three added variables improve the model","correct":false,"feedback":"Adjusted R-squared applies a penalty for each variable, so it is lower than R-squared: 1 − (1 − 0.5307) × 99 ÷ 95."},{"html":"About 0.5109, lower than 0.5193, so the added variables do not offset their penalty","correct":true,"feedback":"Correct. 1 − (1 − 0.5307) × (100 − 1) ÷ (100 − 4 − 1) = 0.5109. The small rise in R-squared is what any added variable produces, and adjusted R-squared falls."},{"html":"About 0.5252, higher than 0.5193, so the larger model fits better after the penalty","correct":false,"feedback":"This does not follow from the formula. With n = 100 and k = 4, the penalty factor is 99 ÷ 95, which brings the value down to about 0.5109."},{"html":"It cannot be found without refitting, because adjusted R-squared needs each coefficient","correct":false,"feedback":"Adjusted R-squared needs only R-squared, the number of observations, and the number of explanatory variables."}],"sec":{"id":"does-adding-a-variable-help","label":"Does adding a variable help?"}},{"id":"ch13-q10","type":"mc","objective":5,"stem":"For 17,416 ED visits, lab count alone gives an adjusted R-squared of 0.037. Adding imaging and boarding raises it to 0.696, and the boarding interval is about 467 to 476 minutes. Which conclusion is best supported?","options":[{"html":"The rise shows the larger model will predict next year&#39;s visits about as well.","correct":false,"feedback":"A rise in adjusted R-squared is a useful signal, not a proof of performance on new data. That requires testing the model on visits not used to fit it."},{"html":"Imaging and boarding improve the fit by far more than the penalty for two variables.","correct":true,"feedback":"Correct. With 17,416 visits the penalty is tiny, and adjusted R-squared rises sharply, so the added variables account for much of the variation the lab model left unexplained."},{"html":"The rise proves that boarding causes most of the variation in ED length of stay.","correct":false,"feedback":"Adjusted R-squared measures fit. It says nothing about cause, which observational data and adjustment cannot establish."},{"html":"Lab count should be dropped, since its model&#39;s adjusted R-squared was only 0.037.","correct":false,"feedback":"A low fit for one variable alone does not mean it lacks an association. Its coefficient is about 7.9 minutes per test with an interval well above zero in the larger model."}],"sec":{"id":"does-adding-a-variable-help","label":"Does adding a variable help?"}}],"objectives":["Write a multiple linear regression equation and use it to calculate a predicted value.","Fit a multiple regression in Excel with the LINEST function and interpret each coefficient with the other explanatory variables held constant.","Represent yes-or-no and multi-level categories with indicator variables measured against a reference category.","Explain why a coefficient changes when another explanatory variable enters the model, and why adjustment does not establish cause.","Judge whether an added explanatory variable improves a model, using standard errors, 95 percent confidence intervals, and adjusted R-squared."],"chapterUrl":"ch13.html"}</script>
+</section>
+<section id="objectives" class="study-panel printable" role="tabpanel" aria-labelledby="tab-objectives">
+<h2>Can you do this?</h2>
+<p class="study-hint">For each objective, decide whether you could do it now without the chapter open. For any you mark Not yet, follow its link back to the chapter.</p>
+<ol class="study-objectives" id="studyObjectives"><li data-id="o1-1tllobx"><span class="obj-text">Write a multiple linear regression equation and use it to calculate
+a predicted value.</span></li><li data-id="o2-1xpygwk"><span class="obj-text">Fit a multiple regression in Excel with the <code>LINEST</code>
+function and interpret each coefficient with the other explanatory
+variables held constant.<a class="obj-link" href="ch13.html#fitting-the-model-in-excel-linest">Review in the chapter: Fitting the model in Excel: LINEST</a></span></li><li data-id="o3-1ufi256"><span class="obj-text">Represent yes-or-no and multi-level categories with indicator
+variables measured against a reference category.<a class="obj-link" href="ch13.html#indicator-variables-for-yes-or-no-factors">Review in the chapter: Indicator variables for yes-or-no factors</a></span></li><li data-id="o4-1bkz7ei"><span class="obj-text">Explain why a coefficient changes when another explanatory variable
+enters the model, and why adjustment does not establish cause.<a class="obj-link" href="ch13.html#from-one-explanatory-variable-to-several">Review in the chapter: From one explanatory variable to several</a></span></li><li data-id="o5-156zzqu"><span class="obj-text">Judge whether an added explanatory variable improves a model, using
+standard errors, 95 percent confidence intervals, and adjusted
+R-squared.<a class="obj-link" href="ch13.html#does-adding-a-variable-help">Review in the chapter: Does adding a variable help?</a></span></li></ol>
+<p class="study-summary" id="objSummary" aria-live="polite"></p>
+</section>
+<section id="big-ideas" class="study-panel printable" role="tabpanel" aria-labelledby="tab-big-ideas">
+<h2>Big ideas</h2>
+<p class="study-hint">Before you read each point, try to state the chapter's main ideas from memory.</p>
+<ul class="study-recap"><li>A multiple linear regression predicts a response from several
+explanatory variables at once: predicted response = intercept + one
+coefficient × variable term for each variable, fitted by least
+squares.</li><li>Each coefficient is the change in the predicted response for a
+one-unit increase in its variable, holding the other explanatory
+variables in the model constant; it compares observations that already
+differed, not the effect of changing one variable.</li><li>Indicator variables code a yes-or-no factor as 1 or 0; a category
+with m levels needs m − 1 indicators, and each coefficient compares its
+level with the reference category.</li><li>A coefficient changes when a related variable enters the model
+because adjustment separates overlapping associations; adjustment holds
+constant only what is measured and does not establish cause.</li><li>Each coefficient has a standard error and a 95 percent confidence
+interval, coefficient ± 1.96 × standard error. R-squared never falls as
+variables are added, so adjusted R-squared, the number of observations
+per coefficient, and correlations among the explanatory variables guide
+whether a variable belongs.</li></ul>
+</section>
+<section id="term-list" class="study-panel printable study-terms-section" role="tabpanel" aria-labelledby="tab-term-list">
+<h2><span class="t-all">All key terms</span><span class="t-core">Core key terms</span></h2>
+<p class="study-hint">Terms marked Core are the ones to learn first. Each link opens the section of the chapter that teaches the term.</p>
+<div class="table-wrap"><table class="study-terms"><thead><tr><th scope="col">Term</th><th scope="col">Definition</th><th scope="col">Taught in</th></tr></thead><tbody><tr><td class="st-term"><strong>Predictor</strong></td><td>Another name for an explanatory variable, the variable used to predict
+or explain the response.</td><td class="st-src"><a href="ch13.html#from-one-explanatory-variable-to-several">From one explanatory variable to several</a></td></tr><tr class="is-core"><td class="st-term"><strong>Multiple linear regression</strong> <span class="core-badge">Core</span></td><td>A regression that predicts a numerical response from two or more
+explanatory variables at once, with one coefficient for each.</td><td class="st-src"><a href="ch13.html#from-one-explanatory-variable-to-several">From one explanatory variable to several</a></td></tr><tr class="is-core"><td class="st-term"><strong>Coefficient</strong> <span class="core-badge">Core</span></td><td>In a regression, the number that multiplies an explanatory variable: the
+change in the predicted response for a one-unit increase in that
+variable, with the other explanatory variables held constant.</td><td class="st-src"><a href="ch13.html#from-one-explanatory-variable-to-several">From one explanatory variable to several</a></td></tr><tr><td class="st-term"><strong>Comorbidity</strong></td><td>A health condition a patient has in addition to the main reason for an
+admission or visit.</td><td class="st-src"><a href="ch13.html#from-one-explanatory-variable-to-several">From one explanatory variable to several</a></td></tr><tr><td class="st-term"><strong>Holding the other variables constant</strong></td><td>The condition attached to every coefficient in a multiple regression:
+the comparison is among observations alike on the other explanatory
+variables in the model.</td><td class="st-src"><a href="ch13.html#reading-a-coefficient-holding-the-other-variables-constant">Reading a coefficient: holding the other variables constant</a></td></tr><tr class="is-core"><td class="st-term"><strong>Indicator variable</strong> <span class="core-badge">Core</span></td><td>A column coded 1 when a condition or category is present and 0 when it
+is absent, so that a regression can use it; also called a dummy
+variable.</td><td class="st-src"><a href="ch13.html#indicator-variables-for-yes-or-no-factors">Indicator variables for yes-or-no factors</a></td></tr><tr class="is-core"><td class="st-term"><strong>Reference category</strong> <span class="core-badge">Core</span></td><td>The level of a category that has no indicator column of its own; each
+indicator’s coefficient compares its level with this one.</td><td class="st-src"><a href="ch13.html#categories-with-more-than-two-levels">Categories with more than two levels</a></td></tr><tr><td class="st-term"><strong>Indicator-variable trap</strong></td><td>The error of including an indicator for every level of a category, which
+repeats information the other indicators hold; least squares cannot
+estimate a separate coefficient for every level, and Excel’s
+<code>LINEST</code> drops one column, reporting 0 for its coefficient
+and standard error.</td><td class="st-src"><a href="ch13.html#categories-with-more-than-two-levels">Categories with more than two levels</a></td></tr><tr class="is-core"><td class="st-term"><strong>Adjustment</strong> <span class="core-badge">Core</span></td><td>Including a variable in a regression so that the other coefficients are
+read with that variable held constant.</td><td class="st-src"><a href="ch13.html#why-coefficients-change-confounding-and-adjustment">Why coefficients change: confounding and adjustment</a></td></tr><tr><td class="st-term"><strong>Spread-adjusted standard errors</strong></td><td>Standard errors calculated in a way that allows the residual spread to
+differ across observations; also called heteroskedasticity-consistent
+standard errors.</td><td class="st-src"><a href="ch13.html#how-precise-is-each-coefficient">How precise is each coefficient?</a></td></tr><tr><td class="st-term"><strong>Patient-clustered standard errors</strong></td><td>Standard errors that allow for similarity among repeated observations of
+the same patient, such as several stays by one person.</td><td class="st-src"><a href="ch13.html#how-precise-is-each-coefficient">How precise is each coefficient?</a></td></tr><tr class="is-core"><td class="st-term"><strong>Adjusted R-squared</strong> <span class="core-badge">Core</span></td><td>A version of R-squared that applies a penalty for each explanatory
+variable, so that it rises only when an added variable reduces the
+unexplained variation enough to offset the penalty.</td><td class="st-src"><a href="ch13.html#does-adding-a-variable-help">Does adding a variable help?</a></td></tr><tr><td class="st-term"><strong>Overfitting</strong></td><td>Fitting a model so closely to the chance features of one sample that it
+predicts new data less well than a simpler model would.</td><td class="st-src"><a href="ch13.html#does-adding-a-variable-help">Does adding a variable help?</a></td></tr><tr class="is-core"><td class="st-term"><strong>Multicollinearity</strong> <span class="core-badge">Core</span></td><td>Strong correlation among explanatory variables, which makes their
+individual coefficients imprecise and unstable.</td><td class="st-src"><a href="ch13.html#does-adding-a-variable-help">Does adding a variable help?</a></td></tr><tr class="is-core"><td class="st-term"><strong>LINEST</strong> <span class="core-badge">Core</span></td><td>An Excel function that fits a least-squares regression with one or more
+explanatory variables and returns the coefficients, in reverse order of
+the explanatory columns, with optional standard errors and R-squared.</td><td class="st-src"><a href="ch13.html#fitting-the-model-in-excel-linest">Fitting the model in Excel: LINEST</a></td></tr><tr><td class="st-term"><strong>Variance inflation factor (VIF)</strong></td><td>A measure of how much a coefficient’s variance is enlarged by that
+variable’s correlation with the other explanatory variables, calculated
+as 1 ÷ (1 − R-squared) from regressing the variable on the others.</td><td class="st-src"><a href="ch13.html#practice-b-when-an-added-variable-does-not-help">Practice B: when an added variable does not help</a></td></tr><tr><td class="st-term"><strong>Interaction</strong></td><td>A term, usually the product of two explanatory variables, that lets the
+association of one variable with the response change with the value of
+the other.</td><td class="st-src"><a href="ch13.html#practice-b-when-an-added-variable-does-not-help">Practice B: when an added variable does not help</a></td></tr></tbody></table></div>
+</section>
+    </article>
+    <div class="page-nav review-nav"><a class="pn prev" href="ch12-review.html"><span class="pn-dir">Previous review</span><span class="pn-title">Chapter 12 review</span></a><a class="pn pn-mid" href="ch13.html"><span class="pn-dir">Back to the chapter</span><span class="pn-title">Chapter 13: Multiple Linear Regression and Holding Factors Constant</span></a><a class="pn next" href="ch14-review.html"><span class="pn-dir">Next review</span><span class="pn-title">Chapter 14 review</span></a></div>
+  </main>
+  
+</div>
+<footer class="site-footer">
+  <div class="footer-links"><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">License</a><a href="https://github.com/Yar177/intro-to-HDA-site" rel="noopener" target="_blank">Source</a><a href="index.html#reuse">Cite &amp; reuse</a><a href="changelog.html">Changelog</a><a href="errata.html">Errata</a><a href="author.html">About the author</a><a href="glossary.html">Glossary</a><a href="study.html">Study tools</a><a href="data-dictionaries.html">Data dictionaries</a><a href="instructor.html">Instructor resources</a></div>
+  <div class="footer-badges"><a class="license-badge" href="https://creativecommons.org/licenses/by/4.0/" rel="license">Text: CC BY 4.0</a><span class="license-badge">Code: MIT</span><a class="license-badge doi-badge" href="https://doi.org/10.5281/zenodo.23327956" rel="noopener" target="_blank">DOI: 10.5281/zenodo.23327956</a></div>
+  <p>Introduction to Healthcare Data Analytics</p>
+    <p class="muted">First Edition</p>
+  <p class="muted">Copyright &copy; 2026 Dr. Hoshiar J Sher. Text licensed CC BY 4.0; code MIT.</p>
+</footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement;var n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script>
+<script src="assets/lightbox.js" defer></script>
+<script src="assets/sidebars.js" defer></script>
+<script src="assets/study.js" defer></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var el = document.getElementById('pagefind-search');
+  if (el && window.PagefindUI) { new PagefindUI({ element: el, showSubResults: true, showImages: false, excerptLength: 15 }); }
+  // Search toggle: bar hidden by default, expands on icon click.
+  var toggle = document.getElementById('searchToggle');
+  var wrap = toggle ? toggle.parentElement.querySelector('.search-wrap') : null;
+  var input = el ? el.querySelector('input.pagefind-ui__search-input') : null;
+  if (!toggle || !wrap || !input) return;
+  var nav = toggle.parentElement;
+  function setOpen(open) {
+    wrap.classList.toggle('open', open);
+    nav.classList.toggle('search-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close search' : 'Open search');
+    if (open) { input.focus(); }
+    else {
+      input.value = '';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.blur();
+    }
+  }
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setOpen(!wrap.classList.contains('open'));
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (wrap.classList.contains('open') && !input.value &&
+        !wrap.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.cite-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var t = btn.getAttribute('data-bibtex') || '';
+      var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy BibTeX'; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(done, done); }
+      else { done(); }
+    });
+  });
+  var bar = document.getElementById('readingProgressBar');
+  if (bar) {
+    var onScroll = function () {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    };
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+});
+</script>
+</body>
+</html>

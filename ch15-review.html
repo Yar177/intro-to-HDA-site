@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 15 review — Introduction to Healthcare Data Analytics</title>
+<meta name="description" content="Chapter 15 review for Applied Healthcare Analytics, Decision Support, and Capstone Communication: flashcards for 13 key terms, 2 practice problems with…">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Hoshiar J Sher, EdD">
+<link rel="canonical" href="https://yar177.github.io/intro-to-HDA-site/ch15-review.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Introduction to Healthcare Data Analytics">
+<meta property="og:title" content="Chapter 15 review — Introduction to Healthcare Data Analytics">
+<meta property="og:description" content="Chapter 15 review for Applied Healthcare Analytics, Decision Support, and Capstone Communication: flashcards for 13 key terms, 2 practice problems with…">
+<meta property="og:url" content="https://yar177.github.io/intro-to-HDA-site/ch15-review.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/lightbox.css">
+<link rel="stylesheet" href="pagefind/pagefind-ui.css">
+<script src="pagefind/pagefind-ui.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1F4E79">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Chapter 15 review","description":"Chapter 15 review for Applied Healthcare Analytics, Decision Support, and Capstone Communication: flashcards for 13 key terms, 2 practice problems with…","url":"https://yar177.github.io/intro-to-HDA-site/ch15-review.html","isPartOf":{"@type":"Book","name":"Introduction to Healthcare Data Analytics","doi":"10.5281/zenodo.23327956"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MCZME7BHKK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MCZME7BHKK',{anonymize_ip:true});</script>
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('sidebarCollapsed')==='1'){document.documentElement.classList.add('sidebar-collapsed');}if(localStorage.getItem('tocCollapsed')==='1'){document.documentElement.classList.add('toc-collapsed');}}catch(e){}})();</script>
+</head>
+<body data-pagefind-ignore="all">
+<header class="site-header">
+  <a class="brand" href="index.html">Introduction to Healthcare Data Analytics</a>
+  <nav class="header-nav"><a class="hlink" href="index.html">Home</a><a class="hlink" href="datasets.html">Datasets</a><a class="hlink hlink-mode" href="ch15.html" title="Return to reading the book"><svg class="hlink-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>Read</a><button class="search-toggle" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="pagefind-search" title="Search">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+</button><div class="search-wrap"><div id="pagefind-search" role="search"></div></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+<svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+</button></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="siteSidebar" aria-label="Chapter reviews"><div class="sidebar-head"><span class="sidebar-head-text">Chapter reviews</span><button class="rail-toggle sidebar-toggle" id="sidebarToggle" type="button" aria-label="Collapse contents panel" aria-expanded="true" aria-controls="siteSidebar" title="Collapse contents panel"><span aria-hidden="true">&#8249;</span></button></div><div class="nav-list"><a class="nav-item" href="study.html" title="Study tools" aria-label="Study tools"><span class="nav-num">★</span><span class="nav-title">Study tools</span></a><a class="nav-item" href="final-guide.html" title="Final exam study guide" aria-label="Final exam study guide"><span class="nav-num">✓</span><span class="nav-title">Final exam study guide</span></a><a class="nav-item" href="ch01-review.html" title="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters" aria-label="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters"><span class="nav-num">1</span><span class="nav-title">What Healthcare Data Analytics Is and Why It Matters</span></a><a class="nav-item" href="ch02-review.html" title="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources" aria-label="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources"><span class="nav-num">2</span><span class="nav-title">Understanding Healthcare Systems, Stakeholders, and Data Sources</span></a><a class="nav-item" href="ch03-review.html" title="Chapter 3 review: Excel as the Analyst&#39;s Workbench" aria-label="Chapter 3 review: Excel as the Analyst&#39;s Workbench"><span class="nav-num">3</span><span class="nav-title">Excel as the Analyst&#39;s Workbench</span></a><a class="nav-item" href="ch04-review.html" title="Chapter 4 review: Working with Data: Structure, Measures, and Study Design" aria-label="Chapter 4 review: Working with Data: Structure, Measures, and Study Design"><span class="nav-num">4</span><span class="nav-title">Working with Data: Structure, Measures, and Study Design</span></a><a class="nav-item" href="ch05-review.html" title="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics" aria-label="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics"><span class="nav-num">5</span><span class="nav-title">Healthcare Coding, Terminology, Governance, Privacy, and Ethics</span></a><a class="nav-item" href="ch06-review.html" title="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts" aria-label="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts"><span class="nav-num">6</span><span class="nav-title">Excel Foundations: Formulas, Functions, References, and Charts</span></a><a class="nav-item" href="ch07-review.html" title="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow" aria-label="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow"><span class="nav-num">7</span><span class="nav-title">Importing Data and Building a Reusable Excel Workflow</span></a><a class="nav-item" href="ch08-review.html" title="Chapter 8 review: Cleaning, Transforming, and Validating Data" aria-label="Chapter 8 review: Cleaning, Transforming, and Validating Data"><span class="nav-num">8</span><span class="nav-title">Cleaning, Transforming, and Validating Data</span></a><a class="nav-item" href="ch09-review.html" title="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping" aria-label="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping"><span class="nav-num">9</span><span class="nav-title">Summarizing Data: Descriptive Statistics and Grouping</span></a><a class="nav-item" href="ch10-review.html" title="Chapter 10 review: Distributions, Variation, and Statistical Inference" aria-label="Chapter 10 review: Distributions, Variation, and Statistical Inference"><span class="nav-num">10</span><span class="nav-title">Distributions, Variation, and Statistical Inference</span></a><a class="nav-item" href="ch11-review.html" title="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring" aria-label="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring"><span class="nav-num">11</span><span class="nav-title">Data Visualization, Dashboards, Benchmarking, and Performance Monitoring</span></a><a class="nav-item" href="ch12-review.html" title="Chapter 12 review: Simple Linear Regression for Numerical Outcomes" aria-label="Chapter 12 review: Simple Linear Regression for Numerical Outcomes"><span class="nav-num">12</span><span class="nav-title">Simple Linear Regression for Numerical Outcomes</span></a><a class="nav-item" href="ch13-review.html" title="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant" aria-label="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant"><span class="nav-num">13</span><span class="nav-title">Multiple Linear Regression and Holding Factors Constant</span></a><a class="nav-item" href="ch14-review.html" title="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification" aria-label="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification"><span class="nav-num">14</span><span class="nav-title">Logistic Regression for Binary Outcomes and Risk Stratification</span></a><a class="nav-item active" href="ch15-review.html" title="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication" aria-label="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication" aria-current="page"><span class="nav-num">15</span><span class="nav-title">Applied Healthcare Analytics, Decision Support, and Capstone Communication</span></a></div><div class="sidebar-head"><span class="sidebar-head-text">Book</span></div><div class="nav-list"><a class="nav-item" href="ch15.html" title="Read the chapters" aria-label="Read the chapters"><span class="nav-num">↩</span><span class="nav-title">Read the chapters</span></a></div></nav>
+  <main class="content">
+    <p class="chapter-kicker">Chapter 15 · Review</p>
+    
+    <article class="prose study-page">
+      <h1>Chapter 15 review</h1>
+<p class="study-subtitle"><a href="ch15.html">Applied Healthcare Analytics, Decision Support, and Capstone Communication</a></p>
+<p class="study-lede">Use this page after you read the chapter. Answer from memory first, then check. <a href="study.html#method">How to study with these pages</a></p>
+<div class="study-dash" id="studyDash" hidden>
+  <div class="sd-stats"><div class="sd-stat" data-stat="core"><span class="sd-num">&ndash;</span><span class="sd-label">Core terms known</span></div><div class="sd-stat" data-stat="practice"><span class="sd-num">&ndash;</span><span class="sd-label">Problems checked</span></div><div class="sd-stat" data-stat="quiz"><span class="sd-num">&ndash;</span><span class="sd-label">Best quiz score</span></div><div class="sd-stat" data-stat="objectives"><span class="sd-num">&ndash;</span><span class="sd-label">Objectives marked Got it</span></div></div>
+  <div class="sd-actions">
+    <button type="button" class="gr-btn gr-btn-primary" id="startCards">Start flashcards</button>
+    <details class="study-more"><summary class="gr-btn gr-btn-ghost">More</summary>
+      <div class="study-more-menu">
+        <button type="button" id="studyPrint">Print study sheet</button>
+        <label class="study-check"><input type="checkbox" id="studyPrintAll"> Print all 13 terms, not only the 8 Core terms</label>
+        <button type="button" id="studyReset">Reset progress for this chapter</button>
+      </div>
+    </details>
+  </div>
+  <p class="sd-note">Progress is stored only in this browser.</p>
+</div>
+<div class="study-tabs" role="tablist" aria-label="Review activities" hidden><button type="button" role="tab" id="tab-flashcards" aria-controls="flashcards" aria-selected="false" tabindex="-1">Flashcards</button><button type="button" role="tab" id="tab-practice" aria-controls="practice" aria-selected="false" tabindex="-1">Practice problems</button><button type="button" role="tab" id="tab-quiz" aria-controls="quiz" aria-selected="false" tabindex="-1">Quiz</button><button type="button" role="tab" id="tab-objectives" aria-controls="objectives" aria-selected="false" tabindex="-1">Objectives</button><button type="button" role="tab" id="tab-big-ideas" aria-controls="big-ideas" aria-selected="false" tabindex="-1">Big ideas</button><button type="button" role="tab" id="tab-term-list" aria-controls="term-list" aria-selected="false" tabindex="-1">Term list</button></div>
+<section id="flashcards" class="study-panel" role="tabpanel" aria-labelledby="tab-flashcards">
+<h2>Key-term flashcards</h2>
+<p class="study-hint">State the definition in your own words before you flip each card, then mark whether you knew it. Start with the 8 Core terms, the ones the chapter's objectives and recap rely on most, and then move to all 13.</p>
+<div class="fc-app" id="flashcards-app" data-chapter="ch15"></div>
+<noscript><p class="study-hint">The flashcards need JavaScript. The term list below works without it.</p></noscript>
+<script type="application/json" id="studyData">{"chapter":"ch15","chapterUrl":"ch15.html","cards":[{"id":"decision-support","term":"Decision support","def":"Analysis aimed at a specific choice that a specific person must make.","mdef":"Analysis aimed at a specific choice that a specific person must make.","core":true,"sec":{"id":"from-insight-to-action","label":"From insight to action"}},{"id":"contact-budget","term":"Contact budget","def":"The number or share of cases a team can act on in a period, such as the\npatients it can call each week.","mdef":"The number or share of cases a team can act on in a period, such as the\npatients it can call each week.","core":true,"sec":{"id":"from-a-ranking-to-a-contact-list","label":"From a ranking to a contact list"}},{"id":"cutoff","term":"Cutoff","def":"The predicted probability above which a case is placed on a list for\naction; also called a threshold.","mdef":"The predicted probability above which a case is placed on a list for\naction; also called a threshold.","core":true,"sec":{"id":"from-a-ranking-to-a-contact-list","label":"From a ranking to a contact list"}},{"id":"recall","term":"Recall","def":"Of all the cases with the event, the share that are on a list; also\ncalled the true-positive rate or sensitivity.","mdef":"Of all the cases with the event, the share that are on a list; also\ncalled the true-positive rate or sensitivity.","core":true,"sec":{"id":"recall-and-precision","label":"Recall and precision"}},{"id":"precision","term":"Precision","def":"Of the cases on a list, the share that have the event; also called the\npositive predictive value.","mdef":"Of the cases on a list, the share that have the event; also called the\npositive predictive value.","core":true,"sec":{"id":"recall-and-precision","label":"Recall and precision"}},{"id":"base-rate","term":"Base rate","def":"The share of all cases that have the event, such as the overall no-show\nrate; the precision of a list chosen at random.","mdef":"The share of all cases that have the event, such as the overall no-show\nrate; the precision of a list chosen at random.","core":true,"sec":{"id":"recall-and-precision","label":"Recall and precision"}},{"id":"cumulative-gains","term":"Cumulative gains","def":"A chart or table of the share of all events reached by contacting the\ntop-ranked share of cases, compared with a random list.","mdef":"A chart or table of the share of all events reached by contacting the\ntop-ranked share of cases, compared with a random list.","core":false,"sec":{"id":"recall-and-precision","label":"Recall and precision"}},{"id":"projected-impact","term":"Projected impact","def":"An estimate of what an action will achieve, stated with the assumption\nit depends on.","mdef":"An estimate of what an action will achieve, stated with the assumption\nit depends on.","core":true,"sec":{"id":"projected-impact","label":"Projected impact"}},{"id":"sensitivity-analysis","term":"Sensitivity analysis","def":"Recalculating a result under different assumptions to see how much it\nchanges.","mdef":"Recalculating a result under different assumptions to see how much it\nchanges.","core":false,"sec":{"id":"projected-impact","label":"Projected impact"}},{"id":"bottom-line-up-front-bluf","term":"Bottom line up front (BLUF)","def":"The practice of stating the conclusion or recommendation first and the\nsupporting detail after it.","mdef":"The practice of stating the conclusion or recommendation first and the\nsupporting detail after it.","core":false,"sec":{"id":"the-decision-brief","label":"The decision brief"}},{"id":"decision-brief","term":"Decision brief","def":"A short document, usually one page, that leads with a recommendation and\nthen gives the projected impact, evidence, assumptions and limits,\nsafeguards, and monitoring plan.","mdef":"A short document, usually one page, that leads with a recommendation and\nthen gives the projected impact, evidence, assumptions and limits,\nsafeguards, and monitoring plan.","core":true,"sec":{"id":"the-decision-brief","label":"The decision brief"}},{"id":"eligible-appointment","term":"Eligible appointment","def":"An appointment that was later kept or missed; cancelled and rescheduled\nappointments are excluded, following the no-show measure in Chapter 4.","mdef":"An appointment that was later kept or missed; cancelled and rescheduled\nappointments are excluded, following the no-show measure in Chapter 4.","core":false,"sec":{"id":"walkthrough-from-a-risk-ranking-to-a-monday-decision","label":"Walkthrough: from a risk ranking to a Monday decision"}},{"id":"dataset-shift","term":"Dataset shift","def":"A change between the cases a model was fitted to and the cases it is\nlater applied to, which can reduce its accuracy.","mdef":"A change between the cases a model was fitted to and the cases it is\nlater applied to, which can reduce its accuracy.","core":false,"sec":{"id":"practice-a-calls-after-discharge","label":"Practice A: calls after discharge"}}]}</script>
+</section>
+<section id="practice" class="study-panel" role="tabpanel" aria-labelledby="tab-practice">
+<h2>Practice problems</h2>
+<p class="study-hint">These are the chapter's Try It and Practice tasks. Work each one in Excel or on paper before you open the answer, then mark whether your result matched. The datasets are on the <a href="datasets.html">Datasets</a> page.</p>
+<div class="pp-list"><article class="pp-item" data-id="p-try-it-tryit-1">
+<header class="pp-head"><h3>1. Try It</h3><a class="pp-src" href="ch15.html#try-it-1">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Use Figure 3 and the 16.1 percent base rate. (1) A random list of
+29.4 percent of appointments would reach about what share of all
+no-shows? (2) The model’s top three deciles, also 29.4 percent of
+appointments, reach 43.4 percent of them. In one sentence, explain what
+this comparison tells the director. (3) If the budget grows from 20 to
+50 percent, would you expect precision to rise or fall, and why?</p>
+</div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> (1) About 29.4 percent: a random list
+reaches no-shows in proportion to its size. (2) Calling the top three
+deciles by predicted risk reaches about 14 percentage points more of the
+no-shows than calling the same number of patients at random, so the
+ranking makes the same calling effort reach more of the patients who
+would miss. (3) Fall. A larger list reaches further down the ranking,
+into appointments with lower risk, so a smaller share of the patients
+called would have missed; precision moves toward the base rate of 16.1
+percent, which it reaches when everyone is called.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-practice-a">
+<header class="pp-head"><h3>2. Practice A: calls after discharge</h3><a class="pp-src" href="ch15.html#practice-a-calls-after-discharge">Open in the chapter</a></header>
+<div class="pp-task">
+<p>A care-transitions team can call about 20 percent of discharged
+patients in the week after they leave the hospital. Use the readmission
+model from Chapter 14 Practice A, fitted to the 8,030 stays in
+<a class="ds-ref" href="datasets/DS4_inpatient_clean.csv" download title="Download DS4_inpatient_clean.csv"><code>datasets/DS4_inpatient_clean.csv</code></a> with complete 30-day
+follow-up, 667 of them (8.3 percent) followed by a readmission.</p><details class="pp-steps"><summary>Show the full task</summary><ol type="1">
+<li>Open your Chapter 14 Practice A workbook, with the
+<code>Stays</code> Table, its <code>decile</code> column, and the decile
+boundaries in <code>Model!F2:F11</code>. If you do not have it, set up a
+<code>Decision</code> sheet as in the walkthrough’s fallback, type the
+values in Table 4 into <code>A2:C11</code>, start step 2 at walkthrough
+step 6, and use <code>0.1042</code> as the cutoff in step 4.</li>
+<li>Repeat walkthrough steps 1 to 11, using <code>Stays[decile]</code>
+and <code>Stays[readmission_30d_flag]</code> in steps 4 and 5, and the
+headers <code>Stays</code> and <code>Readmissions</code> in
+<code>B1</code> and <code>C1</code>.</li>
+<li>Repeat steps 12 to 14 to chart recall and precision.</li>
+<li>In <code>K1</code>, enter <code>=Model!F9</code> for the cutoff at a
+20 percent budget.</li>
+<li>Write a three-sentence brief: the recommendation with its cutoff,
+the share of readmissions the list reaches, and one limit.</li>
+</ol>
+<div class="table-wrap"><table id="tbl:ch15-practice-deciles">
+<caption>Table 4: Stays and readmissions in each risk decile of the
+Chapter 14 readmission model, from highest risk (10) to lowest (1).
+Source: <a class="ds-ref" href="datasets/DS4_inpatient_clean.csv" download title="Download DS4_inpatient_clean.csv"><code>datasets/DS4_inpatient_clean.csv</code></a>, 8,030 stays
+discharged January 2024 to December 1, 2025.</caption>
+<thead>
+<tr>
+<th>Decile</th>
+<th>Stays</th>
+<th>Readmissions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>800</td>
+<td>111</td>
+</tr>
+<tr>
+<td>9</td>
+<td>794</td>
+<td>84</td>
+</tr>
+<tr>
+<td>8</td>
+<td>802</td>
+<td>80</td>
+</tr>
+<tr>
+<td>7</td>
+<td>813</td>
+<td>81</td>
+</tr>
+<tr>
+<td>6</td>
+<td>790</td>
+<td>64</td>
+</tr>
+<tr>
+<td>5</td>
+<td>798</td>
+<td>69</td>
+</tr>
+<tr>
+<td>4</td>
+<td>808</td>
+<td>53</td>
+</tr>
+<tr>
+<td>3</td>
+<td>809</td>
+<td>38</td>
+</tr>
+<tr>
+<td>2</td>
+<td>804</td>
+<td>44</td>
+</tr>
+<tr>
+<td>1</td>
+<td>812</td>
+<td>43</td>
+</tr>
+</tbody>
+</table></div>
+<p>Solver’s coefficients can differ from Your recall
+and precision should agree with Compare the gap between the recall line and the random
+line with the walkthrough’s, and explain the difference using the two
+models’ AUROC values, 0.61 and 0.60, and their decile rates.</p>
+<div class="goingdeeper">
+<p><strong>From an analysis to a system.</strong> A one-time analysis
+answers a question once; a decision-support system answers it every
+week. That requires a scheduled data refresh, a repeatable workflow such
+as the one in Chapter 7, and a monitoring chart. It also requires a
+check on the model itself.</p>
+<p><strong>Dataset shift.</strong> A model learns from past cases, and
+the cases it ranks later may differ: a new patient population, a new
+scheduling system, or a change in how a variable is recorded. A mismatch
+between the data a model was developed on and the data it is applied to
+is called <strong>dataset shift</strong> (Finlayson et al., 2021). In
+one case reported by Finlayson et al. (2021), a hospital switched off a
+widely used sepsis alert in April 2020 after changes in its patients
+during the COVID-19 pandemic produced false alerts.</p>
+<p>Once the calls begin, they change the outcomes of the patients on the
+list, so recall and precision measured afterward mix the model’s ranking
+with the effect of the calls. Checking the model itself needs a
+comparison, such as a small group of listed patients who receive usual
+care.</p>
+<p>Figure 11 separates the two kinds of monitoring.</p>
+<figure id="fig:ch15-monitoring">
+<img src="figures/generated/ch_15_monitoring.png"
+alt="Figure 11: Monitoring the model and the calling program separately. Model checks ask whether the ranking still works: changes in patients, scheduling, or how variables are recorded, and whether observed rates still match predicted risks. Program checks ask whether calls are made and whether outcomes improve. A planned comparison, such as similar listed patients on usual care, is needed to estimate the effect of the added calls. Conceptual diagram; no monitoring data are shown." />
+<figcaption aria-hidden="true">Figure 11: Monitoring the model and the
+calling program separately. Model checks ask whether the ranking still
+works: changes in patients, scheduling, or how variables are recorded,
+and whether observed rates still match predicted risks. Program checks
+ask whether calls are made and whether outcomes improve. A planned
+comparison, such as similar listed patients on usual care, is needed to
+estimate the effect of the added calls. Conceptual diagram; no
+monitoring data are shown.</figcaption>
+</figure>
+<p><strong>Weighing costs.</strong> This chapter set the cutoff from
+capacity. A cutoff can also be set by weighing the cost of a wasted call
+against the benefit of a prevented no-show. Decision curve analysis is
+one formal method (Vickers &amp; Elkin, 2006).</p>
+</div>
+<div class="realworld">
+<p>Penn Medicine asked 186 patients who had missed an appointment why,
+and the most common answer, from 22 percent, was that they did not know
+they had one. The health system then used its electronic health record
+no-show model to identify patients at high risk, and tested an automated
+phone call added to its usual text-message reminders. In a four-week
+randomized trial in 2024 with 59,994 high-risk patients, the no-show
+rate was 9.6 percent with the added call and 11.3 percent without it.
+The effect was largest in the highest-risk quarter of patients, and
+completed appointments rose most among Black patients, narrowing an
+existing gap.</p>
+<p>The calls were then extended to all high-risk patients, and follow-up
+of more than 244,000 of them over six months showed that the higher
+completion rate was sustained (Kavanaugh et al., 2026).</p>
+<p>The same kind of score supported patients here, by adding a reminder.
+Chapter 14 described a scheduling study in which the same kind of score,
+used to overbook, produced longer waits for Black patients in the
+authors’ simulations (Samorani et al., 2022). The difference lies in the
+decision, which is why the brief names its safeguards.</p>
+</div>
+<div class="recap">
+<ul>
+<li>Decision support turns an insight into an action for a specific
+decision-maker: it needs a constraint, a rule that applies the model
+within it, and an estimate of the result.</li>
+<li>A contact budget sets the cutoff. Recall is the share of all events
+a list reaches; precision is the share of the list with the event. On
+average, a random list has recall equal to its size and precision equal
+to the base rate.</li>
+<li>A gains table in Excel lists deciles from highest to lowest risk and
+uses running totals, <code>=SUM($C$2:C2)</code>, to calculate recall and
+precision at each budget.</li>
+<li>Reaching an event is not preventing it. A projected impact
+multiplies the cases reached by an assumed effect, stated as a range
+from published evidence.</li>
+<li>A one-page decision brief leads with the recommendation, then gives
+the impact, one piece of evidence, the assumptions and limits, the
+safeguards, and the monitoring plan.</li>
+</ul>
+</div>
+<div class="exercises">
+<ol type="1">
+<li>Using Chapter 1’s four stages, explain in three or four sentences
+how the no-show analysis moved from data to action, and identify which
+part of this chapter supplies the action.</li>
+<li>In your walkthrough gains table, find recall and precision for a
+budget of about 30 percent (deciles 10 to 8). Compare both with a random
+list of the same size, and state the cutoff for that budget from
+<code>Model!F8</code>, or 0.1760 if you typed the table.</li>
+<li>A colleague reports that “calling the top 20 percent will prevent 32
+percent of no-shows.” Identify the error, and rewrite the statement
+correctly.</li>
+<li>The director can afford only 30 calls a week. Recalculate the
+projected impact for the top 10 percent, using the same low and high
+assumptions, and explain how recall and precision change compared with
+the 20 percent plan.</li>
+<li>Using <a class="ds-ref" href="datasets/DS4_inpatient_clean.csv" download title="Download DS4_inpatient_clean.csv"><code>datasets/DS4_inpatient_clean.csv</code></a> and your
+Practice A gains table, write a one-page decision brief for the
+care-transitions team with all six parts in Table 1.</li>
+<li>Apply two of the Chapter 5 fairness questions to the walkthrough’s
+recommendation, and name one safeguard you would add to the brief as a
+result.</li>
+</ol>
+</div>
+<div class="answerkey">
+<p><strong>Try It.</strong> (1) About 29.4 percent: a random list
+reaches no-shows in proportion to its size. (2) Calling the top three
+deciles by predicted risk reaches about 14 percentage points more of the
+no-shows than calling the same number of patients at random, so the
+ranking makes the same calling effort reach more of the patients who
+would miss. (3) Fall. A larger list reaches further down the ranking,
+into appointments with lower risk, so a smaller share of the patients
+called would have missed; precision moves toward the base rate of 16.1
+percent, which it reaches when everyone is called.</p>
+<p><strong>Practice A check values.</strong> With Solver’s unrounded
+coefficients, as in Table 4, the decile counts from 10 down to 1 are
+800, 794, 802, 813, 790, 798, 808, 809, 804, and 812 stays, with 111,
+84, 80, 81, 64, 69, 53, 38, 44, and 43 readmissions. At a 20 percent
+budget (deciles 10 and 9), the list holds 1,594 stays and 195
+readmissions: share called 19.9 percent, recall 29.2 percent, and
+precision 12.2 percent, against a base rate of 8.3 percent. The cutoff
+in <code>K1</code> is about 0.1042. If you typed the four-decimal
+coefficients from the Chapter 14 answer key instead, a few deciles can
+differ by up to five stays and the cutoff is about 0.1038.</p>
+<p>Sample brief: “Each week, call every discharged patient whose
+predicted readmission probability is above 0.104, about one patient in
+five. The list holds about 29 percent of all 30-day readmissions. The
+model ranks modestly (AUROC 0.60) and uses only three variables, so most
+readmissions fall outside the list.” The gap between the recall line and
+the random line is slightly smaller than in the walkthrough (29.2
+against 32.0 percent at a 20 percent budget), consistent with the
+readmission model’s slightly lower AUROC and its flatter decile rates,
+4.7 to 13.9 percent against 10.0 to 29.5 percent.</p>
+<p>Figure 12 compares the two applications.</p>
+<figure id="fig:ch15-same-workflow">
+<img src="figures/generated/ch_15_same_workflow.png"
+alt="Figure 12: The same gains-table method applied to two outcomes. Appointment calls: 6,106 of 30,571 appointments selected, 1,571 of 4,913 no-shows on the list, recall 32.0 percent, precision 25.7 percent, base rate 16.1 percent, cutoff about 0.1979. Calls after discharge: 1,594 of 8,030 stays selected, 195 of 667 readmissions on the list, recall 29.2 percent, precision 12.2 percent, base rate 8.3 percent, cutoff about 0.1042. The effect assumptions for appointment calls do not carry over to calls after discharge. Source: datasets/DS2_appointments_clean.csv and datasets/DS4_inpatient_clean.csv." />
+<figcaption aria-hidden="true">Figure 12: The same gains-table method
+applied to two outcomes. Appointment calls: 6,106 of 30,571 appointments
+selected, 1,571 of 4,913 no-shows on the list, recall 32.0 percent,
+precision 25.7 percent, base rate 16.1 percent, cutoff about 0.1979.
+Calls after discharge: 1,594 of 8,030 stays selected, 195 of 667
+readmissions on the list, recall 29.2 percent, precision 12.2 percent,
+base rate 8.3 percent, cutoff about 0.1042. The effect assumptions for
+appointment calls do not carry over to calls after discharge. Source:
+<a class="ds-ref" href="datasets/DS2_appointments_clean.csv" download title="Download DS2_appointments_clean.csv"><code>datasets/DS2_appointments_clean.csv</code></a> and
+<a class="ds-ref" href="datasets/DS4_inpatient_clean.csv" download title="Download DS4_inpatient_clean.csv"><code>datasets/DS4_inpatient_clean.csv</code></a>.</figcaption>
+</figure>
+<p><strong>Exercises.</strong> Answers to the end-of-chapter exercises
+are provided to instructors in the instructor answer guide.</p>
+</div>
+<div class="furtherreading">
+<ul>
+<li>Digital.gov. (n.d.). <em>Organize the information.</em> U.S. General
+Services Administration. <a
+href="https://digital.gov/guides/plain-language/principles/organize"
+class="uri">https://digital.gov/guides/plain-language/principles/organize</a></li>
+<li>Finlayson, S. G., Subbaswamy, A., Singh, K., Bowers, J., Kupke, A.,
+Zittrain, J., Kohane, I. S., &amp; Saria, S. (2021). The clinician and
+dataset shift in artificial intelligence [Letter to the editor]. <em>New
+England Journal of Medicine, 385</em>(3), 283–286. <a
+href="https://doi.org/10.1056/NEJMc2104626"
+class="uri">https://doi.org/10.1056/NEJMc2104626</a></li>
+<li>Kavanaugh, L., Thomas, S., Lynch, S., Leri, D., Xiong, R. A., Xu,
+L., Snider, C. K., Ebert, J. P., Harhay, M. O., Lu, Y., Orwig, N.,
+Desir, N., Encarnacion, I. N., Mollanazar, N., Thomas, R., Bae, C.,
+Gitelman, Y., Hahn, L., Lee, K., . . . Delgado, M. K. (2026). Automated
+calls added to SMS reminders reduce missed appointments among high-risk
+patients. <em>NEJM Catalyst Innovations in Care Delivery, 7</em>(6). <a
+href="https://doi.org/10.1056/CAT.25.0322"
+class="uri">https://doi.org/10.1056/CAT.25.0322</a></li>
+<li>Microsoft. (n.d.-a). <em>COUNTIFS function.</em> Microsoft Support.
+<a
+href="https://support.microsoft.com/en-us/excel/functions/countifs-function"
+class="uri">https://support.microsoft.com/en-us/excel/functions/countifs-function</a></li>
+<li>Microsoft. (n.d.-b). <em>Create a chart from start to finish.</em>
+Microsoft Support. <a
+href="https://support.microsoft.com/en-us/excel/get-started/create-a-chart-from-start-to-finish"
+class="uri">https://support.microsoft.com/en-us/excel/get-started/create-a-chart-from-start-to-finish</a></li>
+<li>Microsoft. (n.d.-c). <em>SUM function.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/excel/functions/sum-function"
+class="uri">https://support.microsoft.com/en-us/excel/functions/sum-function</a></li>
+<li>Microsoft. (n.d.-d). <em>Switch between relative, absolute, and
+mixed references.</em> Microsoft Support. <a
+href="https://support.microsoft.com/en-us/excel/switch-between-relative-absolute-and-mixed-references"
+class="uri">https://support.microsoft.com/en-us/excel/switch-between-relative-absolute-and-mixed-references</a></li>
+<li>Oikonomidi, T., Norman, G., McGarrigle, L., Stokes, J., van der
+Veer, S. N., &amp; Dowding, D. (2023). Predictive model-based
+interventions to reduce outpatient no-shows: A rapid systematic review.
+<em>Journal of the American Medical Informatics Association, 30</em>(3),
+559–569. <a href="https://doi.org/10.1093/jamia/ocac242"
+class="uri">https://doi.org/10.1093/jamia/ocac242</a></li>
+<li>Provost, F., &amp; Fawcett, T. (2013). <em>Data science for
+business: What you need to know about data mining and data-analytic
+thinking.</em> O’Reilly Media.</li>
+<li>Samorani, M., Harris, S. L., Blount, L. G., Lu, H., &amp; Santoro,
+M. A. (2022). Overbooked and overlooked: Machine learning and racial
+bias in medical appointment scheduling. <em>Manufacturing &amp; Service
+Operations Management, 24</em>(6), 2825–2842. <a
+href="https://doi.org/10.1287/msom.2021.0999"
+class="uri">https://doi.org/10.1287/msom.2021.0999</a></li>
+<li>Shah, S. J., Cronin, P., Hong, C. S., Hwang, A. S., Ashburner, J.
+M., Bearnot, B. I., Richardson, C. A., Fosburgh, B. W., &amp; Kimball,
+A. B. (2016). Targeted reminder phone calls to patients at high risk of
+no-show for primary care appointment: A randomized trial. <em>Journal of
+General Internal Medicine, 31</em>(12), 1460–1466. <a
+href="https://doi.org/10.1007/s11606-016-3813-0"
+class="uri">https://doi.org/10.1007/s11606-016-3813-0</a></li>
+<li>Trevethan, R. (2017). Sensitivity, specificity, and predictive
+values: Foundations, pliabilities, and pitfalls in research and
+practice. <em>Frontiers in Public Health, 5</em>, Article 307. <a
+href="https://doi.org/10.3389/fpubh.2017.00307"
+class="uri">https://doi.org/10.3389/fpubh.2017.00307</a></li>
+<li>Vickers, A. J., &amp; Elkin, E. B. (2006). Decision curve analysis:
+A novel method for evaluating prediction models. <em>Medical Decision
+Making, 26</em>(6), 565–574. <a
+href="https://doi.org/10.1177/0272989X06295361"
+class="uri">https://doi.org/10.1177/0272989X06295361</a></li>
+</ul>
+</div>
+<div class="glossarybox">
+<dl>
+<dt>Base rate</dt>
+<dd>
+The share of all cases that have the event, such as the overall no-show
+rate; the precision of a list chosen at random.
+</dd>
+<dt>Bottom line up front (BLUF)</dt>
+<dd>
+The practice of stating the conclusion or recommendation first and the
+supporting detail after it.
+</dd>
+<dt>Contact budget</dt>
+<dd>
+The number or share of cases a team can act on in a period, such as the
+patients it can call each week.
+</dd>
+<dt>Cumulative gains</dt>
+<dd>
+A chart or table of the share of all events reached by contacting the
+top-ranked share of cases, compared with a random list.
+</dd>
+<dt>Cutoff</dt>
+<dd>
+The predicted probability above which a case is placed on a list for
+action; also called a threshold.
+</dd>
+<dt>Dataset shift</dt>
+<dd>
+A change between the cases a model was fitted to and the cases it is
+later applied to, which can reduce its accuracy.
+</dd>
+<dt>Decision brief</dt>
+<dd>
+A short document, usually one page, that leads with a recommendation and
+then gives the projected impact, evidence, assumptions and limits,
+safeguards, and monitoring plan.
+</dd>
+<dt>Decision support</dt>
+<dd>
+Analysis aimed at a specific choice that a specific person must make.
+</dd>
+<dt>Eligible appointment</dt>
+<dd>
+An appointment that was later kept or missed; cancelled and rescheduled
+appointments are excluded, following the no-show measure in Chapter 4.
+</dd>
+<dt>Precision</dt>
+<dd>
+Of the cases on a list, the share that have the event; also called the
+positive predictive value.
+</dd>
+<dt>Projected impact</dt>
+<dd>
+An estimate of what an action will achieve, stated with the assumption
+it depends on.
+</dd>
+<dt>Recall</dt>
+<dd>
+Of all the cases with the event, the share that are on a list; also
+called the true-positive rate or sensitivity.
+</dd>
+<dt>Sensitivity analysis</dt>
+<dd>
+Recalculating a result under different assumptions to see how much it
+changes.
+</dd>
+</dl>
+</div></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> With Solver’s unrounded
+coefficients, as in Table 4, the decile counts from 10 down to 1 are
+800, 794, 802, 813, 790, 798, 808, 809, 804, and 812 stays, with 111,
+84, 80, 81, 64, 69, 53, 38, 44, and 43 readmissions. At a 20 percent
+budget (deciles 10 and 9), the list holds 1,594 stays and 195
+readmissions: share called 19.9 percent, recall 29.2 percent, and
+precision 12.2 percent, against a base rate of 8.3 percent. The cutoff
+in <code>K1</code> is about 0.1042. If you typed the four-decimal
+coefficients from the Chapter 14 answer key instead, a few deciles can
+differ by up to five stays and the cutoff is about 0.1038.</p>
+<p>Sample brief: “Each week, call every discharged patient whose
+predicted readmission probability is above 0.104, about one patient in
+five. The list holds about 29 percent of all 30-day readmissions. The
+model ranks modestly (AUROC 0.60) and uses only three variables, so most
+readmissions fall outside the list.” The gap between the recall line and
+the random line is slightly smaller than in the walkthrough (29.2
+against 32.0 percent at a 20 percent budget), consistent with the
+readmission model’s slightly lower AUROC and its flatter decile rates,
+4.7 to 13.9 percent against 10.0 to 29.5 percent.</p>
+<p>Figure 12 compares the two applications.</p>
+<figure id="fig:ch15-same-workflow">
+<img src="figures/generated/ch_15_same_workflow.png"
+alt="Figure 12: The same gains-table method applied to two outcomes. Appointment calls: 6,106 of 30,571 appointments selected, 1,571 of 4,913 no-shows on the list, recall 32.0 percent, precision 25.7 percent, base rate 16.1 percent, cutoff about 0.1979. Calls after discharge: 1,594 of 8,030 stays selected, 195 of 667 readmissions on the list, recall 29.2 percent, precision 12.2 percent, base rate 8.3 percent, cutoff about 0.1042. The effect assumptions for appointment calls do not carry over to calls after discharge. Source: datasets/DS2_appointments_clean.csv and datasets/DS4_inpatient_clean.csv." />
+<figcaption aria-hidden="true">Figure 12: The same gains-table method
+applied to two outcomes. Appointment calls: 6,106 of 30,571 appointments
+selected, 1,571 of 4,913 no-shows on the list, recall 32.0 percent,
+precision 25.7 percent, base rate 16.1 percent, cutoff about 0.1979.
+Calls after discharge: 1,594 of 8,030 stays selected, 195 of 667
+readmissions on the list, recall 29.2 percent, precision 12.2 percent,
+base rate 8.3 percent, cutoff about 0.1042. The effect assumptions for
+appointment calls do not carry over to calls after discharge. Source:
+<a class="ds-ref" href="datasets/DS2_appointments_clean.csv" download title="Download DS2_appointments_clean.csv"><code>datasets/DS2_appointments_clean.csv</code></a> and
+<a class="ds-ref" href="datasets/DS4_inpatient_clean.csv" download title="Download DS4_inpatient_clean.csv"><code>datasets/DS4_inpatient_clean.csv</code></a>.</figcaption>
+</figure></div></details>
+</article></div>
+</section>
+<section id="quiz" class="study-panel" role="tabpanel" aria-labelledby="tab-quiz">
+<h2>Practice quiz</h2>
+<p class="study-hint">10 questions that apply the chapter to new data. Choose an answer and check it to see why each option is right or wrong. Your best score is kept in this browser; the quiz is for practice and is not graded.</p>
+<div class="qz-app" id="quizApp"></div>
+<ol class="qz-static" id="quizStatic"><li class="qz-static-item"><p>An analyst reports to a care management director that registry members in the High risk tier are far more likely than others to have frequent emergency department (ED) visits. The director asks what to do with this on Monday. Which addition would turn the finding into decision support, in the chapter&#39;s terms?</p>
+<ol type="A"><li>A second chart that shows the same High tier pattern broken down by clinic</li><li>Weekly outreach capacity, a rule for whom to contact, and an expected result</li><li>A more complex risk model with a higher AUROC than the current risk tiers</li><li>A statement that the High tier causes the extra ED visits among these members</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> More detail adds to the insight, but it still does not tell the director whom to contact, how many, or what to expect.</li><li><strong>B.</strong> Correct. Decision support needs a constraint, a rule that applies the ranking within it, and an estimate of what the action will achieve.</li><li><strong>C.</strong> A better ranking may help later, but without a constraint, a rule, and an estimate, a stronger model is still an insight rather than a decision.</li><li><strong>D.</strong> Registry data are observational and cannot show cause. Decision support also does not require a causal claim about the ranking variable.</li></ul><p><a href="ch15.html#from-insight-to-action">Review in the chapter: From insight to action</a></p></div></details></li>
+<li class="qz-static-item"><p>In <code>DS7_registry_clean.csv</code>, 2,443 of 10,000 members had two or more ED visits in the past 12 months. The High risk tier holds 526 members, 365 of them with two or more visits. If the outreach list is the High tier only, what is its recall?</p>
+<ol type="A"><li>365 ÷ 526, about 69.4 percent</li><li>526 ÷ 10,000, about 5.3 percent</li><li>365 ÷ 2,443, about 14.9 percent</li><li>2,443 ÷ 10,000, about 24.4 percent</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: C.</strong></p><ul><li><strong>A.</strong> This divides by the members on the list, which gives precision, not recall.</li><li><strong>B.</strong> This is the share of members called, the size of the list. It does not count frequent ED users at all.</li><li><strong>C.</strong> Correct. Recall divides the events on the list, 365, by all events, 2,443.</li><li><strong>D.</strong> This is the base rate, the share of all members with the event, not a property of the list.</li></ul><p><a href="ch15.html#recall-and-precision">Review in the chapter: Recall and precision</a></p></div></details></li>
+<li class="qz-static-item"><p>For the same High tier list (526 members, 365 frequent ED users, 5.3 percent of the registry), precision is about 69.4 percent and the base rate is 24.4 percent. Which reading of these numbers is correct?</p>
+<ol type="A"><li>About 69 percent of all frequent ED users in the registry are on the High tier list.</li><li>About 69 percent of listed members are frequent ED users, about 2.8 times the base rate.</li><li>Outreach to the High tier would prevent about 69 percent of ED visits among the listed members.</li><li>Because precision is high, the list reaches most frequent ED users, so the budget need not grow.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> That describes recall, which divides by all 2,443 frequent ED users. Recall here is only about 14.9 percent.</li><li><strong>B.</strong> Correct. Precision divides by the list, and a random list&#39;s precision is, on average, the base rate of 24.4 percent. 69.4 ÷ 24.4 is about 2.8.</li><li><strong>C.</strong> Precision counts events a list reaches, not events an action prevents. Prevention is a separate assumption.</li><li><strong>D.</strong> High precision on a small list can go with low recall. This list covers 5.3 percent of members and reaches about 14.9 percent of frequent ED users.</li></ul><p><a href="ch15.html#recall-and-precision">Review in the chapter: Recall and precision</a></p></div></details></li>
+<li class="qz-static-item"><p>An analyst instead ranks registry members by <code>care_gap_count</code>, highest first. A list of members with 3 or more care gaps holds 699 members (7.0 percent of the registry) and 204 of the 2,443 frequent ED users. The base rate is 24.4 percent. Which statements are supported? Select all that apply.</p>
+<ol type="A"><li>Recall is 204 ÷ 2,443, about 8.4 percent, close to the 7.0 percent a random list of that size would reach</li><li>Precision is 204 ÷ 699, about 29.2 percent, only a little above the 24.4 percent base rate</li><li>For this outcome, care gap count ranks members much less usefully than the risk tier did</li><li>Recall is 204 ÷ 699, about 29.2 percent, which is well above the share of members called</li><li>Because the list beats the base rate, this ranking is ready to set the weekly outreach list</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A and B and C.</strong></p><ul><li><strong>A.</strong> Correct. A random list reaches, on average, a share of events equal to its size, so 8.4 against 7.0 percent is only a small gain.</li><li><strong>B.</strong> Correct. Precision divides by the list. A useful ranking would put precision well above the base rate.</li><li><strong>C.</strong> Correct. The High tier list, at 5.3 percent of members, reached 14.9 percent of frequent ED users with 69.4 percent precision; the care gap list does little better than random.</li><li><strong>D.</strong> This divides by the members on the list, which gives precision. Recall divides by all 2,443 frequent ED users.</li><li><strong>E.</strong> Beating the base rate by about 5 percentage points shows only a weak ranking. A stronger ranking, such as the risk tier, would reach more events with the same effort.</li></ul><p><a href="ch15.html#recall-and-precision">Review in the chapter: Recall and precision</a></p></div></details></li>
+<li class="qz-static-item"><p>Extending the ED outreach list from the High tier to the High and Medium tiers grows it from 5.3 to 56.1 percent of members. Recall rises from 14.9 to 85.6 percent. What happens to precision, and why?</p>
+<ol type="A"><li>It rises, because a larger list reaches more of the frequent ED users.</li><li>It stays at about 69 percent, because the same ranking orders both lists.</li><li>It falls to about 37 percent, toward the base rate, as lower-risk members join.</li><li>It falls to the base rate of 24.4 percent, since most members are now on the list.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: C.</strong></p><ul><li><strong>A.</strong> Reaching more events raises recall. Precision also depends on the larger denominator, the members added to the list.</li><li><strong>B.</strong> The ranking is the same, but the added members have lower risk, so the share of events on the list changes.</li><li><strong>C.</strong> Correct. The longer list holds 2,091 events among 5,613 members, 37.3 percent. Precision falls toward the 24.4 percent base rate as the list grows.</li><li><strong>D.</strong> Precision reaches the base rate only when every member is on the list. At 56.1 percent of members, it is about 37.3 percent.</li></ul><p><a href="ch15.html#recall-and-precision">Review in the chapter: Recall and precision</a></p></div></details></li>
+<li class="qz-static-item"><p>A care management team ranks members by predicted probability of frequent ED use and can contact the top 10 percent each month. A grant doubles its staff, so the budget becomes the top 20 percent. What happens to the cutoff the team applies each month?</p>
+<ol type="A"><li>It rises, since a larger team can focus on higher probabilities.</li><li>It falls, since the list must reach lower probabilities.</li><li>It stays the same, since the cutoff comes from the model alone.</li><li>It doubles, since the number of members on the list doubles.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> A higher cutoff would shrink the list. A larger budget needs the list to reach further down the ranking.</li><li><strong>B.</strong> Correct. The budget sets the cutoff. A larger budget means a lower cutoff, and a smaller budget a higher one.</li><li><strong>C.</strong> A model ranks members but does not say how many to contact. The cutoff comes from capacity, applied to the ranking.</li><li><strong>D.</strong> The cutoff is a predicted probability at a boundary in the ranking, not a count, so it does not scale with the list size.</li></ul><p><a href="ch15.html#from-a-ranking-to-a-contact-list">Review in the chapter: From a ranking to a contact list</a></p></div></details></li>
+<li class="qz-static-item"><p>The High tier list reaches 365 frequent ED users a year. No local study exists, so the analyst assumes, as a hypothetical, that outreach prevents frequent ED use in 10 to 25 percent of those reached. How should the projected impact appear in the brief?</p>
+<ol type="A"><li>Outreach will prevent 365 cases of frequent ED use a year, the members on the list.</li><li>About 37 to 91 fewer cases a year if outreach prevents 10 to 25 percent of those reached.</li><li>About 64 fewer cases a year, using the midpoint of 17.5 percent as the expected effect.</li><li>About 37 to 91 fewer cases a year, a 95 percent confidence interval for the program.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> Reaching a member is not preventing an event. The 365 counts members the list reaches; prevention needs an assumed effect.</li><li><strong>B.</strong> Correct. 365 × 0.10 = 36.5 and 365 × 0.25 = 91.25. The result is a scenario range, stated with the assumption it depends on.</li><li><strong>C.</strong> A single midpoint hides how uncertain the assumed effect is. The chapter reports the impact as a range from a low to a high assumption.</li><li><strong>D.</strong> The range comes from varying an assumption, a sensitivity analysis. It is not a confidence interval.</li></ul><p><a href="ch15.html#projected-impact">Review in the chapter: Projected impact</a></p></div></details></li>
+<li class="qz-static-item"><p>You are drafting a one-page decision brief on ED outreach for a care management director. Which opening sentence follows bottom line up front (BLUF)?</p>
+<ol type="A"><li>This brief reviews 12 months of registry data on ED visits among 10,000 members.</li><li>Starting next month, care managers contact all 526 High tier members.</li><li>The High tier list has a recall of 14.9 percent and a precision of 69.4 percent.</li><li>Frequent ED use has many causes, and the registry captures only some of them.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> This opens with the data, the analyst&#39;s starting point. The reader needs the recommendation first.</li><li><strong>B.</strong> Correct. The opening sentence states the action, who does it, and when. The impact, evidence, and limits follow.</li><li><strong>C.</strong> These numbers belong in the evidence part. Opening with them leaves the reader to infer the recommendation.</li><li><strong>D.</strong> This is a limit. Limits belong in the brief, but after the recommendation and the evidence.</li></ul><p><a href="ch15.html#the-decision-brief">Review in the chapter: The decision brief</a></p></div></details></li>
+<li class="qz-static-item"><p>Your ED outreach brief needs its assumptions and limits, safeguards, and monitoring parts. Which statements belong in those parts? Select all that apply.</p>
+<ol type="A"><li>The risk tier is used only to offer added support, not to limit services for any member.</li><li>The effect of outreach is assumed, not measured in this registry, so the impact is a scenario.</li><li>Track monthly ED use and compare a small randomly assigned usual-care group with members contacted.</li><li>The High tier causes frequent ED use, so reducing a member&#39;s tier will reduce ED visits.</li><li>Limits are left out to keep the page short, since they weaken the recommendation.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A and B and C.</strong></p><ul><li><strong>A.</strong> Correct. This is a safeguard: it names the supportive use of the score and rules out a harmful one.</li><li><strong>B.</strong> Correct. This states an assumption and a limit, so the reader can judge the risk of the estimate.</li><li><strong>C.</strong> Correct. This is monitoring. A planned comparison is needed because outreach changes the outcomes of the members on the list.</li><li><strong>D.</strong> Registry data are observational. A risk tier ranks members; it does not show cause, and the brief should not claim it does.</li><li><strong>E.</strong> A decision brief states its limits plainly. The reader needs them to judge the risk of acting.</li></ul><p><a href="ch15.html#the-decision-brief">Review in the chapter: The decision brief</a></p></div></details></li>
+<li class="qz-static-item"><p>A year after the ED outreach list starts, the health system adds urgent care visits to the field it records as ED visits. Members are still ranked by a tier built from the old data. Which response fits the chapter&#39;s guidance?</p>
+<ol type="A"><li>Keep the list as is, since the ranking was checked at the start.</li><li>Treat it as dataset shift, and check the ranking on the new data before use.</li><li>Report that outreach has increased ED use, since recorded visits rose after it began.</li><li>Lower the cutoff so that more members are listed and the change is absorbed.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> A ranking that worked on past data may not work after a change in how a variable is recorded. The change calls for a check.</li><li><strong>B.</strong> Correct. A mismatch between the data a model was built on and the data it ranks is dataset shift. A change in recording is one source.</li><li><strong>C.</strong> The rise follows a recording change, and outreach also changes outcomes, so the trend alone cannot show the program&#39;s effect.</li><li><strong>D.</strong> The cutoff comes from capacity. Changing it does not address whether the ranking still works on the new data.</li></ul><p><a href="ch15.html#limits-and-ethics">Review in the chapter: Limits and ethics</a></p></div></details></li></ol>
+<script type="application/json" id="quizData">{"items":[{"id":"ch15-q01","type":"mc","objective":1,"stem":"An analyst reports to a care management director that registry members in the High risk tier are far more likely than others to have frequent emergency department (ED) visits. The director asks what to do with this on Monday. Which addition would turn the finding into decision support, in the chapter&#39;s terms?","options":[{"html":"A second chart that shows the same High tier pattern broken down by clinic","correct":false,"feedback":"More detail adds to the insight, but it still does not tell the director whom to contact, how many, or what to expect."},{"html":"Weekly outreach capacity, a rule for whom to contact, and an expected result","correct":true,"feedback":"Correct. Decision support needs a constraint, a rule that applies the ranking within it, and an estimate of what the action will achieve."},{"html":"A more complex risk model with a higher AUROC than the current risk tiers","correct":false,"feedback":"A better ranking may help later, but without a constraint, a rule, and an estimate, a stronger model is still an insight rather than a decision."},{"html":"A statement that the High tier causes the extra ED visits among these members","correct":false,"feedback":"Registry data are observational and cannot show cause. Decision support also does not require a causal claim about the ranking variable."}],"sec":{"id":"from-insight-to-action","label":"From insight to action"}},{"id":"ch15-q02","type":"mc","objective":2,"stem":"In \u003ccode>DS7_registry_clean.csv\u003c/code>, 2,443 of 10,000 members had two or more ED visits in the past 12 months. The High risk tier holds 526 members, 365 of them with two or more visits. If the outreach list is the High tier only, what is its recall?","options":[{"html":"365 ÷ 526, about 69.4 percent","correct":false,"feedback":"This divides by the members on the list, which gives precision, not recall."},{"html":"526 ÷ 10,000, about 5.3 percent","correct":false,"feedback":"This is the share of members called, the size of the list. It does not count frequent ED users at all."},{"html":"365 ÷ 2,443, about 14.9 percent","correct":true,"feedback":"Correct. Recall divides the events on the list, 365, by all events, 2,443."},{"html":"2,443 ÷ 10,000, about 24.4 percent","correct":false,"feedback":"This is the base rate, the share of all members with the event, not a property of the list."}],"sec":{"id":"recall-and-precision","label":"Recall and precision"}},{"id":"ch15-q03","type":"mc","objective":2,"stem":"For the same High tier list (526 members, 365 frequent ED users, 5.3 percent of the registry), precision is about 69.4 percent and the base rate is 24.4 percent. Which reading of these numbers is correct?","options":[{"html":"About 69 percent of all frequent ED users in the registry are on the High tier list.","correct":false,"feedback":"That describes recall, which divides by all 2,443 frequent ED users. Recall here is only about 14.9 percent."},{"html":"About 69 percent of listed members are frequent ED users, about 2.8 times the base rate.","correct":true,"feedback":"Correct. Precision divides by the list, and a random list&#39;s precision is, on average, the base rate of 24.4 percent. 69.4 ÷ 24.4 is about 2.8."},{"html":"Outreach to the High tier would prevent about 69 percent of ED visits among the listed members.","correct":false,"feedback":"Precision counts events a list reaches, not events an action prevents. Prevention is a separate assumption."},{"html":"Because precision is high, the list reaches most frequent ED users, so the budget need not grow.","correct":false,"feedback":"High precision on a small list can go with low recall. This list covers 5.3 percent of members and reaches about 14.9 percent of frequent ED users."}],"sec":{"id":"recall-and-precision","label":"Recall and precision"}},{"id":"ch15-q04","type":"ms","objective":2,"stem":"An analyst instead ranks registry members by \u003ccode>care_gap_count\u003c/code>, highest first. A list of members with 3 or more care gaps holds 699 members (7.0 percent of the registry) and 204 of the 2,443 frequent ED users. The base rate is 24.4 percent. Which statements are supported? Select all that apply.","options":[{"html":"Recall is 204 ÷ 2,443, about 8.4 percent, close to the 7.0 percent a random list of that size would reach","correct":true,"feedback":"Correct. A random list reaches, on average, a share of events equal to its size, so 8.4 against 7.0 percent is only a small gain."},{"html":"Precision is 204 ÷ 699, about 29.2 percent, only a little above the 24.4 percent base rate","correct":true,"feedback":"Correct. Precision divides by the list. A useful ranking would put precision well above the base rate."},{"html":"For this outcome, care gap count ranks members much less usefully than the risk tier did","correct":true,"feedback":"Correct. The High tier list, at 5.3 percent of members, reached 14.9 percent of frequent ED users with 69.4 percent precision; the care gap list does little better than random."},{"html":"Recall is 204 ÷ 699, about 29.2 percent, which is well above the share of members called","correct":false,"feedback":"This divides by the members on the list, which gives precision. Recall divides by all 2,443 frequent ED users."},{"html":"Because the list beats the base rate, this ranking is ready to set the weekly outreach list","correct":false,"feedback":"Beating the base rate by about 5 percentage points shows only a weak ranking. A stronger ranking, such as the risk tier, would reach more events with the same effort."}],"sec":{"id":"recall-and-precision","label":"Recall and precision"}},{"id":"ch15-q05","type":"mc","objective":2,"stem":"Extending the ED outreach list from the High tier to the High and Medium tiers grows it from 5.3 to 56.1 percent of members. Recall rises from 14.9 to 85.6 percent. What happens to precision, and why?","options":[{"html":"It rises, because a larger list reaches more of the frequent ED users.","correct":false,"feedback":"Reaching more events raises recall. Precision also depends on the larger denominator, the members added to the list."},{"html":"It stays at about 69 percent, because the same ranking orders both lists.","correct":false,"feedback":"The ranking is the same, but the added members have lower risk, so the share of events on the list changes."},{"html":"It falls to about 37 percent, toward the base rate, as lower-risk members join.","correct":true,"feedback":"Correct. The longer list holds 2,091 events among 5,613 members, 37.3 percent. Precision falls toward the 24.4 percent base rate as the list grows."},{"html":"It falls to the base rate of 24.4 percent, since most members are now on the list.","correct":false,"feedback":"Precision reaches the base rate only when every member is on the list. At 56.1 percent of members, it is about 37.3 percent."}],"sec":{"id":"recall-and-precision","label":"Recall and precision"}},{"id":"ch15-q06","type":"mc","objective":3,"stem":"A care management team ranks members by predicted probability of frequent ED use and can contact the top 10 percent each month. A grant doubles its staff, so the budget becomes the top 20 percent. What happens to the cutoff the team applies each month?","options":[{"html":"It rises, since a larger team can focus on higher probabilities.","correct":false,"feedback":"A higher cutoff would shrink the list. A larger budget needs the list to reach further down the ranking."},{"html":"It falls, since the list must reach lower probabilities.","correct":true,"feedback":"Correct. The budget sets the cutoff. A larger budget means a lower cutoff, and a smaller budget a higher one."},{"html":"It stays the same, since the cutoff comes from the model alone.","correct":false,"feedback":"A model ranks members but does not say how many to contact. The cutoff comes from capacity, applied to the ranking."},{"html":"It doubles, since the number of members on the list doubles.","correct":false,"feedback":"The cutoff is a predicted probability at a boundary in the ranking, not a count, so it does not scale with the list size."}],"sec":{"id":"from-a-ranking-to-a-contact-list","label":"From a ranking to a contact list"}},{"id":"ch15-q07","type":"mc","objective":3,"stem":"The High tier list reaches 365 frequent ED users a year. No local study exists, so the analyst assumes, as a hypothetical, that outreach prevents frequent ED use in 10 to 25 percent of those reached. How should the projected impact appear in the brief?","options":[{"html":"Outreach will prevent 365 cases of frequent ED use a year, the members on the list.","correct":false,"feedback":"Reaching a member is not preventing an event. The 365 counts members the list reaches; prevention needs an assumed effect."},{"html":"About 37 to 91 fewer cases a year if outreach prevents 10 to 25 percent of those reached.","correct":true,"feedback":"Correct. 365 × 0.10 = 36.5 and 365 × 0.25 = 91.25. The result is a scenario range, stated with the assumption it depends on."},{"html":"About 64 fewer cases a year, using the midpoint of 17.5 percent as the expected effect.","correct":false,"feedback":"A single midpoint hides how uncertain the assumed effect is. The chapter reports the impact as a range from a low to a high assumption."},{"html":"About 37 to 91 fewer cases a year, a 95 percent confidence interval for the program.","correct":false,"feedback":"The range comes from varying an assumption, a sensitivity analysis. It is not a confidence interval."}],"sec":{"id":"projected-impact","label":"Projected impact"}},{"id":"ch15-q08","type":"mc","objective":4,"stem":"You are drafting a one-page decision brief on ED outreach for a care management director. Which opening sentence follows bottom line up front (BLUF)?","options":[{"html":"This brief reviews 12 months of registry data on ED visits among 10,000 members.","correct":false,"feedback":"This opens with the data, the analyst&#39;s starting point. The reader needs the recommendation first."},{"html":"Starting next month, care managers contact all 526 High tier members.","correct":true,"feedback":"Correct. The opening sentence states the action, who does it, and when. The impact, evidence, and limits follow."},{"html":"The High tier list has a recall of 14.9 percent and a precision of 69.4 percent.","correct":false,"feedback":"These numbers belong in the evidence part. Opening with them leaves the reader to infer the recommendation."},{"html":"Frequent ED use has many causes, and the registry captures only some of them.","correct":false,"feedback":"This is a limit. Limits belong in the brief, but after the recommendation and the evidence."}],"sec":{"id":"the-decision-brief","label":"The decision brief"}},{"id":"ch15-q09","type":"ms","objective":4,"stem":"Your ED outreach brief needs its assumptions and limits, safeguards, and monitoring parts. Which statements belong in those parts? Select all that apply.","options":[{"html":"The risk tier is used only to offer added support, not to limit services for any member.","correct":true,"feedback":"Correct. This is a safeguard: it names the supportive use of the score and rules out a harmful one."},{"html":"The effect of outreach is assumed, not measured in this registry, so the impact is a scenario.","correct":true,"feedback":"Correct. This states an assumption and a limit, so the reader can judge the risk of the estimate."},{"html":"Track monthly ED use and compare a small randomly assigned usual-care group with members contacted.","correct":true,"feedback":"Correct. This is monitoring. A planned comparison is needed because outreach changes the outcomes of the members on the list."},{"html":"The High tier causes frequent ED use, so reducing a member&#39;s tier will reduce ED visits.","correct":false,"feedback":"Registry data are observational. A risk tier ranks members; it does not show cause, and the brief should not claim it does."},{"html":"Limits are left out to keep the page short, since they weaken the recommendation.","correct":false,"feedback":"A decision brief states its limits plainly. The reader needs them to judge the risk of acting."}],"sec":{"id":"the-decision-brief","label":"The decision brief"}},{"id":"ch15-q10","type":"mc","objective":4,"stem":"A year after the ED outreach list starts, the health system adds urgent care visits to the field it records as ED visits. Members are still ranked by a tier built from the old data. Which response fits the chapter&#39;s guidance?","options":[{"html":"Keep the list as is, since the ranking was checked at the start.","correct":false,"feedback":"A ranking that worked on past data may not work after a change in how a variable is recorded. The change calls for a check."},{"html":"Treat it as dataset shift, and check the ranking on the new data before use.","correct":true,"feedback":"Correct. A mismatch between the data a model was built on and the data it ranks is dataset shift. A change in recording is one source."},{"html":"Report that outreach has increased ED use, since recorded visits rose after it began.","correct":false,"feedback":"The rise follows a recording change, and outreach also changes outcomes, so the trend alone cannot show the program&#39;s effect."},{"html":"Lower the cutoff so that more members are listed and the change is absorbed.","correct":false,"feedback":"The cutoff comes from capacity. Changing it does not address whether the ranking still works on the new data."}],"sec":{"id":"limits-and-ethics","label":"Limits and ethics"}}],"objectives":["Explain how an analysis moves from insight to action, and what makes an analysis decision support.","Calculate cumulative gains, recall, and precision from a table of risk deciles in Excel.","Choose a contact budget and its cutoff, and estimate the projected impact under a stated assumption.","Write a one-page decision brief that leads with the recommendation and states its assumptions, limits, and safeguards."],"chapterUrl":"ch15.html"}</script>
+</section>
+<section id="objectives" class="study-panel printable" role="tabpanel" aria-labelledby="tab-objectives">
+<h2>Can you do this?</h2>
+<p class="study-hint">For each objective, decide whether you could do it now without the chapter open. For any you mark Not yet, follow its link back to the chapter.</p>
+<ol class="study-objectives" id="studyObjectives"><li data-id="o1-nvp2yk"><span class="obj-text">Explain how an analysis moves from insight to action, and what makes
+an analysis decision support.<a class="obj-link" href="ch15.html#from-insight-to-action">Review in the chapter: From insight to action</a></span></li><li data-id="o2-csnzgo"><span class="obj-text">Calculate cumulative gains, recall, and precision from a table of
+risk deciles in Excel.<a class="obj-link" href="ch15.html#recall-and-precision">Review in the chapter: Recall and precision</a></span></li><li data-id="o3-f1nzkn"><span class="obj-text">Choose a contact budget and its cutoff, and estimate the projected
+impact under a stated assumption.<a class="obj-link" href="ch15.html#from-a-ranking-to-a-contact-list">Review in the chapter: From a ranking to a contact list</a></span></li><li data-id="o4-98zw8c"><span class="obj-text">Write a one-page decision brief that leads with the recommendation
+and states its assumptions, limits, and safeguards.<a class="obj-link" href="ch15.html#the-decision-brief">Review in the chapter: The decision brief</a></span></li></ol>
+<p class="study-summary" id="objSummary" aria-live="polite"></p>
+</section>
+<section id="big-ideas" class="study-panel printable" role="tabpanel" aria-labelledby="tab-big-ideas">
+<h2>Big ideas</h2>
+<p class="study-hint">Before you read each point, try to state the chapter's main ideas from memory.</p>
+<ul class="study-recap"><li>Decision support turns an insight into an action for a specific
+decision-maker: it needs a constraint, a rule that applies the model
+within it, and an estimate of the result.</li><li>A contact budget sets the cutoff. Recall is the share of all events
+a list reaches; precision is the share of the list with the event. On
+average, a random list has recall equal to its size and precision equal
+to the base rate.</li><li>A gains table in Excel lists deciles from highest to lowest risk and
+uses running totals, <code>=SUM($C$2:C2)</code>, to calculate recall and
+precision at each budget.</li><li>Reaching an event is not preventing it. A projected impact
+multiplies the cases reached by an assumed effect, stated as a range
+from published evidence.</li><li>A one-page decision brief leads with the recommendation, then gives
+the impact, one piece of evidence, the assumptions and limits, the
+safeguards, and the monitoring plan.</li></ul>
+</section>
+<section id="term-list" class="study-panel printable study-terms-section" role="tabpanel" aria-labelledby="tab-term-list">
+<h2><span class="t-all">All key terms</span><span class="t-core">Core key terms</span></h2>
+<p class="study-hint">Terms marked Core are the ones to learn first. Each link opens the section of the chapter that teaches the term.</p>
+<div class="table-wrap"><table class="study-terms"><thead><tr><th scope="col">Term</th><th scope="col">Definition</th><th scope="col">Taught in</th></tr></thead><tbody><tr class="is-core"><td class="st-term"><strong>Decision support</strong> <span class="core-badge">Core</span></td><td>Analysis aimed at a specific choice that a specific person must make.</td><td class="st-src"><a href="ch15.html#from-insight-to-action">From insight to action</a></td></tr><tr class="is-core"><td class="st-term"><strong>Contact budget</strong> <span class="core-badge">Core</span></td><td>The number or share of cases a team can act on in a period, such as the
+patients it can call each week.</td><td class="st-src"><a href="ch15.html#from-a-ranking-to-a-contact-list">From a ranking to a contact list</a></td></tr><tr class="is-core"><td class="st-term"><strong>Cutoff</strong> <span class="core-badge">Core</span></td><td>The predicted probability above which a case is placed on a list for
+action; also called a threshold.</td><td class="st-src"><a href="ch15.html#from-a-ranking-to-a-contact-list">From a ranking to a contact list</a></td></tr><tr class="is-core"><td class="st-term"><strong>Recall</strong> <span class="core-badge">Core</span></td><td>Of all the cases with the event, the share that are on a list; also
+called the true-positive rate or sensitivity.</td><td class="st-src"><a href="ch15.html#recall-and-precision">Recall and precision</a></td></tr><tr class="is-core"><td class="st-term"><strong>Precision</strong> <span class="core-badge">Core</span></td><td>Of the cases on a list, the share that have the event; also called the
+positive predictive value.</td><td class="st-src"><a href="ch15.html#recall-and-precision">Recall and precision</a></td></tr><tr class="is-core"><td class="st-term"><strong>Base rate</strong> <span class="core-badge">Core</span></td><td>The share of all cases that have the event, such as the overall no-show
+rate; the precision of a list chosen at random.</td><td class="st-src"><a href="ch15.html#recall-and-precision">Recall and precision</a></td></tr><tr><td class="st-term"><strong>Cumulative gains</strong></td><td>A chart or table of the share of all events reached by contacting the
+top-ranked share of cases, compared with a random list.</td><td class="st-src"><a href="ch15.html#recall-and-precision">Recall and precision</a></td></tr><tr class="is-core"><td class="st-term"><strong>Projected impact</strong> <span class="core-badge">Core</span></td><td>An estimate of what an action will achieve, stated with the assumption
+it depends on.</td><td class="st-src"><a href="ch15.html#projected-impact">Projected impact</a></td></tr><tr><td class="st-term"><strong>Sensitivity analysis</strong></td><td>Recalculating a result under different assumptions to see how much it
+changes.</td><td class="st-src"><a href="ch15.html#projected-impact">Projected impact</a></td></tr><tr><td class="st-term"><strong>Bottom line up front (BLUF)</strong></td><td>The practice of stating the conclusion or recommendation first and the
+supporting detail after it.</td><td class="st-src"><a href="ch15.html#the-decision-brief">The decision brief</a></td></tr><tr class="is-core"><td class="st-term"><strong>Decision brief</strong> <span class="core-badge">Core</span></td><td>A short document, usually one page, that leads with a recommendation and
+then gives the projected impact, evidence, assumptions and limits,
+safeguards, and monitoring plan.</td><td class="st-src"><a href="ch15.html#the-decision-brief">The decision brief</a></td></tr><tr><td class="st-term"><strong>Eligible appointment</strong></td><td>An appointment that was later kept or missed; cancelled and rescheduled
+appointments are excluded, following the no-show measure in Chapter 4.</td><td class="st-src"><a href="ch15.html#walkthrough-from-a-risk-ranking-to-a-monday-decision">Walkthrough: from a risk ranking to a Monday decision</a></td></tr><tr><td class="st-term"><strong>Dataset shift</strong></td><td>A change between the cases a model was fitted to and the cases it is
+later applied to, which can reduce its accuracy.</td><td class="st-src"><a href="ch15.html#practice-a-calls-after-discharge">Practice A: calls after discharge</a></td></tr></tbody></table></div>
+</section>
+    </article>
+    <div class="page-nav review-nav"><a class="pn prev" href="ch14-review.html"><span class="pn-dir">Previous review</span><span class="pn-title">Chapter 14 review</span></a><a class="pn pn-mid" href="ch15.html"><span class="pn-dir">Back to the chapter</span><span class="pn-title">Chapter 15: Applied Healthcare Analytics, Decision Support, and Capstone Communication</span></a><span></span></div>
+  </main>
+  
+</div>
+<footer class="site-footer">
+  <div class="footer-links"><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">License</a><a href="https://github.com/Yar177/intro-to-HDA-site" rel="noopener" target="_blank">Source</a><a href="index.html#reuse">Cite &amp; reuse</a><a href="changelog.html">Changelog</a><a href="errata.html">Errata</a><a href="author.html">About the author</a><a href="glossary.html">Glossary</a><a href="study.html">Study tools</a><a href="data-dictionaries.html">Data dictionaries</a><a href="instructor.html">Instructor resources</a></div>
+  <div class="footer-badges"><a class="license-badge" href="https://creativecommons.org/licenses/by/4.0/" rel="license">Text: CC BY 4.0</a><span class="license-badge">Code: MIT</span><a class="license-badge doi-badge" href="https://doi.org/10.5281/zenodo.23327956" rel="noopener" target="_blank">DOI: 10.5281/zenodo.23327956</a></div>
+  <p>Introduction to Healthcare Data Analytics</p>
+    <p class="muted">First Edition</p>
+  <p class="muted">Copyright &copy; 2026 Dr. Hoshiar J Sher. Text licensed CC BY 4.0; code MIT.</p>
+</footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement;var n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script>
+<script src="assets/lightbox.js" defer></script>
+<script src="assets/sidebars.js" defer></script>
+<script src="assets/study.js" defer></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var el = document.getElementById('pagefind-search');
+  if (el && window.PagefindUI) { new PagefindUI({ element: el, showSubResults: true, showImages: false, excerptLength: 15 }); }
+  // Search toggle: bar hidden by default, expands on icon click.
+  var toggle = document.getElementById('searchToggle');
+  var wrap = toggle ? toggle.parentElement.querySelector('.search-wrap') : null;
+  var input = el ? el.querySelector('input.pagefind-ui__search-input') : null;
+  if (!toggle || !wrap || !input) return;
+  var nav = toggle.parentElement;
+  function setOpen(open) {
+    wrap.classList.toggle('open', open);
+    nav.classList.toggle('search-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close search' : 'Open search');
+    if (open) { input.focus(); }
+    else {
+      input.value = '';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.blur();
+    }
+  }
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setOpen(!wrap.classList.contains('open'));
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (wrap.classList.contains('open') && !input.value &&
+        !wrap.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.cite-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var t = btn.getAttribute('data-bibtex') || '';
+      var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy BibTeX'; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(done, done); }
+      else { done(); }
+    });
+  });
+  var bar = document.getElementById('readingProgressBar');
+  if (bar) {
+    var onScroll = function () {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    };
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+});
+</script>
+</body>
+</html>

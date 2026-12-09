@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 8 review — Introduction to Healthcare Data Analytics</title>
+<meta name="description" content="Chapter 8 review for Cleaning, Transforming, and Validating Data: flashcards for 18 key terms, 3 practice problems with answers, and a learning-objectives…">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Hoshiar J Sher, EdD">
+<link rel="canonical" href="https://yar177.github.io/intro-to-HDA-site/ch08-review.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Introduction to Healthcare Data Analytics">
+<meta property="og:title" content="Chapter 8 review — Introduction to Healthcare Data Analytics">
+<meta property="og:description" content="Chapter 8 review for Cleaning, Transforming, and Validating Data: flashcards for 18 key terms, 3 practice problems with answers, and a learning-objectives…">
+<meta property="og:url" content="https://yar177.github.io/intro-to-HDA-site/ch08-review.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/lightbox.css">
+<link rel="stylesheet" href="pagefind/pagefind-ui.css">
+<script src="pagefind/pagefind-ui.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1F4E79">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Chapter 8 review","description":"Chapter 8 review for Cleaning, Transforming, and Validating Data: flashcards for 18 key terms, 3 practice problems with answers, and a learning-objectives…","url":"https://yar177.github.io/intro-to-HDA-site/ch08-review.html","isPartOf":{"@type":"Book","name":"Introduction to Healthcare Data Analytics","doi":"10.5281/zenodo.23327956"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MCZME7BHKK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MCZME7BHKK',{anonymize_ip:true});</script>
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('sidebarCollapsed')==='1'){document.documentElement.classList.add('sidebar-collapsed');}if(localStorage.getItem('tocCollapsed')==='1'){document.documentElement.classList.add('toc-collapsed');}}catch(e){}})();</script>
+</head>
+<body data-pagefind-ignore="all">
+<header class="site-header">
+  <a class="brand" href="index.html">Introduction to Healthcare Data Analytics</a>
+  <nav class="header-nav"><a class="hlink" href="index.html">Home</a><a class="hlink" href="datasets.html">Datasets</a><a class="hlink hlink-mode" href="ch08.html" title="Return to reading the book"><svg class="hlink-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>Read</a><button class="search-toggle" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="pagefind-search" title="Search">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+</button><div class="search-wrap"><div id="pagefind-search" role="search"></div></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+<svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+</button></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="siteSidebar" aria-label="Chapter reviews"><div class="sidebar-head"><span class="sidebar-head-text">Chapter reviews</span><button class="rail-toggle sidebar-toggle" id="sidebarToggle" type="button" aria-label="Collapse contents panel" aria-expanded="true" aria-controls="siteSidebar" title="Collapse contents panel"><span aria-hidden="true">&#8249;</span></button></div><div class="nav-list"><a class="nav-item" href="study.html" title="Study tools" aria-label="Study tools"><span class="nav-num">★</span><span class="nav-title">Study tools</span></a><a class="nav-item" href="final-guide.html" title="Final exam study guide" aria-label="Final exam study guide"><span class="nav-num">✓</span><span class="nav-title">Final exam study guide</span></a><a class="nav-item" href="ch01-review.html" title="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters" aria-label="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters"><span class="nav-num">1</span><span class="nav-title">What Healthcare Data Analytics Is and Why It Matters</span></a><a class="nav-item" href="ch02-review.html" title="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources" aria-label="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources"><span class="nav-num">2</span><span class="nav-title">Understanding Healthcare Systems, Stakeholders, and Data Sources</span></a><a class="nav-item" href="ch03-review.html" title="Chapter 3 review: Excel as the Analyst&#39;s Workbench" aria-label="Chapter 3 review: Excel as the Analyst&#39;s Workbench"><span class="nav-num">3</span><span class="nav-title">Excel as the Analyst&#39;s Workbench</span></a><a class="nav-item" href="ch04-review.html" title="Chapter 4 review: Working with Data: Structure, Measures, and Study Design" aria-label="Chapter 4 review: Working with Data: Structure, Measures, and Study Design"><span class="nav-num">4</span><span class="nav-title">Working with Data: Structure, Measures, and Study Design</span></a><a class="nav-item" href="ch05-review.html" title="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics" aria-label="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics"><span class="nav-num">5</span><span class="nav-title">Healthcare Coding, Terminology, Governance, Privacy, and Ethics</span></a><a class="nav-item" href="ch06-review.html" title="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts" aria-label="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts"><span class="nav-num">6</span><span class="nav-title">Excel Foundations: Formulas, Functions, References, and Charts</span></a><a class="nav-item" href="ch07-review.html" title="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow" aria-label="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow"><span class="nav-num">7</span><span class="nav-title">Importing Data and Building a Reusable Excel Workflow</span></a><a class="nav-item active" href="ch08-review.html" title="Chapter 8 review: Cleaning, Transforming, and Validating Data" aria-label="Chapter 8 review: Cleaning, Transforming, and Validating Data" aria-current="page"><span class="nav-num">8</span><span class="nav-title">Cleaning, Transforming, and Validating Data</span></a><a class="nav-item" href="ch09-review.html" title="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping" aria-label="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping"><span class="nav-num">9</span><span class="nav-title">Summarizing Data: Descriptive Statistics and Grouping</span></a><a class="nav-item" href="ch10-review.html" title="Chapter 10 review: Distributions, Variation, and Statistical Inference" aria-label="Chapter 10 review: Distributions, Variation, and Statistical Inference"><span class="nav-num">10</span><span class="nav-title">Distributions, Variation, and Statistical Inference</span></a><a class="nav-item" href="ch11-review.html" title="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring" aria-label="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring"><span class="nav-num">11</span><span class="nav-title">Data Visualization, Dashboards, Benchmarking, and Performance Monitoring</span></a><a class="nav-item" href="ch12-review.html" title="Chapter 12 review: Simple Linear Regression for Numerical Outcomes" aria-label="Chapter 12 review: Simple Linear Regression for Numerical Outcomes"><span class="nav-num">12</span><span class="nav-title">Simple Linear Regression for Numerical Outcomes</span></a><a class="nav-item" href="ch13-review.html" title="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant" aria-label="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant"><span class="nav-num">13</span><span class="nav-title">Multiple Linear Regression and Holding Factors Constant</span></a><a class="nav-item" href="ch14-review.html" title="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification" aria-label="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification"><span class="nav-num">14</span><span class="nav-title">Logistic Regression for Binary Outcomes and Risk Stratification</span></a><a class="nav-item" href="ch15-review.html" title="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication" aria-label="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication"><span class="nav-num">15</span><span class="nav-title">Applied Healthcare Analytics, Decision Support, and Capstone Communication</span></a></div><div class="sidebar-head"><span class="sidebar-head-text">Book</span></div><div class="nav-list"><a class="nav-item" href="ch08.html" title="Read the chapters" aria-label="Read the chapters"><span class="nav-num">↩</span><span class="nav-title">Read the chapters</span></a></div></nav>
+  <main class="content">
+    <p class="chapter-kicker">Chapter 8 · Review</p>
+    
+    <article class="prose study-page">
+      <h1>Chapter 8 review</h1>
+<p class="study-subtitle"><a href="ch08.html">Cleaning, Transforming, and Validating Data</a></p>
+<p class="study-lede">Use this page after you read the chapter. Answer from memory first, then check. <a href="study.html#method">How to study with these pages</a></p>
+<div class="study-dash" id="studyDash" hidden>
+  <div class="sd-stats"><div class="sd-stat" data-stat="core"><span class="sd-num">&ndash;</span><span class="sd-label">Core terms known</span></div><div class="sd-stat" data-stat="practice"><span class="sd-num">&ndash;</span><span class="sd-label">Problems checked</span></div><div class="sd-stat" data-stat="quiz"><span class="sd-num">&ndash;</span><span class="sd-label">Best quiz score</span></div><div class="sd-stat" data-stat="objectives"><span class="sd-num">&ndash;</span><span class="sd-label">Objectives marked Got it</span></div></div>
+  <div class="sd-actions">
+    <button type="button" class="gr-btn gr-btn-primary" id="startCards">Start flashcards</button>
+    <details class="study-more"><summary class="gr-btn gr-btn-ghost">More</summary>
+      <div class="study-more-menu">
+        <button type="button" id="studyPrint">Print study sheet</button>
+        <label class="study-check"><input type="checkbox" id="studyPrintAll"> Print all 18 terms, not only the 8 Core terms</label>
+        <button type="button" id="studyReset">Reset progress for this chapter</button>
+      </div>
+    </details>
+  </div>
+  <p class="sd-note">Progress is stored only in this browser.</p>
+</div>
+<div class="study-tabs" role="tablist" aria-label="Review activities" hidden><button type="button" role="tab" id="tab-flashcards" aria-controls="flashcards" aria-selected="false" tabindex="-1">Flashcards</button><button type="button" role="tab" id="tab-practice" aria-controls="practice" aria-selected="false" tabindex="-1">Practice problems</button><button type="button" role="tab" id="tab-quiz" aria-controls="quiz" aria-selected="false" tabindex="-1">Quiz</button><button type="button" role="tab" id="tab-objectives" aria-controls="objectives" aria-selected="false" tabindex="-1">Objectives</button><button type="button" role="tab" id="tab-big-ideas" aria-controls="big-ideas" aria-selected="false" tabindex="-1">Big ideas</button><button type="button" role="tab" id="tab-term-list" aria-controls="term-list" aria-selected="false" tabindex="-1">Term list</button></div>
+<section id="flashcards" class="study-panel" role="tabpanel" aria-labelledby="tab-flashcards">
+<h2>Key-term flashcards</h2>
+<p class="study-hint">State the definition in your own words before you flip each card, then mark whether you knew it. Start with the 8 Core terms, the ones the chapter's objectives and recap rely on most, and then move to all 18.</p>
+<div class="fc-app" id="flashcards-app" data-chapter="ch08"></div>
+<noscript><p class="study-hint">The flashcards need JavaScript. The term list below works without it.</p></noscript>
+<script type="application/json" id="studyData">{"chapter":"ch08","chapterUrl":"ch08.html","cards":[{"id":"validation","term":"Validation","def":"The set of checks that confirm the data means what the analyst thinks it\nmeans.","mdef":"The set of checks that confirm the data means what the analyst thinks it\nmeans.","core":true,"sec":{"id":"key-concepts","label":"Key concepts"}},{"id":"outlier","term":"Outlier","def":"A value far from the bulk of the data, which may be a valid extreme or\nan error.","mdef":"A value far from the bulk of the data, which may be a valid extreme or\nan error.","core":true,"sec":{"id":"outliers-unusually-distant-values","label":"Outliers: unusually distant values"}},{"id":"transformation","term":"Transformation","def":"Reshaping data into the form analysis needs without changing its\nmeaning.","mdef":"Reshaping data into the form analysis needs without changing its\nmeaning.","core":true,"sec":{"id":"transforming-without-distorting","label":"Transforming without distorting"}},{"id":"data-cleaning","term":"Data cleaning","def":"The work of making a dataset reliable and ready for analysis.","mdef":"The work of making a dataset reliable and ready for analysis.","core":true,"sec":{"id":"two-kinds-of-missing-value","label":"Two kinds of missing value"}},{"id":"structural-missing","term":"Structural missing","def":"A blank that is correct because the value does not apply to that record.","mdef":"A blank that is correct because the value does not apply to that record.","core":true,"sec":{"id":"two-kinds-of-missing-value","label":"Two kinds of missing value"}},{"id":"true-missing","term":"True missing","def":"A blank where a value should exist but was not recorded.","mdef":"A blank where a value should exist but was not recorded.","core":true,"sec":{"id":"two-kinds-of-missing-value","label":"Two kinds of missing value"}},{"id":"imputation","term":"Imputation","def":"Filling a true missing value with an estimated one, as a documented and\ndeliberate choice.","mdef":"Filling a true missing value with an estimated one, as a documented and\ndeliberate choice.","core":false,"sec":{"id":"two-kinds-of-missing-value","label":"Two kinds of missing value"}},{"id":"data-profiling","term":"Data profiling","def":"A quick first pass that describes each field’s count, range, and center\nbefore analysis.","mdef":"A quick first pass that describes each field’s count, range, and center\nbefore analysis.","core":false,"sec":{"id":"profiling-look-before-you-compute","label":"Profiling: look before you compute"}},{"id":"domain-check","term":"Domain check","def":"A validation that confirms a field holds only values from an allowed\nset, such as a flag of 0 or 1.","mdef":"A validation that confirms a field holds only values from an allowed\nset, such as a flag of 0 or 1.","core":false,"sec":{"id":"validation-is-a-battery-of-checks","label":"Validation is a battery of checks"}},{"id":"range-check","term":"Range check","def":"A validation that confirms a field’s values fall within an allowed\ninterval, such as a wait time of zero or more.","mdef":"A validation that confirms a field’s values fall within an allowed\ninterval, such as a wait time of zero or more.","core":false,"sec":{"id":"validation-is-a-battery-of-checks","label":"Validation is a battery of checks"}},{"id":"referential-integrity","term":"Referential integrity","def":"The property that every foreign key resolves to a record in its\ndimension table.","mdef":"The property that every foreign key resolves to a record in its\ndimension table.","core":false,"sec":{"id":"validation-is-a-battery-of-checks","label":"Validation is a battery of checks"}},{"id":"quartile","term":"Quartile","def":"A value that splits sorted data into quarters; Q1 is the 25th percentile\nand Q3 the 75th.","mdef":"A value that splits sorted data into quarters; Q1 is the 25th percentile\nand Q3 the 75th.","core":true,"sec":{"id":"outliers-unusually-distant-values","label":"Outliers: unusually distant values"}},{"id":"interquartile-range-iqr","term":"Interquartile range (IQR)","def":"The span of the middle half of the data, Q3 minus Q1.","mdef":"The span of the middle half of the data, Q3 minus Q1.","core":true,"sec":{"id":"outliers-unusually-distant-values","label":"Outliers: unusually distant values"}},{"id":"box-plot","term":"Box plot","def":"A chart that shows the median, the interquartile box, the whiskers, and\noutliers beyond the fence.","mdef":"A chart that shows the median, the interquartile box, the whiskers, and\noutliers beyond the fence.","core":false,"sec":{"id":"outliers-unusually-distant-values","label":"Outliers: unusually distant values"}},{"id":"capping","term":"Capping","def":"Replacing a value beyond a fence with the fence value, under a rule\nstated in advance, while keeping the raw value.","mdef":"Replacing a value beyond a fence with the fence value, under a rule\nstated in advance, while keeping the raw value.","core":false,"sec":{"id":"outliers-unusually-distant-values","label":"Outliers: unusually distant values"}},{"id":"z-score","term":"Z-score","def":"The number of standard deviations a value sits from the mean.","mdef":"The number of standard deviations a value sits from the mean.","core":false,"sec":{"id":"going-deeper","label":"Going deeper"}},{"id":"reproducibility","term":"Reproducibility","def":"The property that a cleaning process can be rerun to produce the same\nresult.","mdef":"The property that a cleaning process can be rerun to produce the same\nresult.","core":false,"sec":{"id":"going-deeper","label":"Going deeper"}},{"id":"winsorize","term":"Winsorize","def":"To replace values beyond chosen percentiles with those percentile\nvalues, reducing the influence of extremes.","mdef":"To replace values beyond chosen percentiles with those percentile\nvalues, reducing the influence of extremes.","core":false,"sec":{"id":"outliers-unusually-distant-values","label":"Outliers: unusually distant values"}}]}</script>
+</section>
+<section id="practice" class="study-panel" role="tabpanel" aria-labelledby="tab-practice">
+<h2>Practice problems</h2>
+<p class="study-hint">These are the chapter's Try It and Practice tasks. Work each one in Excel or on paper before you open the answer, then mark whether your result matched. The datasets are on the <a href="datasets.html">Datasets</a> page.</p>
+<div class="pp-list"><article class="pp-item" data-id="p-practice-a">
+<header class="pp-head"><h3>1. Practice A: validate the emergency-department file</h3><a class="pp-src" href="ch08.html#practice-a-validate-the-emergency-department-file">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Run the same profile, missingness read, validation battery, and
+outlier check on the emergency department (ED) file, to confirm that the
+method transfers.</p><details class="pp-steps"><summary>Show the full task</summary><ol type="1">
+<li>Open <a class="ds-ref" href="datasets/DS3_ed_throughput_clean.csv" download title="Download DS3_ed_throughput_clean.csv"><code>datasets/DS3_ed_throughput_clean.csv</code></a>, then choose
+<strong>File &gt; Save As</strong> and save a copy named
+<code>ch08_ed_quality.xlsx</code>.</li>
+<li>Click any cell inside the data, choose <strong>Insert &gt;
+Table</strong>, confirm <strong>My table has headers</strong>, and click
+<strong>OK</strong>. On the <strong>Table Design</strong> tab, set the
+<strong>Table Name</strong> to <code>ED</code>.</li>
+<li>Add a worksheet named <code>Quality</code>. In <code>A1</code> type
+<code>ED Data Quality Report</code>, then merge <code>A1:B1</code>, and
+format it bold, size 14, with a dark fill and white font.</li>
+<li>In <code>A3</code> type <code>Measure</code> and in <code>B3</code>
+type <code>Value</code>; make <code>A3:B3</code>
+<strong>Bold</strong>.</li>
+<li>In <code>A4</code> type <code>Total rows</code>; in <code>B4</code>
+enter <code>=ROWS(ED)</code>. It shows <code>18000</code>.</li>
+<li>In <code>A5</code> type <code>Mean LOS (min)</code>; in
+<code>B5</code> enter <code>=AVERAGE(ED[length_of_stay_minutes])</code>.
+It shows about <code>210</code>, the mean length of stay (LOS).</li>
+<li>In <code>A6</code> type <code>Median LOS</code>; in <code>B6</code>
+enter <code>=MEDIAN(ED[length_of_stay_minutes])</code>. It shows
+<code>190</code>; the mean above the median is consistent with right
+skew.</li>
+<li>In <code>A7</code> type <code>Shortest stay</code>; in
+<code>B7</code> enter <code>=MIN(ED[length_of_stay_minutes])</code>. It
+shows <code>74</code>.</li>
+<li>In <code>A8</code> type <code>Longest stay</code>; in
+<code>B8</code> enter <code>=MAX(ED[length_of_stay_minutes])</code>. It
+shows <code>1225</code>.</li>
+<li>In <code>A10</code> type <code>Missing LOS</code>; in
+<code>B10</code> enter
+<code>=COUNTBLANK(ED[length_of_stay_minutes])</code>. It shows
+<code>584</code>.</li>
+<li>In <code>A11</code> type <code>Left without being seen</code>; in
+<code>B11</code> enter
+<code>=COUNTIFS(ED[left_without_being_seen_flag], 1)</code>. It also
+shows <code>584</code>.</li>
+<li>Confirm that the two counts describe the same records. In
+<code>A12</code> type <code>LOS mismatches</code>; in <code>B12</code>
+enter<br />
+<code>=COUNTIFS(ED[left_without_being_seen_flag], 1, ED[length_of_stay_minutes], "&lt;&gt;") + COUNTIFS(ED[left_without_being_seen_flag], 0, ED[length_of_stay_minutes], "")</code><br />
+The first count finds left-without-being-seen encounters that do have a
+length of stay (<code>"&lt;&gt;"</code>, not blank); the second finds
+other encounters with a blank length of stay (<code>""</code>, blank).
+It returns <code>0</code>, so every missing length of stay belongs to a
+left-without-being-seen encounter: the missingness is structural.</li>
+<li>In <code>A13</code> type <code>Distinct encounter IDs</code>; in
+<code>B13</code> enter <code>=ROWS(UNIQUE(ED[encounter_id]))</code>. It
+shows <code>18000</code>, equal to the row count, so no key is
+duplicated.
+<ul>
+<li>To confirm that no key is blank either, enter
+<code>=COUNTBLANK(ED[encounter_id])</code> in any empty cell. It returns
+<code>0</code>.</li>
+</ul></li>
+<li>In <code>A14</code> type <code>Invalid triage levels</code>; in
+<code>B14</code> enter
+<code>=COUNTIFS(ED[triage_acuity], "&lt;1") + COUNTIFS(ED[triage_acuity], "&gt;5")</code>.
+The first count finds levels below <code>1</code> and the second finds
+levels above <code>5</code>. It shows <code>0</code>, so every triage
+level is a valid <code>1</code> through <code>5</code> (a domain
+check).</li>
+<li>In <code>A15</code> type <code>Negative LOS</code>; in
+<code>B15</code> enter
+<code>=COUNTIF(ED[length_of_stay_minutes], "&lt;0")</code>. It shows
+<code>0</code> (a range check).</li>
+<li>In <code>A16</code> type <code>Q1 LOS</code>; in <code>B16</code>
+enter <code>=QUARTILE.INC(ED[length_of_stay_minutes], 1)</code>. It
+shows <code>165</code>.</li>
+<li>In <code>A17</code> type <code>Q3 LOS</code>; in <code>B17</code>
+enter <code>=QUARTILE.INC(ED[length_of_stay_minutes], 3)</code>. It
+shows <code>227</code>.</li>
+<li>In <code>A18</code> type <code>Upper fence</code>; in
+<code>B18</code> enter <code>=B17 + 1.5*(B17-B16)</code>. It shows
+<code>320</code>.</li>
+<li>In <code>A19</code> type <code>Outliers beyond fence</code>; in
+<code>B19</code> enter
+<code>=COUNTIF(ED[length_of_stay_minutes], "&gt;"&amp;B18)</code>. It
+shows <code>780</code>.</li>
+<li>Apply <strong>All Borders</strong>, click the <strong>Select All
+button</strong>, choose <strong>AutoFit Column Width</strong>, and
+save.</li>
+</ol></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> The file holds
+<code>18000</code> encounters, and the <code>encounter_id</code> key is
+complete and unique. The mean length of stay is about <code>210</code>
+minutes and the median is <code>190</code>, consistent with right skew;
+the shortest stay is <code>74</code> minutes and the longest
+<code>1225</code>. The <code>584</code> missing lengths of stay match
+the <code>584</code> left-without-being-seen encounters, and the
+mismatch check returns <code>0</code>, so that missingness is
+structural. Triage levels are all valid <code>1</code> through
+<code>5</code> and no stay is negative. With Q1 = <code>165</code> and
+Q3 = <code>227</code>, the fence is <code>320</code> minutes, and
+<code>780</code> stays run past it.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-practice-b">
+<header class="pp-head"><h3>2. Practice B: flag the long ED stays and find their source</h3><a class="pp-src" href="ch08.html#practice-b-flag-the-long-ed-stays-and-find-their-source">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Return to <code>ch08_ed_quality.xlsx</code>, record the outlier test
+as a new column, then break the long stays down by disposition, with
+less guidance. This exercise names the functions and the cells and gives
+you values to check against, but leaves the formulas for you to
+build.</p><details class="pp-steps"><summary>Show the full task</summary><p>Goal: a flag column, a total of the long stays, a by-disposition
+breakdown, data bars, and a chart.</p>
+<ol type="1">
+<li>Click the first empty column header to the right of the
+<code>ED</code> Table and type <code>los_over_fence</code>.</li>
+<li>In the first cell of the new column, build an <code>=IF(...)</code>
+that returns a blank when <code>length_of_stay_minutes</code> is empty,
+a <code>1</code> when it is greater than the fence you computed in
+<code>B18</code>, and a <code>0</code> otherwise.
+<ul>
+<li><code>IF</code> takes a test, then the value when true, then the
+value when false, and the tests can nest: first test for the blank, then
+test against the fence.</li>
+<li>Lock the fence cell with an <strong>absolute reference</strong>
+(<code>Quality!$B$18</code>) so every row compares to the same
+value.</li>
+</ul></li>
+<li>On the <code>Quality</code> sheet, in <code>A21</code> type
+<code>Long stays flagged</code>; in <code>B21</code> total the column
+with <code>=COUNTIFS(ED[los_over_fence], 1)</code>.
+<ul>
+<li><strong>Check your work:</strong> it should total <code>780</code>,
+matching the outlier count from Practice A, step 19. If it totals far
+more than <code>780</code>, nearly every stay, the fence reference was
+not locked, so check for <code>Quality!$B$18</code>.</li>
+</ul></li>
+<li>Break the long stays down by disposition. In <code>A23</code> type
+<code>Disposition</code> and in <code>B23</code> type
+<code>Long stays</code>; select <code>A23:B23</code> and click
+<strong>Bold</strong>. In <code>A24:A28</code> type <code>Admit</code>,
+<code>Observe</code>, <code>Transfer</code>, <code>Home</code>, and
+<code>Eloped</code>, one per row.</li>
+<li>In <code>B24</code> enter
+<code>=COUNTIFS(ED[disposition], A24, ED[los_over_fence], 1)</code>,
+then drag the <strong>fill handle</strong> down to <code>B28</code>.
+<ul>
+<li>Keep <code>A24</code> relative (no dollar signs) so each row counts
+its own disposition.</li>
+</ul></li>
+<li>Select any cell in <code>A23:B28</code> and sort by
+<code>Long stays</code> from largest to smallest (<strong>Data &gt;
+Sort</strong>).</li>
+<li>Select <code>B24:B28</code> and apply <strong>Home &gt; Conditional
+Formatting &gt; Data Bars</strong>. Then select <code>A24:A28</code>,
+hold <code>Ctrl</code> (<code>Cmd</code> on macOS), also select
+<code>B24:B28</code>, choose <strong>Insert &gt; Charts &gt; Clustered
+Bar</strong>, and title it <code>Long stays by disposition</code>.</li>
+<li>Apply <strong>All Borders</strong>, click the <strong>Select All
+button</strong>, choose <strong>AutoFit Column Width</strong>, and save.
+<ul>
+<li><strong>Check your work:</strong> <code>Admit</code> tops the list
+with <code>589</code> long stays, followed by <code>Observe</code>
+(<code>135</code>) and <code>Transfer</code> (<code>56</code>);
+<code>Home</code> and <code>Eloped</code> show <code>0</code>, so the
+five add to <code>780</code>. In this teaching file, every long ED stay
+ends in an admission, an observation stay, or a transfer, and none in a
+discharge home. That pattern reflects boarding, patients held in the
+emergency department while they wait for an inpatient bed, so these long
+stays are a real operational signal rather than data errors. Read the
+clean split as a feature of this dataset, not a rule that holds in every
+hospital.</li>
+</ul></li>
+</ol>
+<div class="tryit" id="try-it-2">
+<p>In <a class="ds-ref" href="datasets/DS2_appointments_clean.csv" download title="Download DS2_appointments_clean.csv"><code>datasets/DS2_appointments_clean.csv</code></a>, the
+<code>copay_usd</code> field is blank in 38.7 percent of rows. You
+suspect the blanks are structural because telehealth visits may carry no
+copay. Propose a test of that idea, state exactly what you would count,
+and say what each result would tell you. If the telehealth test does not
+explain the blanks, name one other field you would profile next, and
+decide what to do with the blanks in each case.</p>
+</div></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> The
+<code>los_over_fence</code> column totals <code>780</code>. By
+disposition, <code>Admit</code> has <code>589</code> long stays,
+<code>Observe</code> <code>135</code>, and <code>Transfer</code>
+<code>56</code>, while <code>Home</code> and <code>Eloped</code> have
+<code>0</code>; the five add to <code>780</code>. If the flag totals far
+more than <code>780</code>, the fence cell was not locked with
+<code>Quality!$B$18</code>.</p></div></details>
+</article>
+<article class="pp-item" data-id="p-try-it-copay-tryit-2">
+<header class="pp-head"><h3>3. Try It: copay</h3><a class="pp-src" href="ch08.html#try-it-2">Open in the chapter</a></header>
+<div class="pp-task">
+<p>In <a class="ds-ref" href="datasets/DS2_appointments_clean.csv" download title="Download DS2_appointments_clean.csv"><code>datasets/DS2_appointments_clean.csv</code></a>, the
+<code>copay_usd</code> field is blank in 38.7 percent of rows. You
+suspect the blanks are structural because telehealth visits may carry no
+copay. Propose a test of that idea, state exactly what you would count,
+and say what each result would tell you. If the telehealth test does not
+explain the blanks, name one other field you would profile next, and
+decide what to do with the blanks in each case.</p>
+</div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p> First test the telehealth idea.
+Count the blank copays for telehealth and in-person visits, for example
+<code>=COUNTIFS(Appointments[telehealth_flag], 1, Appointments[copay_usd], "")</code>
+for telehealth and the matching count for <code>telehealth_flag</code>
+of <code>0</code>, then divide each by its group size. Both rates are
+about 39 percent, essentially equal, so the test rules out telehealth as
+the explanation. Ruling out one cause does not make the blanks true
+missing, so profile them by <code>payer_id</code> next, for example
+<code>=COUNTIFS(Appointments[payer_id], "PAY03", Appointments[copay_usd], "")</code>
+or a PivotTable of blank copays by payer. Three payers are blank on
+every row (PAY03 Traditional Medicare, PAY05 Managed Medicaid, and PAY08
+Workers Compensation and Other, together 12,687 rows, or 91 percent of
+the blanks), and self-pay PAY07 is blank on 43 percent. The missingness
+is therefore largely structural, tied to payer and benefit design rather
+than to a recording failure, because those plans carry coinsurance or no
+fixed copay. Leave the structural blanks empty and exclude them from any
+average copay; treat only the partial PAY07 pattern as a true gap to
+document and confirm with a data steward.</p></div></details>
+</article></div>
+</section>
+<section id="quiz" class="study-panel" role="tabpanel" aria-labelledby="tab-quiz">
+<h2>Practice quiz</h2>
+<p class="study-hint">10 questions that apply the chapter to new data. Choose an answer and check it to see why each option is right or wrong. Your best score is kept in this browser; the quiz is for practice and is not graded.</p>
+<div class="qz-app" id="quizApp"></div>
+<ol class="qz-static" id="quizStatic"><li class="qz-static-item"><p>In <code>DS7_registry_clean.csv</code>, <code>a1c_value</code> is blank for 6,370 of 10,000 patients. Of those blanks, 5,811 belong to patients with <code>diabetes_flag</code> of 0 and 559 belong to patients with <code>diabetes_flag</code> of 1. Which response fits the two kinds of missing value?</p>
+<ol type="A"><li>Leave the 5,811 blanks empty as structural, and make a documented decision about the 559</li><li>Treat all 6,370 blanks as true missing and impute an estimated A1c value for each of those patients</li><li>Fill all 6,370 blanks with 0 so that every patient has an A1c value on file</li><li>Delete the 559 patients with diabetes who lack a result, and keep the rest</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. An A1c result does not apply to a patient without diabetes, so those blanks are structural. A patient with diabetes should have a result, so the 559 blanks are true missing and need a documented decision.</li><li><strong>B.</strong> Most of these blanks are structural. Imputing an A1c for a patient without diabetes invents a test that was never done.</li><li><strong>C.</strong> A zero is a number, so it enters every average as if a real test had happened. Filling structural blanks with zero introduces an error.</li><li><strong>D.</strong> Silent deletion leaves no trace and shrinks the diabetes group. True missing values need a documented decision, not a quiet removal.</li></ul><p><a href="ch08.html#two-kinds-of-missing-value">Review in the chapter: Two kinds of missing value</a></p></div></details></li>
+<li class="qz-static-item"><p>In <code>DS4_inpatient_clean.csv</code>, 677 of 8,500 stays have <code>readmission_30d_flag</code> of 1, and <code>readmission_days</code> is blank for exactly the other 7,823 stays. Among the 677, the mean is about 14.3 days. A colleague fills the blanks with 0 and reports a mean of about 1.1 days. How should you read the 1.1?</p>
+<ol type="A"><li>It is a better estimate, because it now draws on every one of the 8,500 stays</li><li>It is distorted, because the zeros record readmissions that never happened</li><li>It is acceptable, provided the method section notes that blank cells were set to zero</li><li>It shows that the 7,823 blanks are true missing values that someone forgot to record</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> Using more rows does not help when 7,823 of them hold invented zeros. Those stays had no readmission, so they have no days to a readmission.</li><li><strong>B.</strong> Correct. The blanks are structural: a stay without a readmission has no days to readmission. The zeros enter the average as real events and pull 14.3 down to about 1.1 (9,657 total days divided by 8,500).</li><li><strong>C.</strong> Documenting a step does not repair it. The zeros still change what the field means, so the 1.1-day figure describes no real group of patients.</li><li><strong>D.</strong> The blanks match the 7,823 stays without a readmission exactly, which points to structural missing, not a recording gap.</li></ul><p><a href="ch08.html#two-kinds-of-missing-value">Review in the chapter: Two kinds of missing value</a></p></div></details></li>
+<li class="qz-static-item"><p>A new month&#39;s registry extract arrives. Before analysis, you profile the <code>bmi</code> column: <code>=ROWS(Registry)</code> returns 10,000, <code>=COUNT(Registry[bmi])</code> returns 9,120, <code>MIN</code> returns 0, <code>MAX</code> returns 52.2, and the mean and median are both near 29. Which conclusions does this profile support? Select all that apply.</p>
+<ol type="A"><li>About 880 rows have no BMI value, a gap to explain before analysis</li><li>A minimum BMI of 0 cannot be real, so at least one value needs a closer look</li><li>The maximum of 52.2 must be an error and should be removed before analysis</li><li>The similar mean and median show that no heap of repeated values exists</li><li>The profile has already cleaned the column, so the analysis can begin</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A and B.</strong></p><ul><li><strong>A.</strong> Correct. A count far shorter than the row count is a silent gap, and the next step is to decide whether those blanks are structural or true missing.</li><li><strong>B.</strong> Correct. Profiling surfaces impossible values at the minimum or maximum. A BMI of 0 is not a real measurement.</li><li><strong>C.</strong> A high value is not automatically an error, and profiling does not fix anything. The value can be examined later with the outlier fence.</li><li><strong>D.</strong> A heap is invisible in the mean and median. Only a frequency count, with <code>COUNTIF</code> or a PivotTable, reveals one.</li><li><strong>E.</strong> Profiling identifies where further checks are needed. It does not change or repair any value.</li></ul><p><a href="ch08.html#profiling-look-before-you-compute">Review in the chapter: Profiling: look before you compute</a></p></div></details></li>
+<li class="qz-static-item"><p>An inpatient extract lists <code>payer_id</code> PAY09 on 40 stays, but the payer dimension table holds only PAY01 through PAY06. Which check in the validation battery is designed to catch this problem?</p>
+<ol type="A"><li>A domain check that each <code>payer_id</code> value is from an allowed set</li><li>A referential integrity check against the payer dimension</li><li>A key uniqueness check on <code>payer_id</code> in the extract</li><li>A range check that <code>payer_id</code> falls in an interval</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> A domain check tests values against a fixed allowed set, such as 0 and 1. Here the question is whether each code resolves to a row in another table.</li><li><strong>B.</strong> Correct. Referential integrity confirms that every foreign key resolves to its dimension, so a code that points at nothing is flagged before any join.</li><li><strong>C.</strong> <code>payer_id</code> is not the key of the inpatient extract, and many stays share a payer. Uniqueness applies to the primary key, such as <code>discharge_id</code>.</li><li><strong>D.</strong> A range check tests a numeric interval, such as a wait time of zero or more. Payer codes are labels, not quantities.</li></ul><p><a href="ch08.html#validation-is-a-battery-of-checks">Review in the chapter: Validation is a battery of checks</a></p></div></details></li>
+<li class="qz-static-item"><p>A revised inpatient extract has 8,500 rows. <code>=COUNTBLANK(Inpatient[discharge_id])</code> returns 0, but <code>=ROWS(UNIQUE(Inpatient[discharge_id]))</code> returns 8,496. What does this result mean for a count of stays?</p>
+<ol type="A"><li>The key is complete and unique, so the count of 8,500 stays can be reported</li><li>Four rows have a blank key, so they should be filled before counting</li><li>Some keys repeat, so the stay count may be overstated</li><li><code>UNIQUE</code> drops four rows by design, so the difference can be ignored</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: C.</strong></p><ul><li><strong>A.</strong> Completeness passes, but uniqueness fails: 8,496 distinct values in 8,500 rows means some keys repeat.</li><li><strong>B.</strong> <code>COUNTBLANK</code> returned 0, so no key is blank. The gap between 8,496 and 8,500 comes from duplicated keys.</li><li><strong>C.</strong> Correct. Fewer distinct keys than rows means at least one <code>discharge_id</code> appears more than once. A duplicate key distorts counts without warning, so investigate the repeats first.</li><li><strong>D.</strong> <code>UNIQUE</code> returns each distinct value once. A difference from the row count is a signal of duplicates, not a feature to ignore.</li></ul><p><a href="ch08.html#validation-is-a-battery-of-checks">Review in the chapter: Validation is a battery of checks</a></p></div></details></li>
+<li class="qz-static-item"><p>For <code>total_charges_usd</code> in <code>DS4_inpatient_clean.csv</code>, <code>QUARTILE.INC</code> returns Q1 of about $8,115 and Q3 of about $22,825. Under the 1.5 times IQR rule, where is the upper fence?</p>
+<ol type="A"><li>About $37,535, which is Q3 plus one IQR</li><li>About $34,238, which is 1.5 times Q3</li><li>About $44,890, which is Q3 plus 1.5 times the IQR</li><li>About $30,180, which is Q1 plus 1.5 times the IQR</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: C.</strong></p><ul><li><strong>A.</strong> This adds the IQR once. The rule multiplies the IQR by 1.5 before adding it to Q3.</li><li><strong>B.</strong> The multiplier applies to the IQR, not to Q3 itself.</li><li><strong>C.</strong> Correct. The IQR is 22,825 minus 8,115, or 14,710, and 22,825 plus 1.5 times 14,710 is 44,890. In this file, 501 stays sit above it.</li><li><strong>D.</strong> The upper fence starts from Q3, the top of the middle half, not from Q1.</li></ul><p><a href="ch08.html#outliers-unusually-distant-values">Review in the chapter: Outliers: unusually distant values</a></p></div></details></li>
+<li class="qz-static-item"><p>Using the same charges (Q1 of about $8,115 and IQR of about $14,710), the lower fence is about negative $13,950. The smallest charge in the file is $1,500. How should you read the lower fence?</p>
+<ol type="A"><li>A negative fence shows an error in the charges, so the column should be recomputed</li><li>Every charge below $8,115 is a low outlier, because it falls below Q1</li><li>The fence should be raised to $0, and the rule rerun until it flags at least some low charges</li><li>No charge can fall below it, so in this file the rule flags only unusually high charges</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: D.</strong></p><ul><li><strong>A.</strong> The fence is arithmetic on the quartiles, not a data value. A negative fence is common for right-skewed amounts and says nothing about errors.</li><li><strong>B.</strong> Values below Q1 make up a quarter of the data by definition. Only values below the lower fence are flagged.</li><li><strong>C.</strong> Changing the fence to produce flags defeats the rule. The rule is stated in advance and applied as written.</li><li><strong>D.</strong> Correct. Charges are never negative and the minimum is $1,500, so no stay falls below the lower fence. On right-skewed data such as charges, the flags sit at the high end.</li></ul><p><a href="ch08.html#outliers-unusually-distant-values">Review in the chapter: Outliers: unusually distant values</a></p></div></details></li>
+<li class="qz-static-item"><p>To make the registry look tidier, an analyst plans to round every <code>a1c_value</code> to a whole number in the same column, so that 7.5 becomes 8 and 8.6 becomes 9. Which approach keeps the meaning of the data intact?</p>
+<ol type="A"><li>Round in place, because rounding is a standard step that does not affect analysis</li><li>Keep <code>a1c_value</code> unchanged, and place any rounded version in a new, clearly named column</li><li>Round in place, then delete any patients whose value changed by more than 0.4</li><li>Round in place, and keep a note of the change in an email to the team</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: B.</strong></p><ul><li><strong>A.</strong> Rounding moves a value across thresholds (7.5 becomes 8), which can shift a result. Silently rounding in the raw column changes meaning.</li><li><strong>B.</strong> Correct. Transform into a new column and keep the raw column in place, so every cleaned value traces back to the value it came from.</li><li><strong>C.</strong> This adds silent deletion to a silent change. Both alter the result and leave no trace of the original values.</li><li><strong>D.</strong> A note outside the workbook does not restore the overwritten values. The raw column is gone, so no value can be traced back.</li></ul><p><a href="ch08.html#transforming-without-distorting">Review in the chapter: Transforming without distorting</a></p></div></details></li>
+<li class="qz-static-item"><p>True or false: Deriving a new <code>length_of_stay_days</code> column from <code>admission_datetime</code> and <code>discharge_datetime</code>, while leaving both timestamp columns in place, is a transformation that changes the shape of the data but not its meaning.</p>
+<ol type="A"><li>True</li><li>False</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Deriving a new column from two timestamps is a standard transformation. The source columns stay untouched, so the derived value traces back to them.</li><li><strong>B.</strong> Deriving a column changes the shape of the data, not what the timestamps mean. Because the raw columns remain, every derived value can be checked against its source.</li></ul><p><a href="ch08.html#transforming-without-distorting">Review in the chapter: Transforming without distorting</a></p></div></details></li>
+<li class="qz-static-item"><p>Last month you flagged high inpatient charges by computing the fence once on a calculator and typing 1 into a flag column for each of the 501 stays above it. This month&#39;s file has new rows. Which change makes the flagging repeatable?</p>
+<ol type="A"><li>Repeat the same manual process each month and save a copy of every month&#39;s flags</li><li>Type last month&#39;s fence value into this month&#39;s file and flag the rows by hand again</li><li>Compute the fence with <code>QUARTILE.INC</code> in a cell and build the flag with a formula that refers to that cell</li><li>Paste the flags as values so that the flag column cannot change when the data update</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: C.</strong></p><ul><li><strong>A.</strong> Saved copies record past results but do not make the steps repeatable. Each month&#39;s manual typing can introduce new errors.</li><li><strong>B.</strong> A typed constant does not recalculate. The quartiles shift when rows change, so last month&#39;s fence no longer applies.</li><li><strong>C.</strong> Correct. When the fence and the flag are formulas over the Table, the same steps recalculate on new data, and every flag traces back to its source value.</li><li><strong>D.</strong> Pasting values freezes results, which is the opposite of repeatable. New rows would carry no flags at all.</li></ul><p><a href="ch08.html#transforming-without-distorting">Review in the chapter: Transforming without distorting</a></p></div></details></li></ol>
+<script type="application/json" id="quizData">{"items":[{"id":"ch08-q01","type":"mc","objective":1,"stem":"In \u003ccode>DS7_registry_clean.csv\u003c/code>, \u003ccode>a1c_value\u003c/code> is blank for 6,370 of 10,000 patients. Of those blanks, 5,811 belong to patients with \u003ccode>diabetes_flag\u003c/code> of 0 and 559 belong to patients with \u003ccode>diabetes_flag\u003c/code> of 1. Which response fits the two kinds of missing value?","options":[{"html":"Leave the 5,811 blanks empty as structural, and make a documented decision about the 559","correct":true,"feedback":"Correct. An A1c result does not apply to a patient without diabetes, so those blanks are structural. A patient with diabetes should have a result, so the 559 blanks are true missing and need a documented decision."},{"html":"Treat all 6,370 blanks as true missing and impute an estimated A1c value for each of those patients","correct":false,"feedback":"Most of these blanks are structural. Imputing an A1c for a patient without diabetes invents a test that was never done."},{"html":"Fill all 6,370 blanks with 0 so that every patient has an A1c value on file","correct":false,"feedback":"A zero is a number, so it enters every average as if a real test had happened. Filling structural blanks with zero introduces an error."},{"html":"Delete the 559 patients with diabetes who lack a result, and keep the rest","correct":false,"feedback":"Silent deletion leaves no trace and shrinks the diabetes group. True missing values need a documented decision, not a quiet removal."}],"sec":{"id":"two-kinds-of-missing-value","label":"Two kinds of missing value"}},{"id":"ch08-q02","type":"mc","objective":1,"stem":"In \u003ccode>DS4_inpatient_clean.csv\u003c/code>, 677 of 8,500 stays have \u003ccode>readmission_30d_flag\u003c/code> of 1, and \u003ccode>readmission_days\u003c/code> is blank for exactly the other 7,823 stays. Among the 677, the mean is about 14.3 days. A colleague fills the blanks with 0 and reports a mean of about 1.1 days. How should you read the 1.1?","options":[{"html":"It is a better estimate, because it now draws on every one of the 8,500 stays","correct":false,"feedback":"Using more rows does not help when 7,823 of them hold invented zeros. Those stays had no readmission, so they have no days to a readmission."},{"html":"It is distorted, because the zeros record readmissions that never happened","correct":true,"feedback":"Correct. The blanks are structural: a stay without a readmission has no days to readmission. The zeros enter the average as real events and pull 14.3 down to about 1.1 (9,657 total days divided by 8,500)."},{"html":"It is acceptable, provided the method section notes that blank cells were set to zero","correct":false,"feedback":"Documenting a step does not repair it. The zeros still change what the field means, so the 1.1-day figure describes no real group of patients."},{"html":"It shows that the 7,823 blanks are true missing values that someone forgot to record","correct":false,"feedback":"The blanks match the 7,823 stays without a readmission exactly, which points to structural missing, not a recording gap."}],"sec":{"id":"two-kinds-of-missing-value","label":"Two kinds of missing value"}},{"id":"ch08-q03","type":"ms","objective":2,"stem":"A new month&#39;s registry extract arrives. Before analysis, you profile the \u003ccode>bmi\u003c/code> column: \u003ccode>=ROWS(Registry)\u003c/code> returns 10,000, \u003ccode>=COUNT(Registry[bmi])\u003c/code> returns 9,120, \u003ccode>MIN\u003c/code> returns 0, \u003ccode>MAX\u003c/code> returns 52.2, and the mean and median are both near 29. Which conclusions does this profile support? Select all that apply.","options":[{"html":"About 880 rows have no BMI value, a gap to explain before analysis","correct":true,"feedback":"Correct. A count far shorter than the row count is a silent gap, and the next step is to decide whether those blanks are structural or true missing."},{"html":"A minimum BMI of 0 cannot be real, so at least one value needs a closer look","correct":true,"feedback":"Correct. Profiling surfaces impossible values at the minimum or maximum. A BMI of 0 is not a real measurement."},{"html":"The maximum of 52.2 must be an error and should be removed before analysis","correct":false,"feedback":"A high value is not automatically an error, and profiling does not fix anything. The value can be examined later with the outlier fence."},{"html":"The similar mean and median show that no heap of repeated values exists","correct":false,"feedback":"A heap is invisible in the mean and median. Only a frequency count, with \u003ccode>COUNTIF\u003c/code> or a PivotTable, reveals one."},{"html":"The profile has already cleaned the column, so the analysis can begin","correct":false,"feedback":"Profiling identifies where further checks are needed. It does not change or repair any value."}],"sec":{"id":"profiling-look-before-you-compute","label":"Profiling: look before you compute"}},{"id":"ch08-q04","type":"mc","objective":3,"stem":"An inpatient extract lists \u003ccode>payer_id\u003c/code> PAY09 on 40 stays, but the payer dimension table holds only PAY01 through PAY06. Which check in the validation battery is designed to catch this problem?","options":[{"html":"A domain check that each \u003ccode>payer_id\u003c/code> value is from an allowed set","correct":false,"feedback":"A domain check tests values against a fixed allowed set, such as 0 and 1. Here the question is whether each code resolves to a row in another table."},{"html":"A referential integrity check against the payer dimension","correct":true,"feedback":"Correct. Referential integrity confirms that every foreign key resolves to its dimension, so a code that points at nothing is flagged before any join."},{"html":"A key uniqueness check on \u003ccode>payer_id\u003c/code> in the extract","correct":false,"feedback":"\u003ccode>payer_id\u003c/code> is not the key of the inpatient extract, and many stays share a payer. Uniqueness applies to the primary key, such as \u003ccode>discharge_id\u003c/code>."},{"html":"A range check that \u003ccode>payer_id\u003c/code> falls in an interval","correct":false,"feedback":"A range check tests a numeric interval, such as a wait time of zero or more. Payer codes are labels, not quantities."}],"sec":{"id":"validation-is-a-battery-of-checks","label":"Validation is a battery of checks"}},{"id":"ch08-q05","type":"mc","objective":3,"stem":"A revised inpatient extract has 8,500 rows. \u003ccode>=COUNTBLANK(Inpatient[discharge_id])\u003c/code> returns 0, but \u003ccode>=ROWS(UNIQUE(Inpatient[discharge_id]))\u003c/code> returns 8,496. What does this result mean for a count of stays?","options":[{"html":"The key is complete and unique, so the count of 8,500 stays can be reported","correct":false,"feedback":"Completeness passes, but uniqueness fails: 8,496 distinct values in 8,500 rows means some keys repeat."},{"html":"Four rows have a blank key, so they should be filled before counting","correct":false,"feedback":"\u003ccode>COUNTBLANK\u003c/code> returned 0, so no key is blank. The gap between 8,496 and 8,500 comes from duplicated keys."},{"html":"Some keys repeat, so the stay count may be overstated","correct":true,"feedback":"Correct. Fewer distinct keys than rows means at least one \u003ccode>discharge_id\u003c/code> appears more than once. A duplicate key distorts counts without warning, so investigate the repeats first."},{"html":"\u003ccode>UNIQUE\u003c/code> drops four rows by design, so the difference can be ignored","correct":false,"feedback":"\u003ccode>UNIQUE\u003c/code> returns each distinct value once. A difference from the row count is a signal of duplicates, not a feature to ignore."}],"sec":{"id":"validation-is-a-battery-of-checks","label":"Validation is a battery of checks"}},{"id":"ch08-q06","type":"mc","objective":4,"stem":"For \u003ccode>total_charges_usd\u003c/code> in \u003ccode>DS4_inpatient_clean.csv\u003c/code>, \u003ccode>QUARTILE.INC\u003c/code> returns Q1 of about $8,115 and Q3 of about $22,825. Under the 1.5 times IQR rule, where is the upper fence?","options":[{"html":"About $37,535, which is Q3 plus one IQR","correct":false,"feedback":"This adds the IQR once. The rule multiplies the IQR by 1.5 before adding it to Q3."},{"html":"About $34,238, which is 1.5 times Q3","correct":false,"feedback":"The multiplier applies to the IQR, not to Q3 itself."},{"html":"About $44,890, which is Q3 plus 1.5 times the IQR","correct":true,"feedback":"Correct. The IQR is 22,825 minus 8,115, or 14,710, and 22,825 plus 1.5 times 14,710 is 44,890. In this file, 501 stays sit above it."},{"html":"About $30,180, which is Q1 plus 1.5 times the IQR","correct":false,"feedback":"The upper fence starts from Q3, the top of the middle half, not from Q1."}],"sec":{"id":"outliers-unusually-distant-values","label":"Outliers: unusually distant values"}},{"id":"ch08-q07","type":"mc","objective":4,"stem":"Using the same charges (Q1 of about $8,115 and IQR of about $14,710), the lower fence is about negative $13,950. The smallest charge in the file is $1,500. How should you read the lower fence?","options":[{"html":"A negative fence shows an error in the charges, so the column should be recomputed","correct":false,"feedback":"The fence is arithmetic on the quartiles, not a data value. A negative fence is common for right-skewed amounts and says nothing about errors."},{"html":"Every charge below $8,115 is a low outlier, because it falls below Q1","correct":false,"feedback":"Values below Q1 make up a quarter of the data by definition. Only values below the lower fence are flagged."},{"html":"The fence should be raised to $0, and the rule rerun until it flags at least some low charges","correct":false,"feedback":"Changing the fence to produce flags defeats the rule. The rule is stated in advance and applied as written."},{"html":"No charge can fall below it, so in this file the rule flags only unusually high charges","correct":true,"feedback":"Correct. Charges are never negative and the minimum is $1,500, so no stay falls below the lower fence. On right-skewed data such as charges, the flags sit at the high end."}],"sec":{"id":"outliers-unusually-distant-values","label":"Outliers: unusually distant values"}},{"id":"ch08-q08","type":"mc","objective":5,"stem":"To make the registry look tidier, an analyst plans to round every \u003ccode>a1c_value\u003c/code> to a whole number in the same column, so that 7.5 becomes 8 and 8.6 becomes 9. Which approach keeps the meaning of the data intact?","options":[{"html":"Round in place, because rounding is a standard step that does not affect analysis","correct":false,"feedback":"Rounding moves a value across thresholds (7.5 becomes 8), which can shift a result. Silently rounding in the raw column changes meaning."},{"html":"Keep \u003ccode>a1c_value\u003c/code> unchanged, and place any rounded version in a new, clearly named column","correct":true,"feedback":"Correct. Transform into a new column and keep the raw column in place, so every cleaned value traces back to the value it came from."},{"html":"Round in place, then delete any patients whose value changed by more than 0.4","correct":false,"feedback":"This adds silent deletion to a silent change. Both alter the result and leave no trace of the original values."},{"html":"Round in place, and keep a note of the change in an email to the team","correct":false,"feedback":"A note outside the workbook does not restore the overwritten values. The raw column is gone, so no value can be traced back."}],"sec":{"id":"transforming-without-distorting","label":"Transforming without distorting"}},{"id":"ch08-q09","type":"tf","objective":5,"stem":"True or false: Deriving a new \u003ccode>length_of_stay_days\u003c/code> column from \u003ccode>admission_datetime\u003c/code> and \u003ccode>discharge_datetime\u003c/code>, while leaving both timestamp columns in place, is a transformation that changes the shape of the data but not its meaning.","options":[{"html":"True","correct":true,"feedback":"Correct. Deriving a new column from two timestamps is a standard transformation. The source columns stay untouched, so the derived value traces back to them."},{"html":"False","correct":false,"feedback":"Deriving a column changes the shape of the data, not what the timestamps mean. Because the raw columns remain, every derived value can be checked against its source."}],"sec":{"id":"transforming-without-distorting","label":"Transforming without distorting"}},{"id":"ch08-q10","type":"mc","objective":6,"stem":"Last month you flagged high inpatient charges by computing the fence once on a calculator and typing 1 into a flag column for each of the 501 stays above it. This month&#39;s file has new rows. Which change makes the flagging repeatable?","options":[{"html":"Repeat the same manual process each month and save a copy of every month&#39;s flags","correct":false,"feedback":"Saved copies record past results but do not make the steps repeatable. Each month&#39;s manual typing can introduce new errors."},{"html":"Type last month&#39;s fence value into this month&#39;s file and flag the rows by hand again","correct":false,"feedback":"A typed constant does not recalculate. The quartiles shift when rows change, so last month&#39;s fence no longer applies."},{"html":"Compute the fence with \u003ccode>QUARTILE.INC\u003c/code> in a cell and build the flag with a formula that refers to that cell","correct":true,"feedback":"Correct. When the fence and the flag are formulas over the Table, the same steps recalculate on new data, and every flag traces back to its source value."},{"html":"Paste the flags as values so that the flag column cannot change when the data update","correct":false,"feedback":"Pasting values freezes results, which is the opposite of repeatable. New rows would carry no flags at all."}],"sec":{"id":"transforming-without-distorting","label":"Transforming without distorting"}}],"objectives":["Distinguish structural missing data from true missing data, and choose the appropriate response to each.","Profile a dataset with counts and summary statistics before you analyze it.","Run a validation battery: row counts, key uniqueness, domain and range, and referential checks.","Detect outliers with the 1.5 times IQR (interquartile range) rule and decide what to do with them.","Transform fields safely without changing what the data means.","Build cleaning steps you can trust and repeat."],"chapterUrl":"ch08.html"}</script>
+</section>
+<section id="objectives" class="study-panel printable" role="tabpanel" aria-labelledby="tab-objectives">
+<h2>Can you do this?</h2>
+<p class="study-hint">For each objective, decide whether you could do it now without the chapter open. For any you mark Not yet, follow its link back to the chapter.</p>
+<ol class="study-objectives" id="studyObjectives"><li data-id="o1-10j8zdq"><span class="obj-text">Distinguish structural missing data from true missing data, and
+choose the appropriate response to each.<a class="obj-link" href="ch08.html#two-kinds-of-missing-value">Review in the chapter: Two kinds of missing value</a></span></li><li data-id="o2-1pe34pc"><span class="obj-text">Profile a dataset with counts and summary statistics before you
+analyze it.<a class="obj-link" href="ch08.html#profiling-look-before-you-compute">Review in the chapter: Profiling: look before you compute</a></span></li><li data-id="o3-a3li6f"><span class="obj-text">Run a validation battery: row counts, key uniqueness, domain and
+range, and referential checks.<a class="obj-link" href="ch08.html#validation-is-a-battery-of-checks">Review in the chapter: Validation is a battery of checks</a></span></li><li data-id="o4-1oi6mxy"><span class="obj-text">Detect outliers with the 1.5 times IQR (interquartile range) rule
+and decide what to do with them.<a class="obj-link" href="ch08.html#outliers-unusually-distant-values">Review in the chapter: Outliers: unusually distant values</a></span></li><li data-id="o5-v5ery8"><span class="obj-text">Transform fields safely without changing what the data means.<a class="obj-link" href="ch08.html#transforming-without-distorting">Review in the chapter: Transforming without distorting</a></span></li><li data-id="o6-1q1rpa0"><span class="obj-text">Build cleaning steps you can trust and repeat.</span></li></ol>
+<p class="study-summary" id="objSummary" aria-live="polite"></p>
+</section>
+<section id="big-ideas" class="study-panel printable" role="tabpanel" aria-labelledby="tab-big-ideas">
+<h2>Big ideas</h2>
+<p class="study-hint">Before you read each point, try to state the chapter's main ideas from memory.</p>
+<ul class="study-recap"><li>Cleaning makes data reliable, not merely tidy; a neat file can still
+be wrong, and a file full of blanks can be correct.</li><li>Structural missing means “not applicable” and must stay blank; true
+missing is a real gap that needs a documented decision, never a silent
+fill.</li><li>Profile each field with counts and summary statistics first, to
+surface impossible values, heaps, and gaps before you compute.</li><li>A short validation battery, row counts, key completeness and
+uniqueness, domain and range, and referential checks, catches most
+problems; the 1.5 times IQR rule flags outliers, which sit far from the
+rest and may be valid or erroneous.</li><li>Transform the shape of data, never its meaning; keep the raw data
+traceable and write cleaning as repeatable steps.</li></ul>
+</section>
+<section id="term-list" class="study-panel printable study-terms-section" role="tabpanel" aria-labelledby="tab-term-list">
+<h2><span class="t-all">All key terms</span><span class="t-core">Core key terms</span></h2>
+<p class="study-hint">Terms marked Core are the ones to learn first. Each link opens the section of the chapter that teaches the term.</p>
+<div class="table-wrap"><table class="study-terms"><thead><tr><th scope="col">Term</th><th scope="col">Definition</th><th scope="col">Taught in</th></tr></thead><tbody><tr class="is-core"><td class="st-term"><strong>Validation</strong> <span class="core-badge">Core</span></td><td>The set of checks that confirm the data means what the analyst thinks it
+means.</td><td class="st-src"><a href="ch08.html#key-concepts">Key concepts</a></td></tr><tr class="is-core"><td class="st-term"><strong>Outlier</strong> <span class="core-badge">Core</span></td><td>A value far from the bulk of the data, which may be a valid extreme or
+an error.</td><td class="st-src"><a href="ch08.html#outliers-unusually-distant-values">Outliers: unusually distant values</a></td></tr><tr class="is-core"><td class="st-term"><strong>Transformation</strong> <span class="core-badge">Core</span></td><td>Reshaping data into the form analysis needs without changing its
+meaning.</td><td class="st-src"><a href="ch08.html#transforming-without-distorting">Transforming without distorting</a></td></tr><tr class="is-core"><td class="st-term"><strong>Data cleaning</strong> <span class="core-badge">Core</span></td><td>The work of making a dataset reliable and ready for analysis.</td><td class="st-src"><a href="ch08.html#two-kinds-of-missing-value">Two kinds of missing value</a></td></tr><tr class="is-core"><td class="st-term"><strong>Structural missing</strong> <span class="core-badge">Core</span></td><td>A blank that is correct because the value does not apply to that record.</td><td class="st-src"><a href="ch08.html#two-kinds-of-missing-value">Two kinds of missing value</a></td></tr><tr class="is-core"><td class="st-term"><strong>True missing</strong> <span class="core-badge">Core</span></td><td>A blank where a value should exist but was not recorded.</td><td class="st-src"><a href="ch08.html#two-kinds-of-missing-value">Two kinds of missing value</a></td></tr><tr><td class="st-term"><strong>Imputation</strong></td><td>Filling a true missing value with an estimated one, as a documented and
+deliberate choice.</td><td class="st-src"><a href="ch08.html#two-kinds-of-missing-value">Two kinds of missing value</a></td></tr><tr><td class="st-term"><strong>Data profiling</strong></td><td>A quick first pass that describes each field’s count, range, and center
+before analysis.</td><td class="st-src"><a href="ch08.html#profiling-look-before-you-compute">Profiling: look before you compute</a></td></tr><tr><td class="st-term"><strong>Domain check</strong></td><td>A validation that confirms a field holds only values from an allowed
+set, such as a flag of 0 or 1.</td><td class="st-src"><a href="ch08.html#validation-is-a-battery-of-checks">Validation is a battery of checks</a></td></tr><tr><td class="st-term"><strong>Range check</strong></td><td>A validation that confirms a field’s values fall within an allowed
+interval, such as a wait time of zero or more.</td><td class="st-src"><a href="ch08.html#validation-is-a-battery-of-checks">Validation is a battery of checks</a></td></tr><tr><td class="st-term"><strong>Referential integrity</strong></td><td>The property that every foreign key resolves to a record in its
+dimension table.</td><td class="st-src"><a href="ch08.html#validation-is-a-battery-of-checks">Validation is a battery of checks</a></td></tr><tr class="is-core"><td class="st-term"><strong>Quartile</strong> <span class="core-badge">Core</span></td><td>A value that splits sorted data into quarters; Q1 is the 25th percentile
+and Q3 the 75th.</td><td class="st-src"><a href="ch08.html#outliers-unusually-distant-values">Outliers: unusually distant values</a></td></tr><tr class="is-core"><td class="st-term"><strong>Interquartile range (IQR)</strong> <span class="core-badge">Core</span></td><td>The span of the middle half of the data, Q3 minus Q1.</td><td class="st-src"><a href="ch08.html#outliers-unusually-distant-values">Outliers: unusually distant values</a></td></tr><tr><td class="st-term"><strong>Box plot</strong></td><td>A chart that shows the median, the interquartile box, the whiskers, and
+outliers beyond the fence.</td><td class="st-src"><a href="ch08.html#outliers-unusually-distant-values">Outliers: unusually distant values</a></td></tr><tr><td class="st-term"><strong>Capping</strong></td><td>Replacing a value beyond a fence with the fence value, under a rule
+stated in advance, while keeping the raw value.</td><td class="st-src"><a href="ch08.html#outliers-unusually-distant-values">Outliers: unusually distant values</a></td></tr><tr><td class="st-term"><strong>Z-score</strong></td><td>The number of standard deviations a value sits from the mean.</td><td class="st-src"><a href="ch08.html#going-deeper">Going deeper</a></td></tr><tr><td class="st-term"><strong>Reproducibility</strong></td><td>The property that a cleaning process can be rerun to produce the same
+result.</td><td class="st-src"><a href="ch08.html#going-deeper">Going deeper</a></td></tr><tr><td class="st-term"><strong>Winsorize</strong></td><td>To replace values beyond chosen percentiles with those percentile
+values, reducing the influence of extremes.</td><td class="st-src"><a href="ch08.html#outliers-unusually-distant-values">Outliers: unusually distant values</a></td></tr></tbody></table></div>
+</section>
+    </article>
+    <div class="page-nav review-nav"><a class="pn prev" href="ch07-review.html"><span class="pn-dir">Previous review</span><span class="pn-title">Chapter 7 review</span></a><a class="pn pn-mid" href="ch08.html"><span class="pn-dir">Back to the chapter</span><span class="pn-title">Chapter 8: Cleaning, Transforming, and Validating Data</span></a><a class="pn next" href="ch09-review.html"><span class="pn-dir">Next review</span><span class="pn-title">Chapter 9 review</span></a></div>
+  </main>
+  
+</div>
+<footer class="site-footer">
+  <div class="footer-links"><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">License</a><a href="https://github.com/Yar177/intro-to-HDA-site" rel="noopener" target="_blank">Source</a><a href="index.html#reuse">Cite &amp; reuse</a><a href="changelog.html">Changelog</a><a href="errata.html">Errata</a><a href="author.html">About the author</a><a href="glossary.html">Glossary</a><a href="study.html">Study tools</a><a href="data-dictionaries.html">Data dictionaries</a><a href="instructor.html">Instructor resources</a></div>
+  <div class="footer-badges"><a class="license-badge" href="https://creativecommons.org/licenses/by/4.0/" rel="license">Text: CC BY 4.0</a><span class="license-badge">Code: MIT</span><a class="license-badge doi-badge" href="https://doi.org/10.5281/zenodo.23327956" rel="noopener" target="_blank">DOI: 10.5281/zenodo.23327956</a></div>
+  <p>Introduction to Healthcare Data Analytics</p>
+    <p class="muted">First Edition</p>
+  <p class="muted">Copyright &copy; 2026 Dr. Hoshiar J Sher. Text licensed CC BY 4.0; code MIT.</p>
+</footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement;var n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script>
+<script src="assets/lightbox.js" defer></script>
+<script src="assets/sidebars.js" defer></script>
+<script src="assets/study.js" defer></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var el = document.getElementById('pagefind-search');
+  if (el && window.PagefindUI) { new PagefindUI({ element: el, showSubResults: true, showImages: false, excerptLength: 15 }); }
+  // Search toggle: bar hidden by default, expands on icon click.
+  var toggle = document.getElementById('searchToggle');
+  var wrap = toggle ? toggle.parentElement.querySelector('.search-wrap') : null;
+  var input = el ? el.querySelector('input.pagefind-ui__search-input') : null;
+  if (!toggle || !wrap || !input) return;
+  var nav = toggle.parentElement;
+  function setOpen(open) {
+    wrap.classList.toggle('open', open);
+    nav.classList.toggle('search-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close search' : 'Open search');
+    if (open) { input.focus(); }
+    else {
+      input.value = '';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.blur();
+    }
+  }
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setOpen(!wrap.classList.contains('open'));
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (wrap.classList.contains('open') && !input.value &&
+        !wrap.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.cite-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var t = btn.getAttribute('data-bibtex') || '';
+      var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy BibTeX'; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(done, done); }
+      else { done(); }
+    });
+  });
+  var bar = document.getElementById('readingProgressBar');
+  if (bar) {
+    var onScroll = function () {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    };
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+});
+</script>
+</body>
+</html>

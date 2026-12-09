@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 9 review — Introduction to Healthcare Data Analytics</title>
+<meta name="description" content="Chapter 9 review for Summarizing Data: Descriptive Statistics and Grouping: flashcards for 23 key terms, 3 practice problems with answers, and a…">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Hoshiar J Sher, EdD">
+<link rel="canonical" href="https://yar177.github.io/intro-to-HDA-site/ch09-review.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Introduction to Healthcare Data Analytics">
+<meta property="og:title" content="Chapter 9 review — Introduction to Healthcare Data Analytics">
+<meta property="og:description" content="Chapter 9 review for Summarizing Data: Descriptive Statistics and Grouping: flashcards for 23 key terms, 3 practice problems with answers, and a…">
+<meta property="og:url" content="https://yar177.github.io/intro-to-HDA-site/ch09-review.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/lightbox.css">
+<link rel="stylesheet" href="pagefind/pagefind-ui.css">
+<script src="pagefind/pagefind-ui.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1F4E79">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Chapter 9 review","description":"Chapter 9 review for Summarizing Data: Descriptive Statistics and Grouping: flashcards for 23 key terms, 3 practice problems with answers, and a…","url":"https://yar177.github.io/intro-to-HDA-site/ch09-review.html","isPartOf":{"@type":"Book","name":"Introduction to Healthcare Data Analytics","doi":"10.5281/zenodo.23327956"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MCZME7BHKK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MCZME7BHKK',{anonymize_ip:true});</script>
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{if(localStorage.getItem('sidebarCollapsed')==='1'){document.documentElement.classList.add('sidebar-collapsed');}if(localStorage.getItem('tocCollapsed')==='1'){document.documentElement.classList.add('toc-collapsed');}}catch(e){}})();</script>
+</head>
+<body data-pagefind-ignore="all">
+<header class="site-header">
+  <a class="brand" href="index.html">Introduction to Healthcare Data Analytics</a>
+  <nav class="header-nav"><a class="hlink" href="index.html">Home</a><a class="hlink" href="datasets.html">Datasets</a><a class="hlink hlink-mode" href="ch09.html" title="Return to reading the book"><svg class="hlink-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>Read</a><button class="search-toggle" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="pagefind-search" title="Search">
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+</button><div class="search-wrap"><div id="pagefind-search" role="search"></div></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+<svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+</button></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="siteSidebar" aria-label="Chapter reviews"><div class="sidebar-head"><span class="sidebar-head-text">Chapter reviews</span><button class="rail-toggle sidebar-toggle" id="sidebarToggle" type="button" aria-label="Collapse contents panel" aria-expanded="true" aria-controls="siteSidebar" title="Collapse contents panel"><span aria-hidden="true">&#8249;</span></button></div><div class="nav-list"><a class="nav-item" href="study.html" title="Study tools" aria-label="Study tools"><span class="nav-num">★</span><span class="nav-title">Study tools</span></a><a class="nav-item" href="final-guide.html" title="Final exam study guide" aria-label="Final exam study guide"><span class="nav-num">✓</span><span class="nav-title">Final exam study guide</span></a><a class="nav-item" href="ch01-review.html" title="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters" aria-label="Chapter 1 review: What Healthcare Data Analytics Is and Why It Matters"><span class="nav-num">1</span><span class="nav-title">What Healthcare Data Analytics Is and Why It Matters</span></a><a class="nav-item" href="ch02-review.html" title="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources" aria-label="Chapter 2 review: Understanding Healthcare Systems, Stakeholders, and Data Sources"><span class="nav-num">2</span><span class="nav-title">Understanding Healthcare Systems, Stakeholders, and Data Sources</span></a><a class="nav-item" href="ch03-review.html" title="Chapter 3 review: Excel as the Analyst&#39;s Workbench" aria-label="Chapter 3 review: Excel as the Analyst&#39;s Workbench"><span class="nav-num">3</span><span class="nav-title">Excel as the Analyst&#39;s Workbench</span></a><a class="nav-item" href="ch04-review.html" title="Chapter 4 review: Working with Data: Structure, Measures, and Study Design" aria-label="Chapter 4 review: Working with Data: Structure, Measures, and Study Design"><span class="nav-num">4</span><span class="nav-title">Working with Data: Structure, Measures, and Study Design</span></a><a class="nav-item" href="ch05-review.html" title="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics" aria-label="Chapter 5 review: Healthcare Coding, Terminology, Governance, Privacy, and Ethics"><span class="nav-num">5</span><span class="nav-title">Healthcare Coding, Terminology, Governance, Privacy, and Ethics</span></a><a class="nav-item" href="ch06-review.html" title="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts" aria-label="Chapter 6 review: Excel Foundations: Formulas, Functions, References, and Charts"><span class="nav-num">6</span><span class="nav-title">Excel Foundations: Formulas, Functions, References, and Charts</span></a><a class="nav-item" href="ch07-review.html" title="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow" aria-label="Chapter 7 review: Importing Data and Building a Reusable Excel Workflow"><span class="nav-num">7</span><span class="nav-title">Importing Data and Building a Reusable Excel Workflow</span></a><a class="nav-item" href="ch08-review.html" title="Chapter 8 review: Cleaning, Transforming, and Validating Data" aria-label="Chapter 8 review: Cleaning, Transforming, and Validating Data"><span class="nav-num">8</span><span class="nav-title">Cleaning, Transforming, and Validating Data</span></a><a class="nav-item active" href="ch09-review.html" title="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping" aria-label="Chapter 9 review: Summarizing Data: Descriptive Statistics and Grouping" aria-current="page"><span class="nav-num">9</span><span class="nav-title">Summarizing Data: Descriptive Statistics and Grouping</span></a><a class="nav-item" href="ch10-review.html" title="Chapter 10 review: Distributions, Variation, and Statistical Inference" aria-label="Chapter 10 review: Distributions, Variation, and Statistical Inference"><span class="nav-num">10</span><span class="nav-title">Distributions, Variation, and Statistical Inference</span></a><a class="nav-item" href="ch11-review.html" title="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring" aria-label="Chapter 11 review: Data Visualization, Dashboards, Benchmarking, and Performance Monitoring"><span class="nav-num">11</span><span class="nav-title">Data Visualization, Dashboards, Benchmarking, and Performance Monitoring</span></a><a class="nav-item" href="ch12-review.html" title="Chapter 12 review: Simple Linear Regression for Numerical Outcomes" aria-label="Chapter 12 review: Simple Linear Regression for Numerical Outcomes"><span class="nav-num">12</span><span class="nav-title">Simple Linear Regression for Numerical Outcomes</span></a><a class="nav-item" href="ch13-review.html" title="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant" aria-label="Chapter 13 review: Multiple Linear Regression and Holding Factors Constant"><span class="nav-num">13</span><span class="nav-title">Multiple Linear Regression and Holding Factors Constant</span></a><a class="nav-item" href="ch14-review.html" title="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification" aria-label="Chapter 14 review: Logistic Regression for Binary Outcomes and Risk Stratification"><span class="nav-num">14</span><span class="nav-title">Logistic Regression for Binary Outcomes and Risk Stratification</span></a><a class="nav-item" href="ch15-review.html" title="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication" aria-label="Chapter 15 review: Applied Healthcare Analytics, Decision Support, and Capstone Communication"><span class="nav-num">15</span><span class="nav-title">Applied Healthcare Analytics, Decision Support, and Capstone Communication</span></a></div><div class="sidebar-head"><span class="sidebar-head-text">Book</span></div><div class="nav-list"><a class="nav-item" href="ch09.html" title="Read the chapters" aria-label="Read the chapters"><span class="nav-num">↩</span><span class="nav-title">Read the chapters</span></a></div></nav>
+  <main class="content">
+    <p class="chapter-kicker">Chapter 9 · Review</p>
+    
+    <article class="prose study-page">
+      <h1>Chapter 9 review</h1>
+<p class="study-subtitle"><a href="ch09.html">Summarizing Data: Descriptive Statistics and Grouping</a></p>
+<p class="study-lede">Use this page after you read the chapter. Answer from memory first, then check. <a href="study.html#method">How to study with these pages</a></p>
+<div class="study-dash" id="studyDash" hidden>
+  <div class="sd-stats"><div class="sd-stat" data-stat="core"><span class="sd-num">&ndash;</span><span class="sd-label">Core terms known</span></div><div class="sd-stat" data-stat="practice"><span class="sd-num">&ndash;</span><span class="sd-label">Problems checked</span></div><div class="sd-stat" data-stat="quiz"><span class="sd-num">&ndash;</span><span class="sd-label">Best quiz score</span></div><div class="sd-stat" data-stat="objectives"><span class="sd-num">&ndash;</span><span class="sd-label">Objectives marked Got it</span></div></div>
+  <div class="sd-actions">
+    <button type="button" class="gr-btn gr-btn-primary" id="startCards">Start flashcards</button>
+    <details class="study-more"><summary class="gr-btn gr-btn-ghost">More</summary>
+      <div class="study-more-menu">
+        <button type="button" id="studyPrint">Print study sheet</button>
+        <label class="study-check"><input type="checkbox" id="studyPrintAll"> Print all 23 terms, not only the 9 Core terms</label>
+        <button type="button" id="studyReset">Reset progress for this chapter</button>
+      </div>
+    </details>
+  </div>
+  <p class="sd-note">Progress is stored only in this browser.</p>
+</div>
+<div class="study-tabs" role="tablist" aria-label="Review activities" hidden><button type="button" role="tab" id="tab-flashcards" aria-controls="flashcards" aria-selected="false" tabindex="-1">Flashcards</button><button type="button" role="tab" id="tab-practice" aria-controls="practice" aria-selected="false" tabindex="-1">Practice problems</button><button type="button" role="tab" id="tab-quiz" aria-controls="quiz" aria-selected="false" tabindex="-1">Quiz</button><button type="button" role="tab" id="tab-objectives" aria-controls="objectives" aria-selected="false" tabindex="-1">Objectives</button><button type="button" role="tab" id="tab-big-ideas" aria-controls="big-ideas" aria-selected="false" tabindex="-1">Big ideas</button><button type="button" role="tab" id="tab-term-list" aria-controls="term-list" aria-selected="false" tabindex="-1">Term list</button></div>
+<section id="flashcards" class="study-panel" role="tabpanel" aria-labelledby="tab-flashcards">
+<h2>Key-term flashcards</h2>
+<p class="study-hint">State the definition in your own words before you flip each card, then mark whether you knew it. Start with the 9 Core terms, the ones the chapter's objectives and recap rely on most, and then move to all 23.</p>
+<div class="fc-app" id="flashcards-app" data-chapter="ch09"></div>
+<noscript><p class="study-hint">The flashcards need JavaScript. The term list below works without it.</p></noscript>
+<script type="application/json" id="studyData">{"chapter":"ch09","chapterUrl":"ch09.html","cards":[{"id":"descriptive-statistics","term":"Descriptive statistics","def":"Numbers that summarize the count, center, spread, and shape of a column.","mdef":"Numbers that summarize the count, center, spread, and shape of a column.","core":false,"sec":{"id":"start-with-the-count","label":"Start with the count"}},{"id":"sample-size-n","term":"Sample size (n)","def":"The number of records from which a statistic is computed.","mdef":"The number of records from which a statistic is computed.","core":false,"sec":{"id":"start-with-the-count","label":"Start with the count"}},{"id":"inferential-statistics","term":"Inferential statistics","def":"Methods that use a sample to draw conclusions about a larger population\nor ongoing process, with a stated uncertainty.","mdef":"Methods that use a sample to draw conclusions about a larger population\nor ongoing process, with a stated uncertainty.","core":false,"sec":{"id":"descriptive-and-inferential-statistics","label":"Descriptive and inferential statistics"}},{"id":"frequency-table","term":"Frequency table","def":"A table that lists each category of a field with the number of records\nin that category.","mdef":"A table that lists each category of a field with the number of records\nin that category.","core":true,"sec":{"id":"summarizing-a-category-frequency-tables-and-rates","label":"Summarizing a category: frequency tables and rates"}},{"id":"relative-frequency","term":"Relative frequency","def":"A category’s count divided by the total, usually expressed as a\npercentage.","mdef":"A category’s count divided by the total, usually expressed as a\npercentage.","core":false,"sec":{"id":"summarizing-a-category-frequency-tables-and-rates","label":"Summarizing a category: frequency tables and rates"}},{"id":"mode","term":"Mode","def":"The most frequent category or value in a column.","mdef":"The most frequent category or value in a column.","core":false,"sec":{"id":"summarizing-a-category-frequency-tables-and-rates","label":"Summarizing a category: frequency tables and rates"}},{"id":"flag","term":"Flag","def":"A column coded 1 when an event occurred and 0 when it did not, so that\nits average is a rate.","mdef":"A column coded 1 when an event occurred and 0 when it did not, so that\nits average is a rate.","core":true,"sec":{"id":"summarizing-a-category-frequency-tables-and-rates","label":"Summarizing a category: frequency tables and rates"}},{"id":"mean","term":"Mean","def":"The sum of the values divided by their count.","mdef":"The sum of the values divided by their count.","core":true,"sec":{"id":"the-center-mean-median-and-mode","label":"The center: mean, median, and mode"}},{"id":"median","term":"Median","def":"The middle value of sorted data, with half the records at or below it\nand half at or above it.","mdef":"The middle value of sorted data, with half the records at or below it\nand half at or above it.","core":true,"sec":{"id":"the-center-mean-median-and-mode","label":"The center: mean, median, and mode"}},{"id":"top-box-score","term":"Top-box score","def":"The percentage of survey responses in the most favorable category of a\nrating scale.","mdef":"The percentage of survey responses in the most favorable category of a\nrating scale.","core":false,"sec":{"id":"the-center-mean-median-and-mode","label":"The center: mean, median, and mode"}},{"id":"range","term":"Range","def":"The largest value minus the smallest value.","mdef":"The largest value minus the smallest value.","core":true,"sec":{"id":"spread-how-far-the-values-scatter","label":"Spread: how far the values scatter"}},{"id":"percentile","term":"Percentile","def":"The value at or below which a given percentage of the data falls.","mdef":"The value at or below which a given percentage of the data falls.","core":true,"sec":{"id":"spread-how-far-the-values-scatter","label":"Spread: how far the values scatter"}},{"id":"standard-deviation","term":"Standard deviation","def":"The square root of the variance, expressing the typical distance of\nvalues from the mean in the units of the data.","mdef":"The square root of the variance, expressing the typical distance of\nvalues from the mean in the units of the data.","core":true,"sec":{"id":"spread-how-far-the-values-scatter","label":"Spread: how far the values scatter"}},{"id":"variance","term":"Variance","def":"The average squared distance of values from the mean, computed with n\nminus 1 for a sample.","mdef":"The average squared distance of values from the mean, computed with n\nminus 1 for a sample.","core":false,"sec":{"id":"spread-how-far-the-values-scatter","label":"Spread: how far the values scatter"}},{"id":"five-number-summary","term":"Five-number summary","def":"The minimum, first quartile, median, third quartile, and maximum of a\ncolumn.","mdef":"The minimum, first quartile, median, third quartile, and maximum of a\ncolumn.","core":false,"sec":{"id":"spread-how-far-the-values-scatter","label":"Spread: how far the values scatter"}},{"id":"skew","term":"Skew","def":"Asymmetry in a distribution in which one tail extends farther than the\nother.","mdef":"Asymmetry in a distribution in which one tail extends farther than the\nother.","core":false,"sec":{"id":"shape-histograms-and-skew","label":"Shape: histograms and skew"}},{"id":"distribution","term":"Distribution","def":"The pattern of how often each value of a column occurs.","mdef":"The pattern of how often each value of a column occurs.","core":true,"sec":{"id":"shape-histograms-and-skew","label":"Shape: histograms and skew"}},{"id":"histogram","term":"Histogram","def":"A chart that counts the values falling in each of a series of\nequal-width bins.","mdef":"A chart that counts the values falling in each of a series of\nequal-width bins.","core":true,"sec":{"id":"shape-histograms-and-skew","label":"Shape: histograms and skew"}},{"id":"bin","term":"Bin","def":"One of the equal-width ranges into which a histogram divides a numeric\ncolumn.","mdef":"One of the equal-width ranges into which a histogram divides a numeric\ncolumn.","core":false,"sec":{"id":"shape-histograms-and-skew","label":"Shape: histograms and skew"}},{"id":"symmetric","term":"Symmetric","def":"Describes a distribution whose two sides approximately mirror each\nother.","mdef":"Describes a distribution whose two sides approximately mirror each\nother.","core":false,"sec":{"id":"shape-histograms-and-skew","label":"Shape: histograms and skew"}},{"id":"slicer","term":"Slicer","def":"A set of buttons that filters a PivotTable by category.","mdef":"A set of buttons that filters a PivotTable by category.","core":false,"sec":{"id":"pivottables-for-group-summaries","label":"PivotTables for group summaries"}},{"id":"cross-tabulation","term":"Cross-tabulation","def":"A table, also called a contingency table, that counts records by two\ncategorical fields at once, one in the rows and one in the columns.","mdef":"A table, also called a contingency table, that counts records by two\ncategorical fields at once, one in the rows and one in the columns.","core":false,"sec":{"id":"cross-tabulating-two-categorical-fields","label":"Cross-tabulating two categorical fields"}},{"id":"summary-line","term":"Summary line","def":"A single sentence that reports a measure’s center, spread, count,\nperiod, and exclusions.","mdef":"A single sentence that reports a measure’s center, spread, count,\nperiod, and exclusions.","core":false,"sec":{"id":"writing-the-summary-line","label":"Writing the summary line"}}]}</script>
+</section>
+<section id="practice" class="study-panel" role="tabpanel" aria-labelledby="tab-practice">
+<h2>Practice problems</h2>
+<p class="study-hint">These are the chapter's Try It and Practice tasks. Work each one in Excel or on paper before you open the answer, then mark whether your result matched. The datasets are on the <a href="datasets.html">Datasets</a> page.</p>
+<div class="pp-list"><article class="pp-item" data-id="p-practice-a">
+<header class="pp-head"><h3>1. Practice A: cross-tabulate triage level and disposition</h3><a class="pp-src" href="ch09.html#practice-a-cross-tabulate-triage-level-and-disposition">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Chapter 3 built a PivotTable of the no-show rate for each clinic.
+This practice builds the cross-tabulation in Table 6 and applies the
+rule of reporting n beside every percentage. Use
+<code>ch09_ed_profile.xlsx</code>.</p><details class="pp-steps"><summary>Show the full task</summary><ol type="1">
+<li>Click any cell in the <code>ED</code> Table, choose <strong>Insert
+&gt; PivotTable</strong>, accept <strong>New Worksheet</strong>, and
+click <strong>OK</strong>. Rename the new sheet
+<code>Crosstab</code>.</li>
+<li>Drag <code>triage_acuity</code> to <strong>Rows</strong> and
+<code>disposition</code> to <strong>Columns</strong>.</li>
+<li>Drag <code>encounter_id</code> to <strong>Values</strong>. It
+appears as <strong>Count of encounter_id</strong>.
+<ul>
+<li><strong>Check your work:</strong> the <strong>Grand Total</strong>
+column reads <code>429</code>, <code>1,542</code>, <code>4,734</code>,
+<code>6,751</code>, and <code>4,544</code>, and the overall total is
+<code>18,000</code>. Record these row counts; they are the n behind each
+row’s percentages.</li>
+</ul></li>
+<li>Hold Ctrl (Cmd on macOS) and click the column labels
+<code>Eloped</code>, <code>LWBS</code>, and <code>Transfer</code>.
+Right-click one of them and choose <strong>Group</strong>. Excel adds a
+field named <code>disposition2</code> and labels the new group
+<code>Group1</code>.</li>
+<li>Click the <code>Group1</code> label, type <code>Other</code>, and
+press Enter. Then drag <code>disposition</code> out of the
+<strong>Columns</strong> area so that only <code>disposition2</code>
+remains.
+<ul>
+<li><strong>Check your work:</strong> the columns read
+<code>Admit</code>, <code>Home</code>, <code>Observe</code>, and
+<code>Other</code>, and the <code>Other</code> count at level 1 is
+<code>45</code>.</li>
+<li>Grouping combines clinically different outcomes (leaving before
+being seen, leaving during care, and transfer to another facility) only
+to produce a compact teaching table. Report them separately whenever the
+distinction matters.</li>
+</ul></li>
+<li>Right-click any value and choose <strong>Show Values As &gt; % of
+Row Total</strong>. Each row’s <strong>Grand Total</strong> now reads
+<code>100.00%</code>.
+<ul>
+<li>The percentages replace the counts, but the PivotTable keeps them.
+To return to counts at any point without rebuilding, right-click a
+value, choose <strong>Value Field Settings</strong>, and on the
+<strong>Show Values As</strong> tab select <strong>No
+Calculation</strong>; step 10 uses the shorter right-click route. Report
+the row counts from step 3 beside the percentages so that a reader knows
+the n behind each row.</li>
+</ul></li>
+<li>Right-click any value, choose <strong>Number Format</strong>, and
+select <strong>Percentage</strong> with one decimal place.
+<ul>
+<li><strong>Check your work:</strong> the <code>Admit</code> column
+reads <code>12.6%</code> at level 1 and <code>5.7%</code> at level 5,
+and the <code>Home</code> column reads <code>67.4%</code> and
+<code>78.4%</code>, as in Table 6.</li>
+</ul></li>
+<li>Choose <strong>PivotTable Analyze &gt; Insert Slicer</strong>, tick
+<code>arrival_mode</code>, and click <strong>OK</strong>.</li>
+<li>In the slicer, click <code>EMS</code>, which marks arrivals by
+emergency medical services (EMS).
+<ul>
+<li><strong>Check your work:</strong> among visits that arrived by
+ambulance, <code>19.2%</code> of level 1 visits ended in admission.</li>
+</ul></li>
+<li>Right-click any value and choose <strong>Show Values As &gt; No
+Calculation</strong> to display counts again.
+<ul>
+<li><strong>Check your work:</strong> level 1 has only <code>52</code>
+EMS visits, <code>10</code> of them admitted. A percentage based on 52
+visits moves by about two points with each additional admission, so it
+must be reported with its count.</li>
+</ul></li>
+<li>Click <strong>Clear Filter</strong> on the slicer and save.</li>
+</ol></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><ul>
+<li><strong>Row counts:</strong> 429, 1,542, 4,734, 6,751, and
+4,544.</li>
+<li><strong>Row percentages:</strong> admissions are 12.6 percent at
+level 1 and 11.1 percent at level 2, against 5.4 to 6.0 percent at
+levels 3 to 5, while discharges home rise from 67.4 to 78.4
+percent.</li>
+<li><strong>EMS slicer:</strong> level 1 admissions reach 19.2 percent,
+but the figure rests on 10 admissions among 52 visits, so it should be
+reported as “10 of 52 (19.2 percent).”</li>
+</ul></div></details>
+</article>
+<article class="pp-item" data-id="p-practice-b">
+<header class="pp-head"><h3>2. Practice B: billed charges, a strongly skewed measure</h3><a class="pp-src" href="ch09.html#practice-b-billed-charges-a-strongly-skewed-measure">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Open <a class="ds-ref" href="datasets/DS5_claim_header_clean.csv" download title="Download DS5_claim_header_clean.csv"><code>datasets/DS5_claim_header_clean.csv</code></a>, save a copy as
+<code>ch09_claims.xlsx</code>, and create a Table named
+<code>Claims</code>. The measure is <code>billed_charge_usd</code>
+(column <code>M</code>), the amount billed on each of 48,000 claims with
+service dates from January 2024 through December 2025. The grouping
+field is <code>service_category</code> (column <code>I</code>).</p><details class="pp-steps"><summary>Show the full task</summary><ol type="1">
+<li>On a new sheet named <code>Profile</code>, compute the count, mean,
+median, Q1, Q3, and 90th percentile with <code>COUNT</code>,
+<code>AVERAGE</code>, <code>MEDIAN</code>, <code>QUARTILE.INC</code>,
+and <code>PERCENTILE.INC</code>.
+<ul>
+<li><strong>Check your work:</strong> n = <code>48,000</code>; mean
+<code>$3,952.56</code>; median <code>$750.27</code>; Q1
+<code>$206.35</code>; Q3 <code>$2,059.98</code>; 90th percentile
+<code>$12,283.97</code>.</li>
+</ul></li>
+<li>Compare the mean and the median and state what they indicate about
+the shape of the distribution.</li>
+<li>Draw a histogram of <code>billed_charge_usd</code> with a bin width
+of <code>500</code> and an overflow bin at <code>20000</code>, and
+compare it with your statement in step 2.</li>
+<li>List the eight service categories and calculate the claim count and
+median billed charge for each, following walkthrough steps 17 and 19.
+Because <code>billed_charge_usd</code> has no blanks, a single
+<code>IF</code> is sufficient; in Microsoft 365, <code>GROUPBY</code> is
+an alternative.
+<ul>
+<li><strong>Check your work:</strong> <code>Inpatient stay</code> has
+the highest median, <code>$13,853.22</code> on <code>8,500</code>
+claims, and <code>Office visit</code> the lowest, <code>$175.66</code>
+on <code>13,740</code> claims.</li>
+</ul></li>
+<li>Calculate the share of all billed dollars attributable to inpatient
+stays, using <code>SUMIFS</code> for the numerator and <code>SUM</code>
+for the denominator, as in the office visit example under Comparing
+groups.
+<ul>
+<li><strong>Check your work:</strong> about <code>83.2%</code>, from
+<code>17.7%</code> of claims.</li>
+</ul></li>
+<li>Write a summary line with <code>TEXT</code> and <code>&amp;</code>
+that reports the median, the IQR, the count of claims, and the service
+period, and states that no claims were excluded. Format dollar amounts
+with <code>TEXT(cell, "$#,##0")</code>.</li>
+</ol>
+<p>When you have finished, compare your step 5 result with Figure 17: a
+grouping can hold a small share of the records but most of the dollars,
+so a report must state which denominator it uses.</p>
+<figure id="fig:ch09-claims">
+<img src="figures/generated/ch_09_claims_share.png"
+alt="Figure 17: Claim volume is not dollar volume. Inpatient stays are 8,500 of 48,000 claims (17.7 percent) but account for 83.2 percent of billed dollars. Billed charges are amounts billed, not amounts paid or the cost of care. Source: datasets/DS5_claim_header_clean.csv, 48,000 claims, January 2024 to December 2025." />
+<figcaption aria-hidden="true">Figure 17: Claim volume is not dollar
+volume. Inpatient stays are 8,500 of 48,000 claims (17.7 percent) but
+account for 83.2 percent of billed dollars. Billed charges are amounts
+billed, not amounts paid or the cost of care. Source:
+<a class="ds-ref" href="datasets/DS5_claim_header_clean.csv" download title="Download DS5_claim_header_clean.csv"><code>datasets/DS5_claim_header_clean.csv</code></a>, 48,000 claims, January
+2024 to December 2025.</figcaption>
+</figure>
+<div class="tryit" id="try-it-1">
+<p>Determine whether the mean or the median better describes
+<code>door_to_provider_minutes</code>, then examine whether the wait
+differs by day of the week. Use <code>ch09_ed_profile.xlsx</code>.</p>
+<ol type="1">
+<li>On the data sheet, select the values of
+<code>door_to_provider_minutes</code> (column <code>AI</code>).</li>
+<li>Record the <strong>Average</strong> shown on the status bar.</li>
+<li>On the <code>Profile</code> sheet, type
+<code>Door-to-provider median</code> in <code>F20</code> and enter
+<code>=MEDIAN(ED[door_to_provider_minutes])</code> in
+<code>G20</code>.</li>
+<li>Compare the two values and write one sentence selecting the mean or
+the median.</li>
+<li>Insert a PivotTable from the <code>ED</code> Table on a new sheet.
+Place <code>arrival_day_of_week</code> in <strong>Rows</strong> and
+<code>door_to_provider_minutes</code> in <strong>Values</strong>.</li>
+<li>Change the summary from <strong>Count</strong> to
+<strong>Average</strong>: right-click a value in the PivotTable, select
+<strong>Value Field Settings</strong>, choose <strong>Summarize Values
+By</strong>, select <strong>Average</strong>, and click
+<strong>OK</strong>. On a Mac, click the arrow beside the field in the
+<strong>Values</strong> area of the PivotTable Fields pane, choose
+<strong>Field Settings</strong>, select <strong>Average</strong>, and
+click <strong>OK</strong>.</li>
+<li>Format the values with one decimal place.</li>
+<li>Compare the seven days and write one sentence describing the size of
+any difference.</li>
+</ol>
+
+</div>
+<div class="goingdeeper">
+<p>The mean remains essential for skewed data when the question concerns
+totals, because a total equals the mean multiplied by the count.</p>
+<p>The 17,416 ED visits in this file sum to 3,654,737 minutes, about
+60,900 hours. A staffing plan based on the median of 190 minutes would
+understate that workload by about 5,800 hours. The same reasoning
+applies to billed revenue, so operational reports often present the
+median, the mean, and one or two percentiles together.</p>
+</div>
+<div class="realworld">
+<p>The following is an illustrative scenario, not a specific
+organization. A health system ties a bonus to reducing mean ED length of
+stay, as the manager in the opening scenario did. Staff soon recognize
+two problems with the target:</p>
+<ul>
+<li><strong>The mean reflects a delay the ED does not control.</strong>
+The longest stays, patients boarding while they wait for inpatient beds,
+hold the mean well above the typical stay, and bed availability is
+managed elsewhere in the hospital.</li>
+<li><strong>The mean overlooks routine improvements.</strong> Better
+routine patient flow moves the mean only slightly, so it receives little
+attention, and the median, which reflects the typical patient’s
+experience, barely changes.</li>
+</ul>
+<p>Leadership then replaces the single target with two measures: the
+median length of stay, owned by the ED, and the 90th percentile, owned
+jointly with inpatient bed management. Each measure now corresponds to a
+problem that a specific team can act on.</p>
+</div>
+<div class="recap">
+<ul>
+<li>A complete summary reports the count, center, spread, and shape of a
+column, and often compares groups.</li>
+<li>Categorical fields are summarized with frequency tables and
+cross-tabulations; a rate is the average of a 0/1 flag, computed only
+over the rows its definition includes.</li>
+<li>The mean is sensitive to extreme values and the median is not; for
+skewed measures such as durations and costs, the median describes a
+typical case and the mean describes totals.</li>
+<li>Pair the median with the IQR or percentiles and the mean with the
+SD, and confirm the shape with a histogram whose bin width is meaningful
+in the data’s units.</li>
+<li>PivotTables provide counts, averages, and percentages but not
+medians; use <code>MEDIAN(IF(...))</code> or <code>GROUPBY</code> for
+group medians, and report every result as a summary line with its count,
+period, and exclusions.</li>
+</ul>
+</div>
+<div class="exercises">
+<ol type="1">
+<li>In the appointment file,
+<code>=AVERAGE(Appointments[no_show_flag])</code> returns 13.6 percent,
+whereas the Chapter 1 no-show rate is 16.1 percent. Explain the
+difference and write a formula that returns 16.1 percent.</li>
+<li>Select a measure of center for each field and justify each choice in
+one sentence: <code>disposition</code>,
+<code>staff_courtesy_score_1_4</code>,
+<code>door_to_provider_minutes</code>, and
+<code>billed_charge_usd</code>.</li>
+<li>Five patients waited 20, 25, 30, 35, and 90 minutes. Calculate the
+mean, median, range, and sample standard deviation, following the steps
+for Table 5.</li>
+<li><a class="ds-ref" href="datasets/PH1_places_county_wide.csv" download title="Download PH1_places_county_wide.csv"><code>datasets/PH1_places_county_wide.csv</code></a> holds one row for
+each of 3,143 counties and county equivalents, with synthetic
+PLACES-style estimates (see the About the teaching data box).
+<ul>
+<li>Calculate the count, mean, median, SD, Q1, and Q3 of
+<code>obesity_pct</code>, and describe the shape of the
+distribution.</li>
+<li>Using <code>adult_population_band</code>, explain why the mean of
+the county percentages is not the percentage of all adults with
+obesity.</li>
+<li>Identify two further limits on what county-level percentages can
+show.</li>
+</ul></li>
+<li>A colleague requests the median ED length of stay for each
+<code>arrival_mode</code> from a PivotTable. Explain why <strong>Value
+Field Settings</strong> cannot provide it, and write a formula that
+can.</li>
+<li>Using <a class="ds-ref" href="datasets/DS3_ed_throughput_clean.csv" download title="Download DS3_ed_throughput_clean.csv"><code>datasets/DS3_ed_throughput_clean.csv</code></a>, calculate
+the count, median, Q1, and Q3 of <code>length_of_stay_minutes</code> for
+visits with a <code>disposition</code> of <code>Admit</code>, and write
+a summary line.</li>
+<li>Using the Real World box, explain why the median and the 90th
+percentile together form a better target than the mean.</li>
+<li>A director asks, “How long do ED patients wait to see a provider?”
+List three questions you would ask to define the measure, then write a
+summary line for <code>door_to_provider_minutes</code> that states the
+count, a center, a spread, the period, and any exclusions, and justify
+your choice of center.</li>
+</ol>
+</div>
+<div class="answerkey">
+<p><strong>Try It.</strong></p>
+<ul>
+<li><strong>Mean or median.</strong> The mean (about 43.4 minutes) and
+median (43) agree, so the distribution is approximately symmetric, apart
+from the second peak from triage level 5. The mean with its SD of 17.2
+minutes is appropriate.</li>
+<li><strong>Day of week.</strong> Weekdays average 42.4 to 43.1 minutes,
+and Saturday (44.8) and Sunday (44.9) about two minutes longer. Each day
+has more than 2,300 visits, but a two-minute difference is small
+relative to an SD of 17 minutes: a modest association, not evidence of a
+cause.</li>
+</ul>
+<p><strong>Practice A.</strong></p>
+<ul>
+<li><strong>Row counts:</strong> 429, 1,542, 4,734, 6,751, and
+4,544.</li>
+<li><strong>Row percentages:</strong> admissions are 12.6 percent at
+level 1 and 11.1 percent at level 2, against 5.4 to 6.0 percent at
+levels 3 to 5, while discharges home rise from 67.4 to 78.4
+percent.</li>
+<li><strong>EMS slicer:</strong> level 1 admissions reach 19.2 percent,
+but the figure rests on 10 admissions among 52 visits, so it should be
+reported as “10 of 52 (19.2 percent).”</li>
+</ul>
+<p><strong>Practice B.</strong></p>
+<ul>
+<li><strong>Shape:</strong> a mean more than five times the median
+indicates strong right skew, which the histogram confirms.</li>
+<li><strong>Groups:</strong> medians range from $175.66 (office visits)
+to $13,853.22 (inpatient stays), so combining different services
+contributes substantially to the skew.</li>
+<li><strong>Inpatient share:</strong> inpatient stays are 17.7 percent
+of claims but about 83.2 percent of billed dollars.</li>
+<li><strong>Summary line:</strong> “Median billed charge was $750 per
+claim (IQR $206 to $2,060) across all 48,000 claims with service dates
+from January 2024 to December 2025; no claims were excluded.”</li>
+</ul>
+<p><strong>Exercises.</strong> Answers to the end-of-chapter exercises
+are provided to instructors in the instructor answer guide.</p>
+</div>
+<div class="furtherreading">
+<ul>
+<li>Centers for Disease Control and Prevention. (2024). <em>PLACES:
+Local data for better health.</em> <a href="https://www.cdc.gov/places/"
+class="uri">https://www.cdc.gov/places/</a></li>
+<li>Centers for Medicare &amp; Medicaid Services. (n.d.). <em>Summary of
+HCAHPS survey results.</em> HCAHPS Online. <a
+href="https://hcahpsonline.org/en/summary-analyses/"
+class="uri">https://hcahpsonline.org/en/summary-analyses/</a></li>
+<li>Çetinkaya-Rundel, M., &amp; Hardin, J. (2021). <em>Introduction to
+modern statistics.</em> OpenIntro. <a
+href="https://www.openintro.org/book/ims/"
+class="uri">https://www.openintro.org/book/ims/</a></li>
+<li>Diez, D. M., Çetinkaya-Rundel, M., &amp; Barr, C. D. (2019).
+<em>OpenIntro statistics</em> (4th ed.). OpenIntro. <a
+href="https://www.openintro.org/book/os/"
+class="uri">https://www.openintro.org/book/os/</a></li>
+<li>Freedman, D., Pisani, R., &amp; Purves, R. (2007).
+<em>Statistics</em> (4th ed.). W. W. Norton.</li>
+<li>Microsoft. (n.d.-a). <em>Use Power Query in Excel for the web.</em>
+Microsoft Support. Retrieved November 30, 2026, from
+https://support.microsoft.com/en-us/excel/use-power-query-in-excel-for-the-web</li>
+<li>Microsoft. (n.d.-b). <em>Use the Analysis ToolPak to perform complex
+data analysis.</em> Microsoft Support. Retrieved November 30, 2026, from
+https://support.microsoft.com/en-us/excel/use-the-analysis-toolpak-to-perform-complex-data-analysis</li>
+<li>Spiegelhalter, D. (2019). <em>The art of statistics: How to learn
+from data.</em> Basic Books.</li>
+<li>Tukey, J. W. (1977). <em>Exploratory data analysis.</em>
+Addison-Wesley.</li>
+</ul>
+</div>
+<div class="glossarybox">
+<dl>
+<dt>Descriptive statistics</dt>
+<dd>
+Numbers that summarize the count, center, spread, and shape of a column.
+</dd>
+<dt>Sample size (n)</dt>
+<dd>
+The number of records from which a statistic is computed.
+</dd>
+<dt>Inferential statistics</dt>
+<dd>
+Methods that use a sample to draw conclusions about a larger population
+or ongoing process, with a stated uncertainty.
+</dd>
+<dt>Frequency table</dt>
+<dd>
+A table that lists each category of a field with the number of records
+in that category.
+</dd>
+<dt>Relative frequency</dt>
+<dd>
+A category’s count divided by the total, usually expressed as a
+percentage.
+</dd>
+<dt>Mode</dt>
+<dd>
+The most frequent category or value in a column.
+</dd>
+<dt>Flag</dt>
+<dd>
+A column coded 1 when an event occurred and 0 when it did not, so that
+its average is a rate.
+</dd>
+<dt>Mean</dt>
+<dd>
+The sum of the values divided by their count.
+</dd>
+<dt>Median</dt>
+<dd>
+The middle value of sorted data, with half the records at or below it
+and half at or above it.
+</dd>
+<dt>Top-box score</dt>
+<dd>
+The percentage of survey responses in the most favorable category of a
+rating scale.
+</dd>
+<dt>Range</dt>
+<dd>
+The largest value minus the smallest value.
+</dd>
+<dt>Percentile</dt>
+<dd>
+The value at or below which a given percentage of the data falls.
+</dd>
+<dt>Variance</dt>
+<dd>
+The average squared distance of values from the mean, computed with n
+minus 1 for a sample.
+</dd>
+<dt>Standard deviation</dt>
+<dd>
+The square root of the variance, expressing the typical distance of
+values from the mean in the units of the data.
+</dd>
+<dt>Five-number summary</dt>
+<dd>
+The minimum, first quartile, median, third quartile, and maximum of a
+column.
+</dd>
+<dt>Distribution</dt>
+<dd>
+The pattern of how often each value of a column occurs.
+</dd>
+<dt>Histogram</dt>
+<dd>
+A chart that counts the values falling in each of a series of
+equal-width bins.
+</dd>
+<dt>Bin</dt>
+<dd>
+One of the equal-width ranges into which a histogram divides a numeric
+column.
+</dd>
+<dt>Symmetric</dt>
+<dd>
+Describes a distribution whose two sides approximately mirror each
+other.
+</dd>
+<dt>Skew</dt>
+<dd>
+Asymmetry in a distribution in which one tail extends farther than the
+other.
+</dd>
+<dt>Slicer</dt>
+<dd>
+A set of buttons that filters a PivotTable by category.
+</dd>
+<dt>Cross-tabulation</dt>
+<dd>
+A table, also called a contingency table, that counts records by two
+categorical fields at once, one in the rows and one in the columns.
+</dd>
+<dt>Summary line</dt>
+<dd>
+A single sentence that reports a measure’s center, spread, count,
+period, and exclusions.
+</dd>
+</dl>
+</div></details></div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><ul>
+<li><strong>Shape:</strong> a mean more than five times the median
+indicates strong right skew, which the histogram confirms.</li>
+<li><strong>Groups:</strong> medians range from $175.66 (office visits)
+to $13,853.22 (inpatient stays), so combining different services
+contributes substantially to the skew.</li>
+<li><strong>Inpatient share:</strong> inpatient stays are 17.7 percent
+of claims but about 83.2 percent of billed dollars.</li>
+<li><strong>Summary line:</strong> “Median billed charge was $750 per
+claim (IQR $206 to $2,060) across all 48,000 claims with service dates
+from January 2024 to December 2025; no claims were excluded.”</li>
+</ul></div></details>
+</article>
+<article class="pp-item" data-id="p-try-it-tryit-1">
+<header class="pp-head"><h3>3. Try It</h3><a class="pp-src" href="ch09.html#try-it-1">Open in the chapter</a></header>
+<div class="pp-task">
+<p>Determine whether the mean or the median better describes
+<code>door_to_provider_minutes</code>, then examine whether the wait
+differs by day of the week. Use <code>ch09_ed_profile.xlsx</code>.</p>
+<ol type="1">
+<li>On the data sheet, select the values of
+<code>door_to_provider_minutes</code> (column <code>AI</code>).</li>
+<li>Record the <strong>Average</strong> shown on the status bar.</li>
+<li>On the <code>Profile</code> sheet, type
+<code>Door-to-provider median</code> in <code>F20</code> and enter
+<code>=MEDIAN(ED[door_to_provider_minutes])</code> in
+<code>G20</code>.</li>
+<li>Compare the two values and write one sentence selecting the mean or
+the median.</li>
+<li>Insert a PivotTable from the <code>ED</code> Table on a new sheet.
+Place <code>arrival_day_of_week</code> in <strong>Rows</strong> and
+<code>door_to_provider_minutes</code> in <strong>Values</strong>.</li>
+<li>Change the summary from <strong>Count</strong> to
+<strong>Average</strong>: right-click a value in the PivotTable, select
+<strong>Value Field Settings</strong>, choose <strong>Summarize Values
+By</strong>, select <strong>Average</strong>, and click
+<strong>OK</strong>. On a Mac, click the arrow beside the field in the
+<strong>Values</strong> area of the PivotTable Fields pane, choose
+<strong>Field Settings</strong>, select <strong>Average</strong>, and
+click <strong>OK</strong>.</li>
+<li>Format the values with one decimal place.</li>
+<li>Compare the seven days and write one sentence describing the size of
+any difference.</li>
+</ol>
+
+</div>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><ul>
+<li><strong>Mean or median.</strong> The mean (about 43.4 minutes) and
+median (43) agree, so the distribution is approximately symmetric, apart
+from the second peak from triage level 5. The mean with its SD of 17.2
+minutes is appropriate.</li>
+<li><strong>Day of week.</strong> Weekdays average 42.4 to 43.1 minutes,
+and Saturday (44.8) and Sunday (44.9) about two minutes longer. Each day
+has more than 2,300 visits, but a two-minute difference is small
+relative to an SD of 17 minutes: a modest association, not evidence of a
+cause.</li>
+</ul></div></details>
+</article></div>
+</section>
+<section id="quiz" class="study-panel" role="tabpanel" aria-labelledby="tab-quiz">
+<h2>Practice quiz</h2>
+<p class="study-hint">10 questions that apply the chapter to new data. Choose an answer and check it to see why each option is right or wrong. Your best score is kept in this browser; the quiz is for practice and is not graded.</p>
+<div class="qz-app" id="quizApp"></div>
+<ol class="qz-static" id="quizStatic"><li class="qz-static-item"><p>In <code>DS7_registry_clean.csv</code>, 4,189 patients have diabetes. Of these, 3,630 have an A1c result on file, and 552 of those results are above 9 percent. A report defines its measure as the percentage of tested patients with diabetes whose A1c is above 9 percent. Which calculation matches that definition?</p>
+<ol type="A"><li>552 / 3,630 = 15.2 percent</li><li>552 / 4,189 = 13.2 percent</li><li>552 / 10,000 = 5.5 percent</li><li>3,630 / 4,189 = 86.7 percent</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. The definition includes only tested patients with diabetes, so the denominator is the 3,630 patients with a result.</li><li><strong>B.</strong> This denominator also counts the 559 patients with diabetes who have no result. That is a different measure, one that treats an untested patient as not poorly controlled.</li><li><strong>C.</strong> This divides by the whole registry, including patients without diabetes, whose A1c field is blank by design.</li><li><strong>D.</strong> This is the testing rate among patients with diabetes, not the share with an A1c above 9 percent.</li></ul><p><a href="ch09.html#summarizing-a-category-frequency-tables-and-rates">Review in the chapter: Summarizing a category: frequency tables and rates</a></p></div></details></li>
+<li class="qz-static-item"><p>In the registry, 348 of the 526 high-risk patients have a care manager, and all 348 patients with a care manager are high risk. A director asks, &quot;What share of our high-risk patients have a care manager?&quot; Which percentage answers the question?</p>
+<ol type="A"><li>66.2 percent, the row percentage for the High tier (348 of 526)</li><li>100 percent, because every patient with a care manager is high risk</li><li>3.5 percent, the 348 care-managed patients out of all 10,000</li><li>5.3 percent, the High tier&#39;s share of all 10,000 patients</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. The question is about high-risk patients, so the High tier&#39;s 526 patients form the denominator.</li><li><strong>B.</strong> This answers the reverse question, what share of care-managed patients are high risk. Its denominator is the 348 care-managed patients, not the 526 high-risk patients.</li><li><strong>C.</strong> This is the share of the whole registry with a care manager. The question limits the denominator to high-risk patients.</li><li><strong>D.</strong> This is the size of the High tier, 526 of 10,000. It says nothing about care management.</li></ul><p><a href="ch09.html#cross-tabulating-two-categorical-fields">Review in the chapter: Cross-tabulating two categorical fields</a></p></div></details></li>
+<li class="qz-static-item"><p>Across the 8,500 discharges in <code>DS4_inpatient_clean.csv</code>, length of stay has a mean of 5.57 days and a median of 4.70 days. A case manager asks how long a typical patient stays. Which answer follows the chapter&#39;s guidance?</p>
+<ol type="A"><li>The median, 4.7 days, because long stays pull the mean above the typical stay</li><li>The mean, 5.6 days, because it uses every stay and is therefore more accurate</li><li>Their average, about 5.1 days, so that neither measure is ignored</li><li>The mode, because it shows the stay length that occurs most often</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Length of stay is skewed, so the median describes a typical case. The mean answers questions about totals, such as bed-days.</li><li><strong>B.</strong> Using every value is the reason the mean is sensitive to the long stays. About 62 percent of stays are shorter than the mean, so it does not describe a typical stay.</li><li><strong>C.</strong> Averaging the mean and the median does not produce a recognized measure of center. Choose the measure that fits the shape of the data.</li><li><strong>D.</strong> Stays are recorded to a tenth of a day, so the exact-value mode depends on chance repeats. Use the mode for categories.</li></ul><p><a href="ch09.html#the-center-mean-median-and-mode">Review in the chapter: The center: mean, median, and mode</a></p></div></details></li>
+<li class="qz-static-item"><p>The registry&#39;s <code>risk_tier</code> field has three ordered levels: Low (4,387 patients), Medium (5,087), and High (526). Which summary of its center fits this type of data?</p>
+<ol type="A"><li>The median tier, Medium, reported with the percentage in each tier</li><li>The mean tier, after coding Low, Medium, and High as 1, 2, and 3</li><li>Low, because it is the first level in the field&#39;s natural order</li><li>No center, because a field that stores text cannot be summarized</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Risk tier is ordinal: its levels have an order but not equal intervals. The median respects the order, and the percentages show the full distribution.</li><li><strong>B.</strong> A mean assumes equal distances between levels. Nothing makes the step from Medium to High equal to the step from Low to Medium.</li><li><strong>C.</strong> The first level is not a center. The median is the level at which the cumulative percentage passes 50 percent: Low holds 43.9 percent, so the median is Medium.</li><li><strong>D.</strong> Categorical fields are summarized with counts, percentages, and, for ordered levels, a median. Storage as text does not prevent that.</li></ul><p><a href="ch09.html#the-center-mean-median-and-mode">Review in the chapter: The center: mean, median, and mode</a></p></div></details></li>
+<li class="qz-static-item"><p>For inpatient length of stay, the first quartile (Q1) is 3.2 days and the third quartile (Q3) is 6.9 days. Which statement describes the spread correctly?</p>
+<ol type="A"><li>The middle half of stays lasted 3.2 to 6.9 days, an IQR of 3.7 days</li><li>Half of all stays lasted 3.7 days or less, the value of the IQR</li><li>Most stays fell within 3.7 days of the mean of 5.57 days</li><li>A quarter of all stays lasted longer than the first-quartile value of 3.2 days</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. A quarter of stays fall below Q1 and a quarter above Q3, so the interquartile range (IQR) covers the middle 50 percent.</li><li><strong>B.</strong> The IQR is a width, Q3 minus Q1, not a position. Half of all stays lasted 4.7 days or less, the median.</li><li><strong>C.</strong> The IQR is measured between the quartiles, not around the mean, and it covers half of the stays, not most of them.</li><li><strong>D.</strong> Q1 has a quarter of the values below it, so three quarters of stays lasted longer than 3.2 days.</li></ul><p><a href="ch09.html#spread-how-far-the-values-scatter">Review in the chapter: Spread: how far the values scatter</a></p></div></details></li>
+<li class="qz-static-item"><p>A histogram of inpatient length of stay with 1-day bins peaks at 3 to 4 days and then declines gradually, with 51 stays longer than 20 days. The mean is 5.57 days and the median is 4.70 days. Which description fits?</p>
+<ol type="A"><li>Right-skewed: a long tail toward longer stays draws the mean above the median</li><li>Symmetric, because the mean and the median differ by less than one day</li><li>Left-skewed, because most stays fall below the mean</li><li>Bimodal, because most stays fall under 20 days and a smaller group falls over 20 days</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. The histogram and the mean-above-median gap point to the same long right tail.</li><li><strong>B.</strong> Judge the gap against the spread, and look at the histogram. A tail stretching from about 10 to 38 days on one side only is not symmetric.</li><li><strong>C.</strong> Most values falling below the mean is a sign of right skew: the long tail of high values lifts the mean above the bulk of the data.</li><li><strong>D.</strong> Bimodal means two separate peaks. This histogram has one peak and a long tail.</li></ul><p><a href="ch09.html#shape-histograms-and-skew">Review in the chapter: Shape: histograms and skew</a></p></div></details></li>
+<li class="qz-static-item"><p>Total charges in the inpatient file have a mean of $18,212, a median of $13,598, an SD of $15,824, a Q1 of $8,115, a Q3 of $22,825, and a minimum of $1,500. Which statements are supported? Select all that apply.</p>
+<ol type="A"><li>The charges are right-skewed, since the mean is well above the median</li><li>The median with the IQR, $8,115 to $22,825, describes a typical stay&#39;s charges</li><li>An SD almost as large as the mean shows that the file must contain errors</li><li>The median charge equals the total of all charges divided by 8,500</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A and B.</strong></p><ul><li><strong>A.</strong> Correct. A mean about a third higher than the median signals a long tail of high charges.</li><li><strong>B.</strong> Correct. On skewed data, pair the median with the IQR or percentiles.</li><li><strong>C.</strong> A large SD relative to the mean is common for skewed measures with a floor near zero, such as costs. It calls for a look at the tail, not a conclusion that the data are wrong.</li><li><strong>D.</strong> Dividing the total by the count gives the mean, $18,212. The median is the middle value of the sorted charges.</li></ul><p><a href="ch09.html#spread-how-far-the-values-scatter">Review in the chapter: Spread: how far the values scatter</a></p></div></details></li>
+<li class="qz-static-item"><p>Median inpatient length of stay by service line is Surgery 5.4 days (1,371 stays), Medicine 4.6 (5,395), Behavioral Health 4.7 (550), Cardiology 4.5 (1,043), and OB 4.5 (141). Which statement is best supported?</p>
+<ol type="A"><li>Surgery stays are typically about 0.8 days longer than Medicine stays</li><li>OB has the shortest stays, so OB care is the most efficient</li><li>The longer median for Surgery shows that surgery itself causes the longer stays</li><li>The medians cannot be compared, because the groups differ in size</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Both medians rest on large groups, and the comparison describes a typical stay in each group without claiming a cause.</li><li><strong>B.</strong> OB ties Cardiology, rests on only 141 stays, and serves different patients. Stay length alone cannot measure efficiency.</li><li><strong>C.</strong> A comparison of groups shows an association. Surgical patients differ in many ways, so the data do not show that surgery itself causes the difference.</li><li><strong>D.</strong> Groups of different sizes can be compared. Report each group&#39;s count so the reader can judge how much weight each median deserves.</li></ul><p><a href="ch09.html#comparing-groups">Review in the chapter: Comparing groups</a></p></div></details></li>
+<li class="qz-static-item"><p>You need the median length of stay for each of the five service lines in the <code>Inpatient</code> Table. Which approach returns medians?</p>
+<ol type="A"><li>A MEDIAN(IF(...)) formula for each service line, or GROUPBY where it is available</li><li>A PivotTable with length of stay in Values, its Value Field Settings changed to Median</li><li>AVERAGEIFS, with the service line as the criterion for each row</li><li>COUNTIFS, with the service line as the criterion for each row</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. Conditional MEDIAN formulas, or GROUPBY in current versions of Excel, return a median for each group.</li><li><strong>B.</strong> A standard PivotTable offers counts, sums, averages, and percentages, but no median.</li><li><strong>C.</strong> AVERAGEIFS returns a group mean, which on skewed stay data sits above the group median.</li><li><strong>D.</strong> COUNTIFS returns the number of stays in each group, which belongs beside the median but is not the median.</li></ul><p><a href="ch09.html#pivottables-for-group-summaries">Review in the chapter: PivotTables for group summaries</a></p></div></details></li>
+<li class="qz-static-item"><p>Which summary line for inpatient length of stay meets the chapter&#39;s standard for a complete summary?</p>
+<ol type="A"><li>Median length of stay was 4.7 days (IQR 3.2 to 6.9) across all 8,500 discharges for admissions from January 2024 to December 2025; none were excluded.</li><li>Median length of stay was 4.7 days (SD 3.47 days) across all 8,500 discharges for admissions from January 2024 to December 2025; none were excluded.</li><li>Mean length of stay was 5.57 days (IQR 3.2 to 6.9) across all 8,500 discharges for admissions from January 2024 to December 2025; none were excluded.</li><li>Patients stayed 5.57 days on average, with stays ranging from 0.6 to 37.9 days across the 8,500 discharges in the inpatient file.</li></ol>
+<details class="pp-answer"><summary>Show the answer</summary><div class="pp-answer-body"><p><strong>Answer: A.</strong></p><ul><li><strong>A.</strong> Correct. It states the measure, a center with a matching spread, the count, the period, and the exclusions.</li><li><strong>B.</strong> The SD is measured around the mean, so it does not pair with the median. Pair the median with the IQR or percentiles.</li><li><strong>C.</strong> The IQR pairs with the median, not the mean. For skewed stays, report the median as the center, and add the mean only when totals matter.</li><li><strong>D.</strong> This omits the period and the exclusions, uses the mean for a skewed measure, and reports the range, which depends on the two most extreme stays.</li></ul><p><a href="ch09.html#writing-the-summary-line">Review in the chapter: Writing the summary line</a></p></div></details></li></ol>
+<script type="application/json" id="quizData">{"items":[{"id":"ch09-q01","type":"mc","objective":1,"stem":"In \u003ccode>DS7_registry_clean.csv\u003c/code>, 4,189 patients have diabetes. Of these, 3,630 have an A1c result on file, and 552 of those results are above 9 percent. A report defines its measure as the percentage of tested patients with diabetes whose A1c is above 9 percent. Which calculation matches that definition?","options":[{"html":"552 / 3,630 = 15.2 percent","correct":true,"feedback":"Correct. The definition includes only tested patients with diabetes, so the denominator is the 3,630 patients with a result."},{"html":"552 / 4,189 = 13.2 percent","correct":false,"feedback":"This denominator also counts the 559 patients with diabetes who have no result. That is a different measure, one that treats an untested patient as not poorly controlled."},{"html":"552 / 10,000 = 5.5 percent","correct":false,"feedback":"This divides by the whole registry, including patients without diabetes, whose A1c field is blank by design."},{"html":"3,630 / 4,189 = 86.7 percent","correct":false,"feedback":"This is the testing rate among patients with diabetes, not the share with an A1c above 9 percent."}],"sec":{"id":"summarizing-a-category-frequency-tables-and-rates","label":"Summarizing a category: frequency tables and rates"}},{"id":"ch09-q02","type":"mc","objective":1,"stem":"In the registry, 348 of the 526 high-risk patients have a care manager, and all 348 patients with a care manager are high risk. A director asks, &quot;What share of our high-risk patients have a care manager?&quot; Which percentage answers the question?","options":[{"html":"66.2 percent, the row percentage for the High tier (348 of 526)","correct":true,"feedback":"Correct. The question is about high-risk patients, so the High tier&#39;s 526 patients form the denominator."},{"html":"100 percent, because every patient with a care manager is high risk","correct":false,"feedback":"This answers the reverse question, what share of care-managed patients are high risk. Its denominator is the 348 care-managed patients, not the 526 high-risk patients."},{"html":"3.5 percent, the 348 care-managed patients out of all 10,000","correct":false,"feedback":"This is the share of the whole registry with a care manager. The question limits the denominator to high-risk patients."},{"html":"5.3 percent, the High tier&#39;s share of all 10,000 patients","correct":false,"feedback":"This is the size of the High tier, 526 of 10,000. It says nothing about care management."}],"sec":{"id":"cross-tabulating-two-categorical-fields","label":"Cross-tabulating two categorical fields"}},{"id":"ch09-q03","type":"mc","objective":2,"stem":"Across the 8,500 discharges in \u003ccode>DS4_inpatient_clean.csv\u003c/code>, length of stay has a mean of 5.57 days and a median of 4.70 days. A case manager asks how long a typical patient stays. Which answer follows the chapter&#39;s guidance?","options":[{"html":"The median, 4.7 days, because long stays pull the mean above the typical stay","correct":true,"feedback":"Correct. Length of stay is skewed, so the median describes a typical case. The mean answers questions about totals, such as bed-days."},{"html":"The mean, 5.6 days, because it uses every stay and is therefore more accurate","correct":false,"feedback":"Using every value is the reason the mean is sensitive to the long stays. About 62 percent of stays are shorter than the mean, so it does not describe a typical stay."},{"html":"Their average, about 5.1 days, so that neither measure is ignored","correct":false,"feedback":"Averaging the mean and the median does not produce a recognized measure of center. Choose the measure that fits the shape of the data."},{"html":"The mode, because it shows the stay length that occurs most often","correct":false,"feedback":"Stays are recorded to a tenth of a day, so the exact-value mode depends on chance repeats. Use the mode for categories."}],"sec":{"id":"the-center-mean-median-and-mode","label":"The center: mean, median, and mode"}},{"id":"ch09-q04","type":"mc","objective":2,"stem":"The registry&#39;s \u003ccode>risk_tier\u003c/code> field has three ordered levels: Low (4,387 patients), Medium (5,087), and High (526). Which summary of its center fits this type of data?","options":[{"html":"The median tier, Medium, reported with the percentage in each tier","correct":true,"feedback":"Correct. Risk tier is ordinal: its levels have an order but not equal intervals. The median respects the order, and the percentages show the full distribution."},{"html":"The mean tier, after coding Low, Medium, and High as 1, 2, and 3","correct":false,"feedback":"A mean assumes equal distances between levels. Nothing makes the step from Medium to High equal to the step from Low to Medium."},{"html":"Low, because it is the first level in the field&#39;s natural order","correct":false,"feedback":"The first level is not a center. The median is the level at which the cumulative percentage passes 50 percent: Low holds 43.9 percent, so the median is Medium."},{"html":"No center, because a field that stores text cannot be summarized","correct":false,"feedback":"Categorical fields are summarized with counts, percentages, and, for ordered levels, a median. Storage as text does not prevent that."}],"sec":{"id":"the-center-mean-median-and-mode","label":"The center: mean, median, and mode"}},{"id":"ch09-q05","type":"mc","objective":3,"stem":"For inpatient length of stay, the first quartile (Q1) is 3.2 days and the third quartile (Q3) is 6.9 days. Which statement describes the spread correctly?","options":[{"html":"The middle half of stays lasted 3.2 to 6.9 days, an IQR of 3.7 days","correct":true,"feedback":"Correct. A quarter of stays fall below Q1 and a quarter above Q3, so the interquartile range (IQR) covers the middle 50 percent."},{"html":"Half of all stays lasted 3.7 days or less, the value of the IQR","correct":false,"feedback":"The IQR is a width, Q3 minus Q1, not a position. Half of all stays lasted 4.7 days or less, the median."},{"html":"Most stays fell within 3.7 days of the mean of 5.57 days","correct":false,"feedback":"The IQR is measured between the quartiles, not around the mean, and it covers half of the stays, not most of them."},{"html":"A quarter of all stays lasted longer than the first-quartile value of 3.2 days","correct":false,"feedback":"Q1 has a quarter of the values below it, so three quarters of stays lasted longer than 3.2 days."}],"sec":{"id":"spread-how-far-the-values-scatter","label":"Spread: how far the values scatter"}},{"id":"ch09-q06","type":"mc","objective":4,"stem":"A histogram of inpatient length of stay with 1-day bins peaks at 3 to 4 days and then declines gradually, with 51 stays longer than 20 days. The mean is 5.57 days and the median is 4.70 days. Which description fits?","options":[{"html":"Right-skewed: a long tail toward longer stays draws the mean above the median","correct":true,"feedback":"Correct. The histogram and the mean-above-median gap point to the same long right tail."},{"html":"Symmetric, because the mean and the median differ by less than one day","correct":false,"feedback":"Judge the gap against the spread, and look at the histogram. A tail stretching from about 10 to 38 days on one side only is not symmetric."},{"html":"Left-skewed, because most stays fall below the mean","correct":false,"feedback":"Most values falling below the mean is a sign of right skew: the long tail of high values lifts the mean above the bulk of the data."},{"html":"Bimodal, because most stays fall under 20 days and a smaller group falls over 20 days","correct":false,"feedback":"Bimodal means two separate peaks. This histogram has one peak and a long tail."}],"sec":{"id":"shape-histograms-and-skew","label":"Shape: histograms and skew"}},{"id":"ch09-q07","type":"ms","objective":3,"stem":"Total charges in the inpatient file have a mean of $18,212, a median of $13,598, an SD of $15,824, a Q1 of $8,115, a Q3 of $22,825, and a minimum of $1,500. Which statements are supported? Select all that apply.","options":[{"html":"The charges are right-skewed, since the mean is well above the median","correct":true,"feedback":"Correct. A mean about a third higher than the median signals a long tail of high charges."},{"html":"The median with the IQR, $8,115 to $22,825, describes a typical stay&#39;s charges","correct":true,"feedback":"Correct. On skewed data, pair the median with the IQR or percentiles."},{"html":"An SD almost as large as the mean shows that the file must contain errors","correct":false,"feedback":"A large SD relative to the mean is common for skewed measures with a floor near zero, such as costs. It calls for a look at the tail, not a conclusion that the data are wrong."},{"html":"The median charge equals the total of all charges divided by 8,500","correct":false,"feedback":"Dividing the total by the count gives the mean, $18,212. The median is the middle value of the sorted charges."}],"sec":{"id":"spread-how-far-the-values-scatter","label":"Spread: how far the values scatter"}},{"id":"ch09-q08","type":"mc","objective":5,"stem":"Median inpatient length of stay by service line is Surgery 5.4 days (1,371 stays), Medicine 4.6 (5,395), Behavioral Health 4.7 (550), Cardiology 4.5 (1,043), and OB 4.5 (141). Which statement is best supported?","options":[{"html":"Surgery stays are typically about 0.8 days longer than Medicine stays","correct":true,"feedback":"Correct. Both medians rest on large groups, and the comparison describes a typical stay in each group without claiming a cause."},{"html":"OB has the shortest stays, so OB care is the most efficient","correct":false,"feedback":"OB ties Cardiology, rests on only 141 stays, and serves different patients. Stay length alone cannot measure efficiency."},{"html":"The longer median for Surgery shows that surgery itself causes the longer stays","correct":false,"feedback":"A comparison of groups shows an association. Surgical patients differ in many ways, so the data do not show that surgery itself causes the difference."},{"html":"The medians cannot be compared, because the groups differ in size","correct":false,"feedback":"Groups of different sizes can be compared. Report each group&#39;s count so the reader can judge how much weight each median deserves."}],"sec":{"id":"comparing-groups","label":"Comparing groups"}},{"id":"ch09-q09","type":"mc","objective":5,"stem":"You need the median length of stay for each of the five service lines in the \u003ccode>Inpatient\u003c/code> Table. Which approach returns medians?","options":[{"html":"A MEDIAN(IF(...)) formula for each service line, or GROUPBY where it is available","correct":true,"feedback":"Correct. Conditional MEDIAN formulas, or GROUPBY in current versions of Excel, return a median for each group."},{"html":"A PivotTable with length of stay in Values, its Value Field Settings changed to Median","correct":false,"feedback":"A standard PivotTable offers counts, sums, averages, and percentages, but no median."},{"html":"AVERAGEIFS, with the service line as the criterion for each row","correct":false,"feedback":"AVERAGEIFS returns a group mean, which on skewed stay data sits above the group median."},{"html":"COUNTIFS, with the service line as the criterion for each row","correct":false,"feedback":"COUNTIFS returns the number of stays in each group, which belongs beside the median but is not the median."}],"sec":{"id":"pivottables-for-group-summaries","label":"PivotTables for group summaries"}},{"id":"ch09-q10","type":"mc","objective":6,"stem":"Which summary line for inpatient length of stay meets the chapter&#39;s standard for a complete summary?","options":[{"html":"Median length of stay was 4.7 days (IQR 3.2 to 6.9) across all 8,500 discharges for admissions from January 2024 to December 2025; none were excluded.","correct":true,"feedback":"Correct. It states the measure, a center with a matching spread, the count, the period, and the exclusions."},{"html":"Median length of stay was 4.7 days (SD 3.47 days) across all 8,500 discharges for admissions from January 2024 to December 2025; none were excluded.","correct":false,"feedback":"The SD is measured around the mean, so it does not pair with the median. Pair the median with the IQR or percentiles."},{"html":"Mean length of stay was 5.57 days (IQR 3.2 to 6.9) across all 8,500 discharges for admissions from January 2024 to December 2025; none were excluded.","correct":false,"feedback":"The IQR pairs with the median, not the mean. For skewed stays, report the median as the center, and add the mean only when totals matter."},{"html":"Patients stayed 5.57 days on average, with stays ranging from 0.6 to 37.9 days across the 8,500 discharges in the inpatient file.","correct":false,"feedback":"This omits the period and the exclusions, uses the mean for a skewed measure, and reports the range, which depends on the two most extreme stays."}],"sec":{"id":"writing-the-summary-line","label":"Writing the summary line"}}],"objectives":["Build frequency tables and cross-tabulations of counts and percentages for categorical fields, and calculate a rate as the average of a 0/1 flag over a defined denominator.","Calculate the mean, median, and mode, and select among them according to the type and shape of the data.","Describe spread with the range, percentiles, the interquartile range, and the standard deviation.","Interpret the shape of a distribution from a histogram and from the difference between the mean and the median.","Summarize a measure by group with a PivotTable and with conditional formulas, including group medians.","Report a summary in a single line that states the count, a center, a spread, the period, and any exclusions."],"chapterUrl":"ch09.html"}</script>
+</section>
+<section id="objectives" class="study-panel printable" role="tabpanel" aria-labelledby="tab-objectives">
+<h2>Can you do this?</h2>
+<p class="study-hint">For each objective, decide whether you could do it now without the chapter open. For any you mark Not yet, follow its link back to the chapter.</p>
+<ol class="study-objectives" id="studyObjectives"><li data-id="o1-1c1gpmv"><span class="obj-text">Build frequency tables and cross-tabulations of counts and
+percentages for categorical fields, and calculate a rate as the average
+of a 0/1 flag over a defined denominator.<a class="obj-link" href="ch09.html#summarizing-a-category-frequency-tables-and-rates">Review in the chapter: Summarizing a category: frequency tables and rates</a></span></li><li data-id="o2-wto138"><span class="obj-text">Calculate the mean, median, and mode, and select among them
+according to the type and shape of the data.<a class="obj-link" href="ch09.html#the-center-mean-median-and-mode">Review in the chapter: The center: mean, median, and mode</a></span></li><li data-id="o3-12nqpdq"><span class="obj-text">Describe spread with the range, percentiles, the interquartile
+range, and the standard deviation.<a class="obj-link" href="ch09.html#spread-how-far-the-values-scatter">Review in the chapter: Spread: how far the values scatter</a></span></li><li data-id="o4-1pa2zp8"><span class="obj-text">Interpret the shape of a distribution from a histogram and from the
+difference between the mean and the median.<a class="obj-link" href="ch09.html#shape-histograms-and-skew">Review in the chapter: Shape: histograms and skew</a></span></li><li data-id="o5-1jwkvd1"><span class="obj-text">Summarize a measure by group with a PivotTable and with conditional
+formulas, including group medians.<a class="obj-link" href="ch09.html#pivottables-for-group-summaries">Review in the chapter: PivotTables for group summaries</a></span></li><li data-id="o6-1yilqj1"><span class="obj-text">Report a summary in a single line that states the count, a center, a
+spread, the period, and any exclusions.<a class="obj-link" href="ch09.html#writing-the-summary-line">Review in the chapter: Writing the summary line</a></span></li></ol>
+<p class="study-summary" id="objSummary" aria-live="polite"></p>
+</section>
+<section id="big-ideas" class="study-panel printable" role="tabpanel" aria-labelledby="tab-big-ideas">
+<h2>Big ideas</h2>
+<p class="study-hint">Before you read each point, try to state the chapter's main ideas from memory.</p>
+<ul class="study-recap"><li>A complete summary reports the count, center, spread, and shape of a
+column, and often compares groups.</li><li>Categorical fields are summarized with frequency tables and
+cross-tabulations; a rate is the average of a 0/1 flag, computed only
+over the rows its definition includes.</li><li>The mean is sensitive to extreme values and the median is not; for
+skewed measures such as durations and costs, the median describes a
+typical case and the mean describes totals.</li><li>Pair the median with the IQR or percentiles and the mean with the
+SD, and confirm the shape with a histogram whose bin width is meaningful
+in the data’s units.</li><li>PivotTables provide counts, averages, and percentages but not
+medians; use <code>MEDIAN(IF(...))</code> or <code>GROUPBY</code> for
+group medians, and report every result as a summary line with its count,
+period, and exclusions.</li></ul>
+</section>
+<section id="term-list" class="study-panel printable study-terms-section" role="tabpanel" aria-labelledby="tab-term-list">
+<h2><span class="t-all">All key terms</span><span class="t-core">Core key terms</span></h2>
+<p class="study-hint">Terms marked Core are the ones to learn first. Each link opens the section of the chapter that teaches the term.</p>
+<div class="table-wrap"><table class="study-terms"><thead><tr><th scope="col">Term</th><th scope="col">Definition</th><th scope="col">Taught in</th></tr></thead><tbody><tr><td class="st-term"><strong>Descriptive statistics</strong></td><td>Numbers that summarize the count, center, spread, and shape of a column.</td><td class="st-src"><a href="ch09.html#start-with-the-count">Start with the count</a></td></tr><tr><td class="st-term"><strong>Sample size (n)</strong></td><td>The number of records from which a statistic is computed.</td><td class="st-src"><a href="ch09.html#start-with-the-count">Start with the count</a></td></tr><tr><td class="st-term"><strong>Inferential statistics</strong></td><td>Methods that use a sample to draw conclusions about a larger population
+or ongoing process, with a stated uncertainty.</td><td class="st-src"><a href="ch09.html#descriptive-and-inferential-statistics">Descriptive and inferential statistics</a></td></tr><tr class="is-core"><td class="st-term"><strong>Frequency table</strong> <span class="core-badge">Core</span></td><td>A table that lists each category of a field with the number of records
+in that category.</td><td class="st-src"><a href="ch09.html#summarizing-a-category-frequency-tables-and-rates">Summarizing a category: frequency tables and rates</a></td></tr><tr><td class="st-term"><strong>Relative frequency</strong></td><td>A category’s count divided by the total, usually expressed as a
+percentage.</td><td class="st-src"><a href="ch09.html#summarizing-a-category-frequency-tables-and-rates">Summarizing a category: frequency tables and rates</a></td></tr><tr><td class="st-term"><strong>Mode</strong></td><td>The most frequent category or value in a column.</td><td class="st-src"><a href="ch09.html#summarizing-a-category-frequency-tables-and-rates">Summarizing a category: frequency tables and rates</a></td></tr><tr class="is-core"><td class="st-term"><strong>Flag</strong> <span class="core-badge">Core</span></td><td>A column coded 1 when an event occurred and 0 when it did not, so that
+its average is a rate.</td><td class="st-src"><a href="ch09.html#summarizing-a-category-frequency-tables-and-rates">Summarizing a category: frequency tables and rates</a></td></tr><tr class="is-core"><td class="st-term"><strong>Mean</strong> <span class="core-badge">Core</span></td><td>The sum of the values divided by their count.</td><td class="st-src"><a href="ch09.html#the-center-mean-median-and-mode">The center: mean, median, and mode</a></td></tr><tr class="is-core"><td class="st-term"><strong>Median</strong> <span class="core-badge">Core</span></td><td>The middle value of sorted data, with half the records at or below it
+and half at or above it.</td><td class="st-src"><a href="ch09.html#the-center-mean-median-and-mode">The center: mean, median, and mode</a></td></tr><tr><td class="st-term"><strong>Top-box score</strong></td><td>The percentage of survey responses in the most favorable category of a
+rating scale.</td><td class="st-src"><a href="ch09.html#the-center-mean-median-and-mode">The center: mean, median, and mode</a></td></tr><tr class="is-core"><td class="st-term"><strong>Range</strong> <span class="core-badge">Core</span></td><td>The largest value minus the smallest value.</td><td class="st-src"><a href="ch09.html#spread-how-far-the-values-scatter">Spread: how far the values scatter</a></td></tr><tr class="is-core"><td class="st-term"><strong>Percentile</strong> <span class="core-badge">Core</span></td><td>The value at or below which a given percentage of the data falls.</td><td class="st-src"><a href="ch09.html#spread-how-far-the-values-scatter">Spread: how far the values scatter</a></td></tr><tr class="is-core"><td class="st-term"><strong>Standard deviation</strong> <span class="core-badge">Core</span></td><td>The square root of the variance, expressing the typical distance of
+values from the mean in the units of the data.</td><td class="st-src"><a href="ch09.html#spread-how-far-the-values-scatter">Spread: how far the values scatter</a></td></tr><tr><td class="st-term"><strong>Variance</strong></td><td>The average squared distance of values from the mean, computed with n
+minus 1 for a sample.</td><td class="st-src"><a href="ch09.html#spread-how-far-the-values-scatter">Spread: how far the values scatter</a></td></tr><tr><td class="st-term"><strong>Five-number summary</strong></td><td>The minimum, first quartile, median, third quartile, and maximum of a
+column.</td><td class="st-src"><a href="ch09.html#spread-how-far-the-values-scatter">Spread: how far the values scatter</a></td></tr><tr><td class="st-term"><strong>Skew</strong></td><td>Asymmetry in a distribution in which one tail extends farther than the
+other.</td><td class="st-src"><a href="ch09.html#shape-histograms-and-skew">Shape: histograms and skew</a></td></tr><tr class="is-core"><td class="st-term"><strong>Distribution</strong> <span class="core-badge">Core</span></td><td>The pattern of how often each value of a column occurs.</td><td class="st-src"><a href="ch09.html#shape-histograms-and-skew">Shape: histograms and skew</a></td></tr><tr class="is-core"><td class="st-term"><strong>Histogram</strong> <span class="core-badge">Core</span></td><td>A chart that counts the values falling in each of a series of
+equal-width bins.</td><td class="st-src"><a href="ch09.html#shape-histograms-and-skew">Shape: histograms and skew</a></td></tr><tr><td class="st-term"><strong>Bin</strong></td><td>One of the equal-width ranges into which a histogram divides a numeric
+column.</td><td class="st-src"><a href="ch09.html#shape-histograms-and-skew">Shape: histograms and skew</a></td></tr><tr><td class="st-term"><strong>Symmetric</strong></td><td>Describes a distribution whose two sides approximately mirror each
+other.</td><td class="st-src"><a href="ch09.html#shape-histograms-and-skew">Shape: histograms and skew</a></td></tr><tr><td class="st-term"><strong>Slicer</strong></td><td>A set of buttons that filters a PivotTable by category.</td><td class="st-src"><a href="ch09.html#pivottables-for-group-summaries">PivotTables for group summaries</a></td></tr><tr><td class="st-term"><strong>Cross-tabulation</strong></td><td>A table, also called a contingency table, that counts records by two
+categorical fields at once, one in the rows and one in the columns.</td><td class="st-src"><a href="ch09.html#cross-tabulating-two-categorical-fields">Cross-tabulating two categorical fields</a></td></tr><tr><td class="st-term"><strong>Summary line</strong></td><td>A single sentence that reports a measure’s center, spread, count,
+period, and exclusions.</td><td class="st-src"><a href="ch09.html#writing-the-summary-line">Writing the summary line</a></td></tr></tbody></table></div>
+</section>
+    </article>
+    <div class="page-nav review-nav"><a class="pn prev" href="ch08-review.html"><span class="pn-dir">Previous review</span><span class="pn-title">Chapter 8 review</span></a><a class="pn pn-mid" href="ch09.html"><span class="pn-dir">Back to the chapter</span><span class="pn-title">Chapter 9: Summarizing Data: Descriptive Statistics and Grouping</span></a><a class="pn next" href="ch10-review.html"><span class="pn-dir">Next review</span><span class="pn-title">Chapter 10 review</span></a></div>
+  </main>
+  
+</div>
+<footer class="site-footer">
+  <div class="footer-links"><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">License</a><a href="https://github.com/Yar177/intro-to-HDA-site" rel="noopener" target="_blank">Source</a><a href="index.html#reuse">Cite &amp; reuse</a><a href="changelog.html">Changelog</a><a href="errata.html">Errata</a><a href="author.html">About the author</a><a href="glossary.html">Glossary</a><a href="study.html">Study tools</a><a href="data-dictionaries.html">Data dictionaries</a><a href="instructor.html">Instructor resources</a></div>
+  <div class="footer-badges"><a class="license-badge" href="https://creativecommons.org/licenses/by/4.0/" rel="license">Text: CC BY 4.0</a><span class="license-badge">Code: MIT</span><a class="license-badge doi-badge" href="https://doi.org/10.5281/zenodo.23327956" rel="noopener" target="_blank">DOI: 10.5281/zenodo.23327956</a></div>
+  <p>Introduction to Healthcare Data Analytics</p>
+    <p class="muted">First Edition</p>
+  <p class="muted">Copyright &copy; 2026 Dr. Hoshiar J Sher. Text licensed CC BY 4.0; code MIT.</p>
+</footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement;var n=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script>
+<script src="assets/lightbox.js" defer></script>
+<script src="assets/sidebars.js" defer></script>
+<script src="assets/study.js" defer></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var el = document.getElementById('pagefind-search');
+  if (el && window.PagefindUI) { new PagefindUI({ element: el, showSubResults: true, showImages: false, excerptLength: 15 }); }
+  // Search toggle: bar hidden by default, expands on icon click.
+  var toggle = document.getElementById('searchToggle');
+  var wrap = toggle ? toggle.parentElement.querySelector('.search-wrap') : null;
+  var input = el ? el.querySelector('input.pagefind-ui__search-input') : null;
+  if (!toggle || !wrap || !input) return;
+  var nav = toggle.parentElement;
+  function setOpen(open) {
+    wrap.classList.toggle('open', open);
+    nav.classList.toggle('search-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close search' : 'Open search');
+    if (open) { input.focus(); }
+    else {
+      input.value = '';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.blur();
+    }
+  }
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setOpen(!wrap.classList.contains('open'));
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (wrap.classList.contains('open') && !input.value &&
+        !wrap.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.cite-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var t = btn.getAttribute('data-bibtex') || '';
+      var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy BibTeX'; }, 1500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(done, done); }
+      else { done(); }
+    });
+  });
+  var bar = document.getElementById('readingProgressBar');
+  if (bar) {
+    var onScroll = function () {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    };
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+});
+</script>
+</body>
+</html>
